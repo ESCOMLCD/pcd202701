@@ -342,8 +342,10 @@ El proyecto es un trabajo con **datos reales** elegidos por ustedes. A diferenci
 
 ### Equipos
 
-- Equipos de **3 integrantes** (12 equipos en total).
-- Pueden mantener las mismas parejas de las prácticas e incorporar un tercer integrante, o formar equipos completamente nuevos.
+- Equipos de **4 integrantes**, alrededor de **8 equipos** en total.
+- Lo normal será **juntar dos parejas de prácticas**. También se pueden formar equipos completamente nuevos.
+- Los **nombres de los 4 integrantes, en orden alfabético por apellido**, van en el `README.md` del repositorio. **Las dos parejas escriben la misma lista en su propio repositorio**: si solo aparece en uno, el equipo no queda registrado.
+- Las parejas son **17**, que es impar, así que una se va a quedar sin con quién juntarse. Cómo se resuelve se decide el 1 de diciembre, con los equipos ya armados.
 - **Formación de equipos: martes 1 de diciembre.** Ese día los equipos deben quedar definidos, al inicio de la sesión.
 
 ### Dataset
@@ -351,7 +353,12 @@ El proyecto es un trabajo con **datos reales** elegidos por ustedes. A diferenci
 - Eligen **libremente** el dataset real que quieran analizar — puede ser de Kaggle, de otro repositorio público, o cualquier fuente abierta.
 - El dataset debe ser público, accesible y tener al menos 1,000 registros con variables numéricas y categóricas.
 - **Fecha límite de elección: martes 1 de diciembre.** Cada equipo debe comunicar al profesor qué dataset usará, el mismo día en que se forman los equipos.
-- **Cada tema se asigna a exactamente 2 equipos.** Habrá 6 temas y 12 equipos. Los dos equipos que comparten tema no colaboran entre sí — cada uno realiza su propio análisis, genera sus propias gráficas y prepara su propia presentación.
+- **Cada equipo elige un dataset distinto.** Dos equipos no pueden presentar el mismo, para que las sesiones no se repitan; si dos lo eligen, se resuelve por orden de aviso.
+
+> **Esto cambió respecto de la versión anterior de este documento.** Antes se
+> planeaban 12 equipos de 3 integrantes y 6 temas con 2 equipos cada uno. Con
+> equipos de 4 son alrededor de 8 equipos, así que ya no hay parejas de equipos
+> por tema: cada equipo lleva el suyo.
 
 #### Ejemplos de datasets en Kaggle
 
@@ -400,15 +407,6 @@ El reporte final debe incluir hallazgos respaldados por cifra + gráfica (incluy
 3. **Preguntas y discusión (20 min).** Los equipos del público formulan sus preguntas, críticas u observaciones. Los equipos que presentaron responden.
 4. **Deliberación y cierre (20 min).** El profesor y los alumnos completan sus evaluaciones; retroalimentación general.
 
-> **Este reparto es el de una sesión con dos equipos.** En las sesiones donde
-> toquen tres, los tiempos se recortan proporcionalmente y se anuncian el 1-dic
-> junto con el orden.
-
-#### Temas compartidos
-
-- Los dos equipos que comparten un mismo tema presentan en la misma sesión.
-- Cada equipo trabaja por separado: su propio análisis, sus propias gráficas, su propio storytelling. No hay colaboración entre los dos equipos del mismo tema.
-
 #### Participación obligatoria del público
 
 Si tu equipo **no presenta** en una sesión, tienes estas obligaciones:
@@ -416,15 +414,15 @@ Si tu equipo **no presenta** en una sesión, tienes estas obligaciones:
 1. **Formular al menos una intervención** para cada equipo que presenta: puede ser una pregunta, una crítica constructiva o una observación sobre el análisis, las gráficas o los hallazgos. El equipo que presenta debe responder.
 2. **Calificar cada presentación** con una nota del 1 al 10, que se entrega al profesor al final de la sesión.
 
-**Penalización por inasistencia:** si tu equipo no envía **ningún representante** a una sesión de presentaciones (ninguno de los 3 integrantes asiste), se le descuenta **-2 puntos sobre la calificación de su propia presentación** por cada sesión a la que faltó. Esta penalización se acumula. **Si un equipo falta a 3 o más sesiones de presentaciones, su calificación de la presentación será automáticamente 0.**
+**Penalización por inasistencia:** si tu equipo no envía **ningún representante** a una sesión de presentaciones (ninguno de los 4 integrantes asiste), se le descuenta **-2 puntos sobre la calificación de su propia presentación** por cada sesión a la que faltó. Esta penalización se acumula. **Si un equipo falta a 3 o más sesiones de presentaciones, su calificación de la presentación será automáticamente 0.**
 
-#### Mejor presentación por tema
+#### Mejor presentación de cada sesión
 
-De los dos equipos que presentan el mismo tema, se determinará cuál tuvo el **mejor desempeño** tomando en cuenta:
+De los equipos que presentan en una misma sesión, se determinará cuál tuvo el **mejor desempeño** tomando en cuenta:
 - La calificación del profesor
 - Las calificaciones asignadas por los demás equipos del grupo
 
-El equipo ganador de cada tema recibe **+1 punto extra en la calificación final de la materia**. Este punto extra puede llevar la calificación por encima de 10, con tope en **10**.
+El equipo ganador de cada sesión recibe **+1 punto extra en la calificación final de la materia**. Este punto extra puede llevar la calificación por encima de 10, con tope en **10**.
 
 #### Calendario de presentaciones
 
@@ -440,10 +438,9 @@ El equipo ganador de cada tema recibe **+1 punto extra en la calificación final
 **Qué equipo presenta en qué fecha se define el martes 1 de diciembre**, cuando
 queden formados los equipos y elegidos los datasets.
 
-> **Con cinco sesiones en lugar de seis**, en algunas van a presentar tres
-> equipos en vez de dos. El reparto exacto se anuncia el 1-dic junto con el
-> orden, y los tiempos de cada presentación se ajustan a cuántos equipos toquen
-> ese día.
+> **Con alrededor de 8 equipos en cinco sesiones**, en cada una presentan
+> **dos**, que es justo el reparto de 90 minutos de abajo. El orden se anuncia
+> el 1-dic.
 
 ### Rúbrica de la presentación (escala 0-10)
 

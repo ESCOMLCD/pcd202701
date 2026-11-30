@@ -1,3 +1,21 @@
+> [!IMPORTANT]
+> ## Equipos de proyecto: 4 integrantes
+>
+> El proyecto final se hace en **equipos de 4 personas**, no en parejas. Lo más
+> probable es que se junten **dos parejas de prácticas**.
+>
+> **Qué tiene que hacer cada equipo, a más tardar el martes 1 de diciembre:**
+>
+> 1. Ponerse de acuerdo con otra pareja.
+> 2. Escribir en el **README de su repositorio** los **nombres completos de los
+>    4 integrantes, en orden alfabético por apellido**.
+> 3. **Los dos repositorios tienen que traer la misma lista de 4 nombres.** Cada
+>    pareja escribe los mismos 4 nombres en el README del suyo. Si la lista
+>    aparece en uno solo de los dos, el equipo no queda registrado.
+>
+> Las **prácticas se siguen entregando en pareja** y en el repositorio de cada
+> pareja; esto es solo para el proyecto y la presentación final.
+
 # Programación para Ciencia de Datos
 
 **Instituto Politécnico Nacional**
@@ -45,7 +63,7 @@ El curso se evalúa mediante 3 evaluaciones parciales con igual peso (33.3% cada
 
 La **Evaluación 3** se compone de la presentación del proyecto, que es obligatoria, más las **prácticas 5 y 6, que son opcionales y solo suman**: si no se entregan, la evaluación es 100% la presentación. El detalle está en la planeación.
 
-Las prácticas se realizan en parejas sobre un dataset sintético único por equipo. El proyecto final se presenta en equipos de 3 integrantes usando datos reales elegidos por los alumnos.
+Las prácticas se realizan en parejas sobre un dataset sintético único por equipo. El proyecto final se presenta en **equipos de 4 integrantes** usando datos reales elegidos por los alumnos.
 
 ## Calificaciones de prácticas
 
