@@ -1,0 +1,1801 @@
+id,producto,monto_venta,minutos_en_sitio,timestamp,comentario_cliente,email_valido
+1546,Monitor,4917.21,23.9,2024-01-01 12:47:01,"Excelente equipo, llego a tiempo y bien empacado",True
+1895,Monitor,5838.54,34.1,2024-01-01 14:46:22,Nada que reportar,True
+2734,Teclado,802.03,8.0,2024-01-01 21:35:40,"Llego golpeado el empaque, el producto si funciona bien",False
+2347,Impresora,2748.73,25.1,2024-01-01 23:29:02,Cumple,True
+2065,Impresora,3452.64,27.3,2024-01-02 13:16:11,Tarda en imprimir pero sirve para lo que lo necesito,True
+1616,Laptop,18053.92,44.6,2024-01-02 17:20:30,"Llego golpeado el empaque, el producto si funciona bien",True
+2671,Teclado,771.15,4.2,2024-01-02 22:06:55,"Excelente equipo, llego a tiempo y bien empacado",True
+1324,Monitor,5026.19,38.8,2024-01-02 22:15:13,Nada que reportar,True
+2761,Teclado,802.01,8.1,2024-01-03 05:51:39,"Llego golpeado el empaque, el producto si funciona bien",True
+2372,Mouse,421.34,11.4,2024-01-03 07:47:29,"Caro pero vale la pena, lo recomiendo ampliamente",False
+1544,Impresora,3088.16,35.2,2024-01-03 17:41:15,Cumple,True
+2435,Laptop,12211.96,32.9,2024-01-03 20:53:02,"Excelente equipo, llego a tiempo y bien empacado",True
+2133,Mouse,253.19,4.5,2024-01-03 20:56:39,Regular,True
+2744,Laptop,14511.19,55.0,2024-01-03 21:06:57,Cumple,True
+1913,Monitor,5412.95,38.2,2024-01-03 21:50:22,"Excelente equipo, llego a tiempo y bien empacado",True
+1023,Teclado,672.03,4.1,2024-01-03 23:53:30,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1014,Monitor,3227.31,32.2,2024-01-05 07:45:58,Tarda en imprimir pero sirve para lo que lo necesito,True
+2751,Impresora,4751.16,24.4,2024-01-06 13:38:30,Tarda en imprimir pero sirve para lo que lo necesito,False
+1537,Teclado,764.79,9.6,2024-01-06 16:09:24,Nada que reportar,False
+2081,Mouse,377.76,9.2,2024-01-06 17:30:47,Tarda en imprimir pero sirve para lo que lo necesito,True
+1364,Mouse,325.25,5.6,2024-01-06 17:37:29,Bueno,True
+2144,Impresora,3645.77,32.4,2024-01-07 18:38:59,Cumple,True
+1355,Mouse,382.64,3.1,2024-01-07 23:54:14,"Llego golpeado el empaque, el producto si funciona bien",True
+1012,Impresora,3265.31,24.6,2024-01-08 12:57:59,Regular,True
+2720,Monitor,5590.99,29.8,2024-01-08 16:45:03,Cumple,True
+1778,Mouse,425.33,6.8,2024-01-08 23:23:13,Bueno,True
+1842,Mouse,392.7,5.5,2024-01-08 23:30:54,Regular,True
+1110,Laptop,14471.26,60.8,2024-01-09 12:02:17,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1968,Teclado,839.05,1.6,2024-01-09 14:58:15,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1365,Monitor,5561.41,33.9,2024-01-09 18:13:49,Regular,True
+1686,Monitor,6829.06,32.8,2024-01-10 12:57:53,Nada que reportar,True
+1217,Laptop,14391.5,26.0,2024-01-10 13:29:14,Cumple,True
+2172,Laptop,17117.49,58.5,2024-01-10 17:21:16,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2385,Teclado,704.17,11.3,2024-01-10 18:44:12,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2771,Mouse,341.39,6.0,2024-01-10 19:17:15,"Excelente equipo, llego a tiempo y bien empacado",True
+1539,Teclado,898.59,12.0,2024-01-10 21:54:25,Tarda en imprimir pero sirve para lo que lo necesito,True
+2074,Laptop,13139.62,41.2,2024-01-11 10:40:05,Cumple,True
+1965,Teclado,635.27,3.8,2024-01-11 20:30:33,Bueno,True
+1652,Laptop,11326.85,45.6,2024-01-12 20:20:55,"Excelente equipo, llego a tiempo y bien empacado",True
+1471,Mouse,300.48,4.8,2024-01-12 22:48:16,Tarda en imprimir pero sirve para lo que lo necesito,True
+2449,Mouse,237.92,12.1,2024-01-12 22:55:46,Nada que reportar,True
+2574,Impresora,7246.0,33.3,2024-01-13 09:57:49,Tarda en imprimir pero sirve para lo que lo necesito,True
+1171,Impresora,4227.64,36.9,2024-01-13 15:01:47,Regular,True
+2332,Laptop,14626.98,52.5,2024-01-13 21:16:25,Tarda en imprimir pero sirve para lo que lo necesito,True
+1384,Teclado,887.21,15.4,2024-01-13 22:10:24,"Excelente equipo, llego a tiempo y bien empacado",True
+1789,Impresora,2404.15,24.1,2024-01-14 12:58:03,Regular,True
+2166,Laptop,14993.29,45.7,2024-01-14 21:56:36,Bueno,True
+1093,Teclado,856.85,9.5,2024-01-15 09:28:55,Regular,True
+2335,Laptop,16353.99,39.4,2024-01-15 10:54:37,Nada que reportar,True
+1338,Mouse,393.52,8.4,2024-01-15 17:52:55,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1906,Monitor,4942.43,32.8,2024-01-15 18:41:27,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2704,Impresora,4032.91,33.3,2024-01-16 14:57:34,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1172,Laptop,12735.87,39.8,2024-01-16 18:19:06,Bueno,True
+1899,Teclado,1998.46,9.4,2024-01-17 02:24:33,Cumple,True
+1395,Mouse,289.49,4.2,2024-01-17 13:15:27,"Excelente equipo, llego a tiempo y bien empacado",True
+1284,Monitor,5537.75,35.3,2024-01-17 13:58:49,"Excelente equipo, llego a tiempo y bien empacado",True
+1737,Monitor,5506.56,27.8,2024-01-18 10:42:59,Bueno,False
+2325,Teclado,767.64,6.0,2024-01-18 11:42:45,Regular,True
+1143,Laptop,15097.98,43.3,2024-01-18 17:30:42,Regular,True
+1292,Impresora,3634.9,26.9,2024-01-18 17:31:31,Tarda en imprimir pero sirve para lo que lo necesito,True
+2732,Mouse,348.87,0.5,2024-01-19 12:24:38,Bueno,True
+1320,Monitor,4422.82,35.1,2024-01-19 17:18:18,Tarda en imprimir pero sirve para lo que lo necesito,True
+1543,Impresora,3580.15,26.5,2024-01-19 21:24:15,Regular,True
+2447,Monitor,5593.12,32.3,2024-01-20 19:08:08,Nada que reportar,True
+1563,Mouse,370.13,10.5,2024-01-20 23:06:35,"Llego golpeado el empaque, el producto si funciona bien",True
+2546,Monitor,13452.07,27.6,2024-01-21 10:25:01,Regular,True
+1875,Monitor,4589.53,32.5,2024-01-22 02:10:12,"Excelente equipo, llego a tiempo y bien empacado",True
+2713,Laptop,15389.79,44.4,2024-01-22 04:05:23,"Excelente equipo, llego a tiempo y bien empacado",True
+2123,Laptop,16029.0,39.5,2024-01-22 10:02:28,Bueno,False
+2775,Monitor,5109.16,37.3,2024-01-22 12:05:30,Bueno,True
+2477,Impresora,3676.21,25.6,2024-01-22 13:25:42,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2508,Laptop,13370.97,48.5,2024-01-22 16:13:46,Regular,False
+2561,Mouse,296.62,5.2,2024-01-22 17:12:57,Regular,True
+2337,Impresora,3182.73,26.4,2024-01-22 20:12:13,"Excelente equipo, llego a tiempo y bien empacado",True
+2741,Mouse,466.48,8.4,2024-01-22 20:31:40,Regular,True
+1440,Monitor,5667.61,28.9,2024-01-22 20:46:28,Tarda en imprimir pero sirve para lo que lo necesito,True
+1399,Mouse,265.51,10.5,2024-01-23 20:08:54,Tarda en imprimir pero sirve para lo que lo necesito,True
+1805,Monitor,4279.74,28.3,2024-01-23 21:00:40,"Excelente equipo, llego a tiempo y bien empacado",True
+1075,Monitor,5394.35,26.9,2024-01-23 21:59:04,Cumple,True
+2495,Impresora,3563.47,31.1,2024-01-24 10:20:58,Regular,True
+2560,Mouse,360.4,8.9,2024-01-25 12:39:48,"Llego golpeado el empaque, el producto si funciona bien",True
+2591,Laptop,13517.34,51.8,2024-01-26 15:59:52,"Llego golpeado el empaque, el producto si funciona bien",True
+2618,Impresora,3038.77,36.6,2024-01-26 16:05:58,"Llego golpeado el empaque, el producto si funciona bien",True
+2631,Mouse,328.91,8.4,2024-01-26 18:05:15,"Excelente equipo, llego a tiempo y bien empacado",True
+1681,Monitor,4727.53,21.2,2024-01-26 20:02:28,Regular,True
+1443,Mouse,311.89,5.6,2024-01-26 20:10:55,"Llego golpeado el empaque, el producto si funciona bien",True
+2367,Mouse,402.97,12.4,2024-01-26 21:14:37,Bueno,True
+2084,Monitor,5311.0,43.1,2024-01-27 19:02:06,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1177,Mouse,299.35,3.8,2024-01-28 18:29:36,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2568,Mouse,316.71,10.1,2024-01-28 19:41:59,Regular,True
+1495,Laptop,15114.51,60.6,2024-01-28 21:53:31,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2507,Laptop,15714.09,60.3,2024-01-28 22:36:04,"Llego golpeado el empaque, el producto si funciona bien",False
+2206,Teclado,660.33,8.4,2024-02-01 07:08:44,Cumple,True
+2093,Teclado,663.73,9.0,2024-02-01 13:25:55,Regular,True
+1157,Monitor,5147.08,29.3,2024-02-01 13:54:31,Nada que reportar,True
+2749,Mouse,368.03,3.9,2024-02-01 18:41:42,Cumple,True
+2796,Monitor,3612.88,33.5,2024-02-01 20:42:25,Tarda en imprimir pero sirve para lo que lo necesito,True
+2673,Laptop,14173.77,47.5,2024-02-03 01:39:36,"Llego golpeado el empaque, el producto si funciona bien",True
+2192,Laptop,18103.77,55.8,2024-02-03 03:42:04,Nada que reportar,True
+1556,Mouse,323.31,10.4,2024-02-03 23:58:15,"Excelente equipo, llego a tiempo y bien empacado",True
+2759,Mouse,278.18,5.1,2024-02-04 09:31:27,Cumple,True
+2138,Laptop,14019.66,41.9,2024-02-04 14:44:45,Regular,True
+2647,Laptop,15405.46,62.5,2024-02-04 17:07:33,"Excelente equipo, llego a tiempo y bien empacado",True
+2442,Teclado,1734.39,12.8,2024-02-04 20:02:52,Tarda en imprimir pero sirve para lo que lo necesito,True
+1302,Mouse,320.98,5.7,2024-02-04 20:06:36,Regular,False
+1732,Teclado,981.48,8.3,2024-02-04 21:05:38,Cumple,True
+1975,Laptop,14656.24,44.7,2024-02-05 18:12:19,Bueno,True
+1711,Monitor,5129.91,21.9,2024-02-05 18:58:06,Regular,True
+2009,Mouse,402.31,14.9,2024-02-05 20:02:04,"Excelente equipo, llego a tiempo y bien empacado",True
+2583,Laptop,15943.56,56.2,2024-02-05 23:25:53,Tarda en imprimir pero sirve para lo que lo necesito,True
+1718,Monitor,5989.31,31.6,2024-02-06 09:36:20,"Excelente equipo, llego a tiempo y bien empacado",True
+2767,Impresora,3626.31,34.0,2024-02-06 18:38:56,"Llego golpeado el empaque, el producto si funciona bien",True
+1531,Mouse,241.31,5.1,2024-02-06 20:45:33,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1893,Monitor,4983.53,25.0,2024-02-06 21:58:40,Bueno,True
+2445,Monitor,4173.13,28.8,2024-02-07 08:36:44,Tarda en imprimir pero sirve para lo que lo necesito,False
+1597,Teclado,745.15,9.5,2024-02-07 11:30:24,Tarda en imprimir pero sirve para lo que lo necesito,True
+1802,Mouse,303.22,1.2,2024-02-07 14:47:08,Tarda en imprimir pero sirve para lo que lo necesito,True
+2162,Mouse,305.39,6.2,2024-02-07 16:25:22,Bueno,True
+1349,Laptop,16073.4,59.5,2024-02-07 18:08:39,Bueno,True
+1278,Mouse,360.32,3.6,2024-02-07 19:19:28,"Excelente equipo, llego a tiempo y bien empacado",True
+1656,Mouse,371.58,5.8,2024-02-07 21:21:36,Cumple,False
+1874,Mouse,403.68,16.0,2024-02-07 23:08:20,Cumple,False
+1048,Laptop,12173.58,55.5,2024-02-07 23:37:47,Nada que reportar,True
+1757,Mouse,352.18,9.7,2024-02-08 08:07:47,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2148,Teclado,921.6,12.2,2024-02-08 15:34:33,"Llego golpeado el empaque, el producto si funciona bien",True
+1041,Laptop,15093.58,45.9,2024-02-08 20:08:44,Cumple,True
+2181,Teclado,723.13,4.9,2024-02-08 20:12:45,Cumple,True
+1031,Impresora,4041.75,32.0,2024-02-09 16:26:58,Tarda en imprimir pero sirve para lo que lo necesito,True
+2221,Teclado,681.69,10.3,2024-02-09 17:09:25,Tarda en imprimir pero sirve para lo que lo necesito,True
+2312,Laptop,14306.31,42.6,2024-02-09 23:42:26,Tarda en imprimir pero sirve para lo que lo necesito,True
+1054,Laptop,16135.71,78.1,2024-02-10 05:51:56,Tarda en imprimir pero sirve para lo que lo necesito,True
+1426,Mouse,386.03,5.7,2024-02-10 07:59:08,Cumple,True
+2160,Teclado,673.86,7.1,2024-02-10 09:29:05,"Llego golpeado el empaque, el producto si funciona bien",True
+2519,Monitor,5017.42,35.1,2024-02-10 13:37:30,Bueno,True
+2197,Laptop,9920.21,40.0,2024-02-10 18:27:51,"Excelente equipo, llego a tiempo y bien empacado",True
+2060,Teclado,915.32,7.8,2024-02-10 20:46:50,"Llego golpeado el empaque, el producto si funciona bien",True
+2150,Teclado,928.01,7.9,2024-02-10 23:02:26,"Llego golpeado el empaque, el producto si funciona bien",True
+2077,Monitor,5987.96,45.7,2024-02-11 02:27:55,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2251,Mouse,406.67,8.0,2024-02-11 12:00:44,Cumple,True
+2146,Monitor,4508.55,29.0,2024-02-11 15:31:43,Regular,True
+2334,Impresora,3549.58,21.3,2024-02-11 17:21:20,Tarda en imprimir pero sirve para lo que lo necesito,True
+1818,Impresora,3244.47,31.4,2024-02-11 18:11:24,"Excelente equipo, llego a tiempo y bien empacado",True
+1900,Laptop,51483.18,39.9,2024-02-12 07:28:52,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1402,Teclado,944.95,9.2,2024-02-12 12:07:15,Nada que reportar,True
+2241,Impresora,3081.3,22.9,2024-02-12 21:39:16,"Llego golpeado el empaque, el producto si funciona bien",True
+1112,Monitor,6946.41,36.8,2024-02-13 11:29:27,Bueno,True
+1545,Teclado,970.66,9.2,2024-02-13 19:39:48,Regular,True
+2068,Teclado,1739.15,15.8,2024-02-13 22:58:20,Nada que reportar,True
+1429,Monitor,6328.53,33.7,2024-02-14 15:17:57,Bueno,True
+2257,Impresora,4170.0,27.6,2024-02-14 21:30:02,Bueno,True
+1266,Mouse,333.84,7.7,2024-02-14 22:56:33,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1538,Mouse,343.68,4.3,2024-02-15 15:12:47,Bueno,False
+1063,Impresora,2909.43,21.0,2024-02-15 15:30:46,Cumple,True
+2161,Mouse,347.5,0.5,2024-02-15 15:41:51,Bueno,True
+1849,Laptop,15292.96,50.8,2024-02-15 20:44:15,"Excelente equipo, llego a tiempo y bien empacado",True
+1629,Teclado,737.67,6.5,2024-02-16 12:00:14,Nada que reportar,False
+1627,Monitor,4782.11,34.0,2024-02-16 20:41:25,Nada que reportar,True
+2531,Mouse,375.39,3.7,2024-02-17 20:34:53,Bueno,True
+2295,Impresora,3403.34,35.9,2024-02-17 21:15:01,Regular,True
+2269,Teclado,676.39,6.3,2024-02-17 22:17:37,Regular,True
+2357,Laptop,12516.32,46.6,2024-02-18 08:18:07,Tarda en imprimir pero sirve para lo que lo necesito,True
+2584,Mouse,219.61,12.9,2024-02-18 10:00:07,"Excelente equipo, llego a tiempo y bien empacado",True
+1321,Laptop,15433.75,46.3,2024-02-18 21:09:13,Nada que reportar,True
+1833,Monitor,4847.77,42.3,2024-02-18 21:26:56,Tarda en imprimir pero sirve para lo que lo necesito,True
+1095,Teclado,786.13,14.7,2024-02-19 10:36:46,Cumple,True
+2730,Laptop,19387.6,52.0,2024-02-19 12:13:03,Nada que reportar,True
+1043,Monitor,5828.12,23.7,2024-02-19 14:24:44,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1855,Monitor,5794.98,32.3,2024-02-19 18:59:51,"Llego golpeado el empaque, el producto si funciona bien",True
+1527,Impresora,4729.49,17.3,2024-02-19 22:33:28,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2786,Teclado,1125.38,11.1,2024-02-19 23:57:07,"Excelente equipo, llego a tiempo y bien empacado",True
+2725,Impresora,7243.92,22.7,2024-02-20 09:11:50,Nada que reportar,True
+2087,Teclado,644.06,5.8,2024-02-20 15:22:35,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1976,Laptop,14776.62,64.7,2024-02-20 19:36:57,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1961,Teclado,799.02,11.0,2024-02-21 15:09:05,Bueno,True
+2637,Impresora,4243.4,28.5,2024-02-21 16:12:52,Regular,False
+1730,Impresora,3312.22,26.2,2024-02-22 14:09:20,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1322,Laptop,15642.44,46.4,2024-02-22 17:17:45,"Llego golpeado el empaque, el producto si funciona bien",True
+2268,Impresora,3705.38,36.4,2024-02-22 21:39:28,"Llego golpeado el empaque, el producto si funciona bien",True
+1147,Mouse,331.75,2.5,2024-02-23 01:27:53,Tarda en imprimir pero sirve para lo que lo necesito,True
+1487,Mouse,405.44,10.9,2024-02-23 15:17:13,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2627,Laptop,15936.72,50.5,2024-02-23 22:48:19,Tarda en imprimir pero sirve para lo que lo necesito,True
+1553,Monitor,5222.24,36.5,2024-02-24 08:45:44,Regular,True
+2549,Teclado,997.65,8.3,2024-02-24 09:35:32,Tarda en imprimir pero sirve para lo que lo necesito,True
+1733,Laptop,14756.98,57.6,2024-02-24 09:43:58,Bueno,True
+2101,Mouse,295.73,2.0,2024-02-24 13:38:41,"Excelente equipo, llego a tiempo y bien empacado",True
+2532,Mouse,320.53,7.7,2024-02-24 17:37:51,Tarda en imprimir pero sirve para lo que lo necesito,True
+1584,Laptop,14472.2,53.0,2024-02-24 17:55:07,Regular,True
+1985,Teclado,857.9,11.7,2024-02-24 19:38:37,Tarda en imprimir pero sirve para lo que lo necesito,True
+1123,Teclado,887.44,7.1,2024-02-24 21:16:16,Regular,True
+1565,Mouse,287.94,8.9,2024-02-25 06:37:30,"Llego golpeado el empaque, el producto si funciona bien",True
+1605,Monitor,5604.99,31.6,2024-02-25 08:47:22,Tarda en imprimir pero sirve para lo que lo necesito,True
+1936,Teclado,750.75,9.2,2024-02-25 11:14:54,Regular,True
+2310,Teclado,778.68,2.3,2024-02-25 11:56:14,Tarda en imprimir pero sirve para lo que lo necesito,True
+1155,Teclado,883.19,9.0,2024-02-25 17:13:50,Tarda en imprimir pero sirve para lo que lo necesito,True
+1671,Mouse,360.4,6.7,2024-02-25 19:08:04,"Llego golpeado el empaque, el producto si funciona bien",False
+2455,Monitor,4516.72,36.1,2024-02-26 20:26:52,Nada que reportar,True
+1053,Laptop,15189.83,52.5,2024-02-27 11:51:02,Bueno,True
+1472,Monitor,4098.23,37.5,2024-02-27 19:10:33,Regular,True
+2005,Impresora,3927.82,33.6,2024-02-27 21:16:39,"Excelente equipo, llego a tiempo y bien empacado",True
+1958,Mouse,462.4,9.5,2024-02-27 21:19:50,Tarda en imprimir pero sirve para lo que lo necesito,True
+1286,Teclado,1853.97,8.6,2024-02-28 21:28:01,"Excelente equipo, llego a tiempo y bien empacado",False
+1441,Mouse,374.61,4.8,2024-03-01 03:33:22,Tarda en imprimir pero sirve para lo que lo necesito,True
+1574,Laptop,16671.95,70.0,2024-03-01 13:29:21,Cumple,True
+2485,Laptop,14643.57,47.6,2024-03-01 17:05:49,Nada que reportar,True
+2634,Monitor,4329.44,47.7,2024-03-02 06:32:28,"Llego golpeado el empaque, el producto si funciona bien",True
+1243,Monitor,5180.41,42.0,2024-03-02 10:22:13,"Llego golpeado el empaque, el producto si funciona bien",True
+2401,Mouse,309.68,6.3,2024-03-02 12:34:10,Regular,True
+1903,Teclado,915.05,6.8,2024-03-02 13:19:08,Regular,True
+2689,Laptop,14618.52,49.9,2024-03-03 09:40:06,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1511,Mouse,767.1,7.8,2024-03-03 13:27:42,Nada que reportar,True
+1575,Monitor,6384.9,27.7,2024-03-03 22:44:01,"Excelente equipo, llego a tiempo y bien empacado",True
+2290,Monitor,4656.36,36.8,2024-03-04 10:19:15,Tarda en imprimir pero sirve para lo que lo necesito,True
+1418,Mouse,376.28,8.5,2024-03-04 19:04:11,Tarda en imprimir pero sirve para lo que lo necesito,True
+2126,Laptop,14497.31,61.8,2024-03-04 21:10:55,Tarda en imprimir pero sirve para lo que lo necesito,True
+1385,Mouse,346.65,8.6,2024-03-04 23:09:18,"Llego golpeado el empaque, el producto si funciona bien",True
+1361,Teclado,659.47,4.0,2024-03-05 13:36:22,Regular,True
+1282,Mouse,356.64,6.9,2024-03-05 16:37:33,Tarda en imprimir pero sirve para lo que lo necesito,True
+2032,Laptop,17842.75,56.3,2024-03-05 20:41:58,Cumple,True
+1304,Laptop,14927.13,48.5,2024-03-05 21:11:01,Bueno,True
+2228,Impresora,3419.03,29.1,2024-03-06 20:02:47,"Llego golpeado el empaque, el producto si funciona bien",True
+1091,Monitor,4585.48,34.6,2024-03-06 21:53:57,Tarda en imprimir pero sirve para lo que lo necesito,True
+2638,Impresora,3766.03,21.2,2024-03-06 23:44:52,Cumple,True
+1185,Mouse,354.91,3.6,2024-03-07 15:02:50,Tarda en imprimir pero sirve para lo que lo necesito,True
+2641,Teclado,588.79,3.7,2024-03-07 15:34:15,Regular,True
+1999,Mouse,305.75,7.1,2024-03-08 00:16:15,Tarda en imprimir pero sirve para lo que lo necesito,True
+1678,Teclado,997.19,12.3,2024-03-08 01:13:14,"Llego golpeado el empaque, el producto si funciona bien",True
+1002,Impresora,3393.13,32.7,2024-03-08 21:19:30,Cumple,False
+1957,Mouse,343.93,8.2,2024-03-08 21:34:02,Tarda en imprimir pero sirve para lo que lo necesito,True
+2069,Teclado,973.56,12.4,2024-03-08 22:00:59,Tarda en imprimir pero sirve para lo que lo necesito,True
+2008,Impresora,3993.92,42.8,2024-03-09 00:45:52,Regular,True
+1182,Teclado,782.11,10.3,2024-03-09 11:22:48,Cumple,True
+2275,Monitor,3718.88,23.6,2024-03-09 19:48:21,Tarda en imprimir pero sirve para lo que lo necesito,True
+1451,Teclado,550.23,10.9,2024-03-10 08:15:24,"Excelente equipo, llego a tiempo y bien empacado",True
+1673,Monitor,5079.22,26.6,2024-03-10 08:47:50,Regular,True
+2709,Monitor,5918.75,38.8,2024-03-10 09:21:40,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2321,Mouse,392.47,4.3,2024-03-10 12:08:37,"Llego golpeado el empaque, el producto si funciona bien",True
+2524,Monitor,5228.82,26.9,2024-03-10 19:15:52,Bueno,True
+1301,Laptop,13528.16,50.7,2024-03-10 23:20:09,Bueno,True
+1872,Teclado,951.53,12.8,2024-03-11 17:25:30,Tarda en imprimir pero sirve para lo que lo necesito,True
+2755,Monitor,5382.02,26.4,2024-03-11 19:35:29,"Llego golpeado el empaque, el producto si funciona bien",False
+1319,Teclado,731.73,7.7,2024-03-11 23:12:56,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1481,Monitor,3484.71,22.7,2024-03-12 10:48:03,Nada que reportar,True
+2636,Laptop,17725.83,44.1,2024-03-13 15:39:40,Cumple,True
+2083,Monitor,4771.35,39.0,2024-03-13 18:38:27,"Excelente equipo, llego a tiempo y bien empacado",True
+2726,Mouse,310.68,6.8,2024-03-13 23:23:12,"Llego golpeado el empaque, el producto si funciona bien",True
+1514,Impresora,3561.08,20.9,2024-03-14 05:30:25,"Excelente equipo, llego a tiempo y bien empacado",True
+2023,Teclado,807.76,12.1,2024-03-14 07:27:10,"Llego golpeado el empaque, el producto si funciona bien",True
+2129,Laptop,15704.56,38.0,2024-03-14 19:44:06,Cumple,True
+2152,Laptop,15303.09,26.3,2024-03-14 21:25:49,Nada que reportar,True
+1216,Laptop,14388.31,37.0,2024-03-14 22:38:12,"Excelente equipo, llego a tiempo y bien empacado",True
+2355,Monitor,6330.74,34.5,2024-03-15 10:35:22,Nada que reportar,True
+2132,Teclado,641.33,4.7,2024-03-15 19:19:06,Nada que reportar,True
+1455,Laptop,14784.46,51.7,2024-03-15 21:13:50,"Caro pero vale la pena, lo recomiendo ampliamente",False
+1798,Monitor,5649.24,33.1,2024-03-15 21:40:22,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2343,Impresora,7915.84,28.2,2024-03-16 07:19:27,Tarda en imprimir pero sirve para lo que lo necesito,False
+2027,Mouse,222.76,9.3,2024-03-16 20:48:34,Cumple,True
+2597,Laptop,17013.84,52.7,2024-03-16 23:01:50,Bueno,True
+2183,Laptop,15287.4,45.2,2024-03-16 23:36:39,"Excelente equipo, llego a tiempo y bien empacado",True
+1777,Teclado,791.45,10.8,2024-03-17 09:00:13,"Llego golpeado el empaque, el producto si funciona bien",True
+2754,Laptop,14604.2,44.9,2024-03-17 10:11:33,Regular,True
+1532,Teclado,693.72,8.0,2024-03-17 10:22:31,Regular,True
+1070,Laptop,12281.34,38.0,2024-03-17 17:17:26,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1971,Teclado,782.87,7.2,2024-03-17 18:19:22,Cumple,True
+1886,Laptop,15430.26,51.7,2024-03-18 04:08:17,"Llego golpeado el empaque, el producto si funciona bien",False
+1672,Mouse,413.02,6.1,2024-03-18 12:46:27,Nada que reportar,True
+1433,Monitor,6786.81,41.1,2024-03-19 07:36:14,Nada que reportar,True
+1272,Monitor,5215.5,24.2,2024-03-19 12:19:26,"Excelente equipo, llego a tiempo y bien empacado",True
+1873,Teclado,886.42,7.7,2024-03-19 12:38:59,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2541,Laptop,12993.9,45.7,2024-03-19 13:20:24,Cumple,True
+2460,Impresora,3781.72,30.4,2024-03-19 17:33:04,Cumple,True
+1520,Mouse,297.33,10.0,2024-03-19 19:23:14,Bueno,True
+1691,Monitor,5624.97,36.6,2024-03-19 20:16:23,"Excelente equipo, llego a tiempo y bien empacado",True
+1312,Teclado,658.35,4.4,2024-03-19 20:32:41,Nada que reportar,True
+2092,Laptop,15219.37,25.6,2024-03-19 21:17:11,"Caro pero vale la pena, lo recomiendo ampliamente",False
+1502,Impresora,1711.36,24.1,2024-03-20 12:18:04,Nada que reportar,False
+1690,Teclado,852.19,10.3,2024-03-20 23:06:00,Nada que reportar,True
+2461,Mouse,454.37,8.5,2024-03-21 08:15:59,"Caro pero vale la pena, lo recomiendo ampliamente",False
+2099,Monitor,4898.81,41.2,2024-03-21 14:45:46,"Excelente equipo, llego a tiempo y bien empacado",True
+1764,Impresora,3084.46,38.2,2024-03-21 20:58:28,Nada que reportar,True
+1699,Monitor,4916.72,30.2,2024-03-22 14:34:28,Bueno,True
+2717,Mouse,341.73,6.3,2024-03-22 17:53:25,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2262,Teclado,463.46,11.9,2024-03-23 00:13:29,Regular,False
+1428,Impresora,3195.2,30.4,2024-03-23 12:33:49,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2329,Monitor,5261.93,30.0,2024-03-23 15:01:43,Tarda en imprimir pero sirve para lo que lo necesito,True
+1959,Teclado,954.31,6.4,2024-03-23 22:14:30,Bueno,True
+2752,Teclado,855.0,11.6,2024-03-23 22:45:06,"Excelente equipo, llego a tiempo y bien empacado",False
+2348,Laptop,19972.35,46.8,2024-03-24 04:36:05,Cumple,False
+1588,Mouse,401.98,6.4,2024-03-24 18:37:05,Bueno,True
+2735,Laptop,15362.82,47.6,2024-03-24 20:43:29,Bueno,True
+2441,Mouse,495.47,15.7,2024-03-24 22:09:53,Regular,True
+2538,Teclado,837.38,10.2,2024-03-25 12:08:02,"Excelente equipo, llego a tiempo y bien empacado",True
+1774,Impresora,4055.41,24.6,2024-03-25 17:13:47,Regular,True
+1345,Mouse,402.22,8.4,2024-03-25 20:53:59,Bueno,True
+2559,Mouse,519.66,5.3,2024-03-25 21:19:20,Nada que reportar,True
+2738,Laptop,15413.6,49.2,2024-03-25 23:33:49,"Excelente equipo, llego a tiempo y bien empacado",True
+1137,Teclado,796.72,13.0,2024-03-26 06:23:32,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2635,Impresora,2922.56,28.7,2024-03-26 12:55:31,"Excelente equipo, llego a tiempo y bien empacado",True
+1158,Teclado,988.99,13.4,2024-03-26 15:13:57,"Llego golpeado el empaque, el producto si funciona bien",True
+1295,Mouse,394.54,10.8,2024-03-26 23:15:18,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2041,Impresora,3598.99,21.4,2024-03-27 21:07:02,"Excelente equipo, llego a tiempo y bien empacado",True
+2231,Monitor,5472.49,38.5,2024-03-28 20:01:31,Cumple,False
+1109,Mouse,413.07,11.3,2024-03-28 21:15:51,Regular,True
+2648,Mouse,287.27,9.2,2024-03-28 22:40:12,Nada que reportar,True
+1483,Monitor,5050.27,37.7,2024-04-01 00:21:47,Cumple,True
+1591,Teclado,644.82,3.1,2024-04-01 06:38:16,"Excelente equipo, llego a tiempo y bien empacado",True
+2090,Teclado,894.31,9.0,2024-04-01 11:04:07,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2107,Teclado,813.18,10.2,2024-04-01 16:47:09,Regular,True
+2739,Laptop,11895.81,47.2,2024-04-01 20:27:13,"Llego golpeado el empaque, el producto si funciona bien",True
+1067,Laptop,14151.42,61.1,2024-04-01 21:39:17,Bueno,True
+1135,Mouse,343.87,7.7,2024-04-02 00:17:39,"Excelente equipo, llego a tiempo y bien empacado",True
+1275,Teclado,681.76,9.5,2024-04-02 12:18:52,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1677,Monitor,5872.24,32.0,2024-04-02 13:50:14,Cumple,True
+2493,Monitor,5130.12,40.8,2024-04-02 15:16:45,"Llego golpeado el empaque, el producto si funciona bien",True
+2779,Teclado,798.19,8.3,2024-04-02 19:19:09,Cumple,True
+1218,Impresora,3976.2,33.9,2024-04-03 03:08:16,Tarda en imprimir pero sirve para lo que lo necesito,True
+1024,Impresora,4542.94,37.0,2024-04-03 07:01:25,Bueno,True
+2142,Impresora,2778.5,21.0,2024-04-03 17:05:53,Bueno,True
+1754,Laptop,16024.98,50.5,2024-04-03 18:28:29,Nada que reportar,True
+1840,Impresora,2298.66,29.9,2024-04-03 20:04:09,Cumple,True
+2195,Mouse,341.94,4.4,2024-04-04 06:23:30,Bueno,True
+1601,Mouse,378.65,10.5,2024-04-04 07:36:20,Regular,True
+2156,Mouse,351.54,1.8,2024-04-04 23:16:15,"Excelente equipo, llego a tiempo y bien empacado",True
+2057,Monitor,3938.64,44.7,2024-04-05 08:31:56,Tarda en imprimir pero sirve para lo que lo necesito,True
+1195,Teclado,788.74,9.8,2024-04-05 11:09:34,Nada que reportar,True
+2163,Teclado,830.28,8.8,2024-04-05 17:41:11,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1924,Teclado,721.67,0.5,2024-04-05 23:30:19,"Excelente equipo, llego a tiempo y bien empacado",True
+1160,Teclado,584.3,6.8,2024-04-06 16:23:14,"Excelente equipo, llego a tiempo y bien empacado",True
+2226,Monitor,3323.29,33.2,2024-04-06 18:48:53,"Llego golpeado el empaque, el producto si funciona bien",True
+1744,Monitor,5600.51,33.2,2024-04-07 18:45:07,Tarda en imprimir pero sirve para lo que lo necesito,True
+2469,Impresora,3680.65,34.5,2024-04-07 20:39:44,"Llego golpeado el empaque, el producto si funciona bien",True
+1914,Laptop,15171.7,46.2,2024-04-07 21:06:32,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1394,Teclado,855.14,5.6,2024-04-08 07:25:07,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1908,Mouse,211.85,3.2,2024-04-08 12:42:23,"Llego golpeado el empaque, el producto si funciona bien",False
+1586,Mouse,414.56,7.9,2024-04-08 12:48:37,"Llego golpeado el empaque, el producto si funciona bien",True
+2117,Mouse,388.03,10.0,2024-04-08 18:41:29,"Llego golpeado el empaque, el producto si funciona bien",True
+1723,Laptop,14128.02,50.5,2024-04-08 21:44:54,Regular,True
+2484,Laptop,13709.37,59.0,2024-04-08 22:08:33,"Excelente equipo, llego a tiempo y bien empacado",True
+2119,Impresora,3667.59,27.6,2024-04-08 22:53:10,"Caro pero vale la pena, lo recomiendo ampliamente",False
+1353,Impresora,3489.19,24.3,2024-04-08 23:47:21,Nada que reportar,True
+1909,Mouse,402.68,7.0,2024-04-09 17:54:49,"Excelente equipo, llego a tiempo y bien empacado",True
+1210,Impresora,3136.47,34.0,2024-04-10 02:52:19,Regular,False
+1856,Monitor,3694.08,28.1,2024-04-10 05:47:56,Bueno,True
+2693,Impresora,3236.39,28.9,2024-04-11 13:12:31,Bueno,False
+2789,Mouse,347.99,2.2,2024-04-11 14:37:40,"Excelente equipo, llego a tiempo y bien empacado",True
+2342,Mouse,298.17,5.0,2024-04-11 21:15:33,Nada que reportar,True
+2411,Teclado,902.12,11.2,2024-04-12 09:33:12,Bueno,True
+2700,Impresora,2346.56,30.1,2024-04-12 14:52:27,Regular,True
+2273,Laptop,14189.12,46.1,2024-04-12 18:40:43,"Llego golpeado el empaque, el producto si funciona bien",True
+1047,Monitor,4714.25,29.1,2024-04-12 19:23:33,"Llego golpeado el empaque, el producto si funciona bien",True
+1654,Mouse,423.36,12.0,2024-04-12 19:59:28,"Llego golpeado el empaque, el producto si funciona bien",True
+2043,Mouse,332.4,10.5,2024-04-12 20:51:52,Regular,True
+1864,Mouse,342.11,7.2,2024-04-13 15:43:58,"Caro pero vale la pena, lo recomiendo ampliamente",False
+2352,Mouse,303.81,8.0,2024-04-13 17:50:51,Tarda en imprimir pero sirve para lo que lo necesito,True
+1086,Monitor,4556.85,32.5,2024-04-13 18:59:27,Bueno,True
+1259,Laptop,14623.81,49.6,2024-04-13 20:25:40,"Excelente equipo, llego a tiempo y bien empacado",True
+2176,Mouse,295.49,8.1,2024-04-13 20:41:34,Bueno,True
+2429,Laptop,13315.3,35.0,2024-04-13 22:33:15,Cumple,True
+2369,Mouse,320.84,10.7,2024-04-13 22:56:31,"Excelente equipo, llego a tiempo y bien empacado",True
+1594,Monitor,5085.96,41.8,2024-04-13 23:20:46,Regular,True
+2281,Laptop,14260.47,41.3,2024-04-15 18:35:15,"Llego golpeado el empaque, el producto si funciona bien",True
+2672,Laptop,16646.66,49.0,2024-04-15 21:21:46,"Excelente equipo, llego a tiempo y bien empacado",True
+1084,Monitor,6032.55,46.5,2024-04-15 21:56:35,Nada que reportar,True
+1293,Mouse,322.56,3.5,2024-04-16 03:08:59,Nada que reportar,True
+1596,Monitor,4657.11,32.6,2024-04-16 13:42:39,"Excelente equipo, llego a tiempo y bien empacado",True
+2645,Impresora,3244.52,27.8,2024-04-16 16:31:13,"Llego golpeado el empaque, el producto si funciona bien",True
+1194,Mouse,342.37,2.8,2024-04-16 22:10:02,Regular,True
+2566,Laptop,14849.62,46.4,2024-04-17 07:29:22,Bueno,True
+1604,Laptop,14107.5,36.9,2024-04-17 13:32:21,Nada que reportar,True
+1890,Impresora,3453.51,27.1,2024-04-17 13:36:13,Cumple,True
+1720,Impresora,3298.48,26.8,2024-04-17 16:45:31,Nada que reportar,True
+2179,Teclado,968.35,10.9,2024-04-18 10:30:07,"Llego golpeado el empaque, el producto si funciona bien",True
+2685,Impresora,2761.46,26.8,2024-04-18 11:51:34,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1183,Monitor,5554.58,34.6,2024-04-18 12:53:11,"Excelente equipo, llego a tiempo y bien empacado",True
+2548,Teclado,745.1,13.9,2024-04-18 20:06:10,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1161,Monitor,5783.1,47.2,2024-04-18 21:04:55,Cumple,True
+1726,Laptop,14262.64,45.9,2024-04-18 21:26:33,Regular,True
+1350,Laptop,14494.42,41.6,2024-04-19 08:23:52,"Llego golpeado el empaque, el producto si funciona bien",True
+1464,Laptop,13959.33,46.3,2024-04-19 22:43:04,Cumple,True
+1782,Impresora,2910.92,24.3,2024-04-20 17:01:03,"Excelente equipo, llego a tiempo y bien empacado",True
+2658,Impresora,3726.12,34.4,2024-04-20 17:10:41,Nada que reportar,True
+1748,Mouse,411.69,8.2,2024-04-20 19:39:53,"Llego golpeado el empaque, el producto si funciona bien",True
+1853,Teclado,860.63,10.4,2024-04-20 19:49:30,Nada que reportar,True
+1792,Teclado,876.94,11.7,2024-04-20 21:34:47,"Excelente equipo, llego a tiempo y bien empacado",True
+2715,Laptop,15712.26,27.4,2024-04-20 22:59:54,Tarda en imprimir pero sirve para lo que lo necesito,True
+1786,Teclado,847.68,7.1,2024-04-21 05:54:47,Bueno,True
+2518,Mouse,393.19,3.7,2024-04-21 07:00:15,Bueno,True
+1987,Mouse,353.69,7.5,2024-04-21 20:05:51,Cumple,True
+1337,Teclado,977.32,16.8,2024-04-22 19:35:28,Nada que reportar,True
+1860,Mouse,349.85,11.8,2024-04-22 19:41:16,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2462,Mouse,307.92,11.0,2024-04-23 00:42:30,"Llego golpeado el empaque, el producto si funciona bien",True
+1035,Impresora,3892.99,32.5,2024-04-23 05:35:56,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2453,Impresora,2799.18,20.9,2024-04-23 06:47:10,"Excelente equipo, llego a tiempo y bien empacado",True
+1470,Laptop,15791.36,38.0,2024-04-23 09:35:28,Cumple,True
+1788,Impresora,1721.03,22.1,2024-04-23 13:29:50,Cumple,True
+1467,Monitor,3188.48,32.1,2024-04-23 19:25:28,"Llego golpeado el empaque, el producto si funciona bien",True
+2203,Impresora,3300.92,19.0,2024-04-24 03:37:56,Regular,True
+2014,Laptop,13949.45,43.1,2024-04-24 11:21:31,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2215,Teclado,733.0,11.3,2024-04-24 20:33:38,Nada que reportar,True
+1536,Laptop,15632.97,36.7,2024-04-25 06:10:38,Bueno,True
+2291,Impresora,2817.23,33.3,2024-04-25 13:46:05,"Excelente equipo, llego a tiempo y bien empacado",True
+2404,Monitor,6219.39,35.4,2024-04-25 14:48:54,"Llego golpeado el empaque, el producto si funciona bien",True
+1231,Mouse,349.85,6.4,2024-04-25 19:32:07,"Excelente equipo, llego a tiempo y bien empacado",True
+1743,Laptop,16446.59,34.5,2024-04-25 21:54:48,Cumple,True
+2240,Impresora,4109.44,29.8,2024-04-25 21:55:05,"Excelente equipo, llego a tiempo y bien empacado",True
+2346,Teclado,790.68,4.7,2024-04-26 08:55:46,Bueno,True
+1114,Mouse,376.33,5.4,2024-04-26 11:16:41,"Excelente equipo, llego a tiempo y bien empacado",True
+1846,Mouse,381.14,6.1,2024-04-26 15:35:29,Regular,True
+1595,Monitor,5034.96,31.0,2024-04-26 21:24:13,Tarda en imprimir pero sirve para lo que lo necesito,True
+1416,Impresora,3420.18,19.5,2024-04-27 01:09:52,Nada que reportar,True
+1132,Laptop,14831.0,48.0,2024-04-27 22:06:55,"Llego golpeado el empaque, el producto si funciona bien",False
+1370,Laptop,16482.62,44.5,2024-04-28 00:52:25,Cumple,True
+2400,Teclado,695.78,8.0,2024-04-28 15:00:27,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1731,Mouse,402.0,5.5,2024-04-28 15:46:37,Tarda en imprimir pero sirve para lo que lo necesito,True
+2512,Laptop,17206.94,48.2,2024-04-28 16:29:19,Tarda en imprimir pero sirve para lo que lo necesito,True
+2776,Monitor,5490.4,49.6,2024-04-28 21:57:44,Regular,True
+1552,Laptop,15074.31,35.2,2024-04-28 22:38:57,Nada que reportar,True
+1927,Impresora,2722.42,18.7,2024-04-28 23:15:39,Cumple,True
+1617,Impresora,3214.7,37.0,2024-05-01 08:50:23,Regular,True
+2340,Mouse,267.57,5.9,2024-05-01 09:11:03,"Llego golpeado el empaque, el producto si funciona bien",True
+2149,Teclado,742.45,7.7,2024-05-01 10:42:05,"Excelente equipo, llego a tiempo y bien empacado",False
+2437,Monitor,5067.84,17.6,2024-05-01 17:57:44,"Excelente equipo, llego a tiempo y bien empacado",True
+1751,Laptop,13262.7,37.8,2024-05-01 22:51:36,Regular,True
+1007,Laptop,13521.7,49.1,2024-05-02 05:01:08,Cumple,False
+1801,Laptop,46169.18,64.4,2024-05-02 06:26:55,Cumple,True
+1825,Teclado,617.35,4.1,2024-05-02 21:54:36,"Excelente equipo, llego a tiempo y bien empacado",True
+2781,Laptop,19398.35,59.1,2024-05-02 22:37:12,Cumple,True
+1518,Laptop,14830.18,28.5,2024-05-02 23:33:30,"Llego golpeado el empaque, el producto si funciona bien",True
+1474,Impresora,4294.06,30.3,2024-05-03 06:33:03,Nada que reportar,True
+1843,Laptop,16088.41,49.9,2024-05-03 22:54:10,"Excelente equipo, llego a tiempo y bien empacado",True
+1962,Impresora,3013.94,25.0,2024-05-03 23:23:58,Cumple,True
+2165,Laptop,13732.45,52.0,2024-05-04 07:47:17,Tarda en imprimir pero sirve para lo que lo necesito,True
+2188,Teclado,836.88,10.1,2024-05-04 09:20:03,Regular,True
+1430,Teclado,775.64,5.0,2024-05-04 13:06:42,Bueno,True
+2695,Teclado,619.68,5.9,2024-05-04 13:10:59,Bueno,False
+1640,Teclado,788.12,10.2,2024-05-04 19:46:18,"Excelente equipo, llego a tiempo y bien empacado",True
+1207,Laptop,12773.83,37.3,2024-05-04 20:08:10,"Excelente equipo, llego a tiempo y bien empacado",True
+1583,Teclado,2078.32,5.1,2024-05-04 22:00:51,Nada que reportar,True
+1386,Monitor,4895.3,33.9,2024-05-05 07:04:40,Bueno,True
+2688,Mouse,366.54,6.7,2024-05-05 10:41:03,Cumple,True
+1410,Monitor,4001.28,30.9,2024-05-05 20:00:34,Nada que reportar,True
+2500,Laptop,16795.38,47.3,2024-05-06 08:58:11,Cumple,False
+2452,Mouse,384.04,8.7,2024-05-06 15:21:20,Cumple,True
+1599,Impresora,3832.3,25.3,2024-05-06 17:18:36,Regular,True
+2190,Mouse,456.85,9.2,2024-05-06 22:39:19,"Llego golpeado el empaque, el producto si funciona bien",True
+1981,Mouse,351.73,9.0,2024-05-07 13:43:10,Tarda en imprimir pero sirve para lo que lo necesito,True
+1759,Teclado,797.5,14.1,2024-05-07 21:14:36,Regular,True
+1102,Impresora,4112.83,29.7,2024-05-07 21:24:37,Cumple,False
+1668,Impresora,3712.12,34.6,2024-05-08 17:48:01,Nada que reportar,True
+1141,Laptop,34200.12,57.7,2024-05-09 09:03:39,Regular,False
+1482,Monitor,3803.62,20.8,2024-05-09 13:35:02,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2525,Teclado,680.52,10.5,2024-05-09 16:09:58,Tarda en imprimir pero sirve para lo que lo necesito,True
+1626,Laptop,13715.18,41.4,2024-05-10 17:06:16,"Excelente equipo, llego a tiempo y bien empacado",True
+1283,Impresora,3767.93,26.5,2024-05-10 21:11:40,Nada que reportar,False
+1130,Monitor,4625.54,29.9,2024-05-11 00:48:58,Nada que reportar,True
+2012,Teclado,733.18,10.6,2024-05-11 09:07:14,"Llego golpeado el empaque, el producto si funciona bien",True
+2683,Teclado,732.59,12.7,2024-05-11 14:28:25,Nada que reportar,True
+1166,Impresora,4572.44,33.4,2024-05-11 16:30:42,Tarda en imprimir pero sirve para lo que lo necesito,True
+1644,Monitor,5893.03,26.5,2024-05-11 18:52:49,Tarda en imprimir pero sirve para lo que lo necesito,True
+2657,Teclado,822.91,6.4,2024-05-11 20:43:53,Tarda en imprimir pero sirve para lo que lo necesito,True
+2006,Mouse,345.03,6.1,2024-05-11 22:24:29,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1175,Mouse,229.58,0.5,2024-05-12 01:56:54,Regular,False
+1228,Monitor,4973.06,25.9,2024-05-12 07:35:59,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2175,Teclado,687.46,8.2,2024-05-12 16:52:47,Regular,True
+1142,Impresora,3387.44,30.2,2024-05-12 20:05:55,Nada que reportar,True
+1517,Teclado,700.37,10.5,2024-05-12 21:45:46,Regular,True
+1990,Laptop,13432.73,42.8,2024-05-13 07:58:01,Nada que reportar,True
+1524,Mouse,340.27,7.7,2024-05-13 10:47:28,Bueno,True
+1274,Monitor,12862.96,34.3,2024-05-13 14:22:54,Nada que reportar,True
+2199,Laptop,13114.53,56.5,2024-05-13 18:58:27,"Llego golpeado el empaque, el producto si funciona bien",True
+2621,Teclado,1872.96,6.4,2024-05-14 01:47:55,Cumple,True
+2639,Mouse,388.53,11.6,2024-05-14 21:14:58,Cumple,True
+1456,Teclado,746.87,14.8,2024-05-14 21:42:21,Nada que reportar,True
+1701,Mouse,336.79,16.5,2024-05-14 23:10:45,Cumple,True
+2260,Mouse,370.69,5.5,2024-05-15 08:46:26,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2719,Mouse,409.24,11.0,2024-05-16 08:17:26,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2072,Mouse,291.08,7.4,2024-05-16 20:05:42,"Excelente equipo, llego a tiempo y bien empacado",True
+1078,Mouse,344.83,10.0,2024-05-16 22:48:41,Regular,True
+1831,Impresora,2346.63,22.5,2024-05-16 23:51:54,"Caro pero vale la pena, lo recomiendo ampliamente",False
+1785,Monitor,5432.63,31.4,2024-05-17 04:08:43,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2722,Mouse,305.55,6.4,2024-05-17 09:00:59,Regular,True
+2487,Teclado,806.61,9.8,2024-05-18 18:50:20,"Llego golpeado el empaque, el producto si funciona bien",True
+1632,Laptop,15242.65,64.1,2024-05-18 23:03:47,Cumple,True
+1241,Laptop,17138.32,56.4,2024-05-18 23:36:40,Tarda en imprimir pero sirve para lo que lo necesito,True
+2034,Monitor,5877.04,25.8,2024-05-19 07:00:53,Tarda en imprimir pero sirve para lo que lo necesito,True
+1045,Mouse,224.96,1.7,2024-05-19 09:33:31,Nada que reportar,True
+2594,Monitor,5239.21,46.9,2024-05-19 10:35:39,Regular,True
+2002,Laptop,15289.76,53.9,2024-05-19 16:35:11,Regular,True
+1815,Monitor,5155.64,26.1,2024-05-19 17:43:43,"Excelente equipo, llego a tiempo y bien empacado",True
+2463,Teclado,818.56,14.1,2024-05-19 19:33:57,Bueno,True
+1670,Monitor,8090.85,24.5,2024-05-19 21:20:31,"Excelente equipo, llego a tiempo y bien empacado",True
+1653,Teclado,960.45,14.3,2024-05-19 23:29:53,Regular,True
+1576,Teclado,807.31,9.6,2024-05-20 10:28:50,"Llego golpeado el empaque, el producto si funciona bien",True
+2733,Mouse,373.38,15.6,2024-05-20 15:26:32,Tarda en imprimir pero sirve para lo que lo necesito,True
+1523,Impresora,3865.9,35.6,2024-05-20 17:23:35,Nada que reportar,True
+1393,Mouse,348.52,3.4,2024-05-20 18:21:08,"Excelente equipo, llego a tiempo y bien empacado",True
+2327,Mouse,290.4,5.2,2024-05-21 00:33:41,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1541,Laptop,11835.67,48.8,2024-05-21 11:31:21,Cumple,True
+2314,Impresora,3063.77,21.9,2024-05-21 13:16:43,Nada que reportar,True
+2143,Laptop,16345.3,49.1,2024-05-21 13:35:24,Nada que reportar,False
+1230,Mouse,349.86,8.7,2024-05-21 14:09:08,"Llego golpeado el empaque, el producto si funciona bien",True
+1832,Teclado,827.66,6.3,2024-05-21 14:22:49,Tarda en imprimir pero sirve para lo que lo necesito,True
+2679,Laptop,14384.54,60.9,2024-05-21 16:56:02,Cumple,True
+2384,Laptop,17473.99,52.3,2024-05-21 20:59:58,Tarda en imprimir pero sirve para lo que lo necesito,True
+2592,Laptop,15817.28,48.3,2024-05-22 06:37:05,Tarda en imprimir pero sirve para lo que lo necesito,True
+2230,Teclado,768.69,5.4,2024-05-23 07:07:13,Cumple,True
+1442,Monitor,5869.14,35.3,2024-05-23 11:23:11,Tarda en imprimir pero sirve para lo que lo necesito,True
+1232,Impresora,3371.19,24.5,2024-05-23 15:06:33,Bueno,False
+1920,Laptop,16497.01,42.2,2024-05-23 17:11:50,Cumple,False
+1362,Impresora,3701.87,26.3,2024-05-23 19:55:57,Tarda en imprimir pero sirve para lo que lo necesito,True
+1862,Monitor,4922.89,29.5,2024-05-23 20:19:42,Nada que reportar,True
+1069,Mouse,393.87,10.2,2024-05-23 21:46:17,Cumple,True
+1113,Laptop,13133.2,22.3,2024-05-24 10:32:36,Cumple,True
+2581,Mouse,419.42,9.0,2024-05-25 11:47:19,"Excelente equipo, llego a tiempo y bien empacado",True
+2261,Mouse,342.02,13.0,2024-05-25 15:11:15,Tarda en imprimir pero sirve para lo que lo necesito,True
+2169,Monitor,5067.95,37.3,2024-05-25 17:15:12,Nada que reportar,True
+1074,Laptop,16412.27,56.4,2024-05-25 20:08:00,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1094,Impresora,3023.05,19.8,2024-05-25 21:55:53,Bueno,True
+2575,Impresora,4178.81,37.8,2024-05-26 01:19:05,Regular,True
+2472,Mouse,389.04,7.6,2024-05-26 10:58:48,Cumple,True
+1408,Mouse,466.49,10.6,2024-05-26 14:08:19,"Caro pero vale la pena, lo recomiendo ampliamente",False
+1101,Laptop,13295.7,51.5,2024-05-26 19:54:17,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2746,Monitor,6262.1,16.1,2024-05-26 21:00:28,Cumple,True
+1876,Mouse,368.04,7.2,2024-05-26 21:20:56,Nada que reportar,False
+1602,Laptop,14272.27,50.7,2024-05-26 22:23:52,Nada que reportar,True
+2664,Teclado,869.53,9.0,2024-05-27 06:19:12,"Excelente equipo, llego a tiempo y bien empacado",True
+2038,Laptop,16269.23,41.9,2024-05-27 12:35:41,Cumple,True
+1203,Teclado,815.18,10.2,2024-05-27 21:02:43,Bueno,True
+2470,Teclado,800.22,14.0,2024-05-27 21:21:33,"Excelente equipo, llego a tiempo y bien empacado",True
+1741,Laptop,16992.43,56.4,2024-05-28 07:48:39,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2728,Mouse,293.51,9.5,2024-05-28 09:34:48,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2476,Teclado,740.11,9.4,2024-05-28 14:08:38,"Llego golpeado el empaque, el producto si funciona bien",True
+1140,Teclado,775.03,10.7,2024-05-28 16:03:00,Nada que reportar,True
+2062,Monitor,4469.37,30.3,2024-05-28 16:59:16,Tarda en imprimir pero sirve para lo que lo necesito,True
+2252,Laptop,18245.37,66.9,2024-06-01 20:38:54,Regular,True
+1405,Teclado,705.83,7.0,2024-06-01 21:40:33,Nada que reportar,True
+2542,Monitor,5796.38,32.5,2024-06-01 23:13:05,Cumple,True
+1868,Mouse,313.51,3.5,2024-06-02 09:17:37,Cumple,True
+1739,Monitor,4699.53,26.7,2024-06-02 21:40:02,"Excelente equipo, llego a tiempo y bien empacado",True
+1200,Mouse,421.09,7.4,2024-06-03 09:22:59,Bueno,True
+1342,Laptop,14595.83,57.2,2024-06-03 13:47:18,"Excelente equipo, llego a tiempo y bien empacado",True
+2412,Monitor,5591.06,36.8,2024-06-03 16:00:27,Regular,True
+1042,Laptop,15999.83,47.9,2024-06-03 17:36:56,"Llego golpeado el empaque, el producto si funciona bien",True
+2765,Laptop,28947.49,41.6,2024-06-03 19:46:54,Bueno,True
+2428,Teclado,841.23,12.5,2024-06-03 21:43:41,Regular,True
+2125,Monitor,3913.86,34.0,2024-06-03 22:42:55,Nada que reportar,True
+1808,Monitor,4956.7,33.3,2024-06-04 17:45:47,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1316,Mouse,368.27,9.5,2024-06-04 22:56:11,Tarda en imprimir pero sirve para lo que lo necesito,True
+2359,Monitor,4119.26,30.6,2024-06-05 05:41:46,Cumple,True
+2556,Monitor,5768.66,41.4,2024-06-05 06:25:28,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1877,Laptop,16401.55,43.4,2024-06-05 16:45:29,Cumple,True
+2026,Monitor,6349.5,37.4,2024-06-05 17:34:34,Cumple,True
+2587,Mouse,284.2,7.8,2024-06-05 21:41:38,"Llego golpeado el empaque, el producto si funciona bien",True
+2407,Laptop,13819.51,52.0,2024-06-06 10:37:24,Nada que reportar,True
+1761,Monitor,4899.48,35.2,2024-06-06 20:37:28,Bueno,False
+1725,Teclado,627.03,3.1,2024-06-06 21:18:09,Regular,True
+1657,Monitor,7084.6,33.2,2024-06-07 00:30:00,Bueno,True
+1019,Mouse,398.77,12.9,2024-06-07 10:54:32,"Llego golpeado el empaque, el producto si funciona bien",True
+2110,Monitor,4488.62,20.5,2024-06-07 16:26:17,Tarda en imprimir pero sirve para lo que lo necesito,True
+1463,Mouse,284.58,10.0,2024-06-07 20:50:56,Regular,True
+1026,Teclado,888.01,8.9,2024-06-07 21:55:20,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2557,Impresora,4204.23,31.0,2024-06-07 22:42:48,Bueno,True
+2378,Monitor,6048.35,26.4,2024-06-07 23:55:19,Regular,True
+1693,Monitor,4945.21,31.9,2024-06-07 23:57:40,Bueno,True
+1096,Teclado,880.41,11.0,2024-06-08 03:47:53,"Caro pero vale la pena, lo recomiendo ampliamente",False
+1354,Impresora,3389.13,24.6,2024-06-08 19:14:52,"Excelente equipo, llego a tiempo y bien empacado",True
+2304,Laptop,13045.02,32.9,2024-06-09 10:12:06,Cumple,True
+1521,Teclado,871.02,13.8,2024-06-09 11:06:10,"Excelente equipo, llego a tiempo y bien empacado",True
+1763,Laptop,15415.15,39.2,2024-06-09 15:05:48,Tarda en imprimir pero sirve para lo que lo necesito,True
+2488,Teclado,668.9,7.9,2024-06-09 21:19:13,Nada que reportar,False
+2791,Teclado,914.82,9.8,2024-06-10 07:33:28,"Excelente equipo, llego a tiempo y bien empacado",True
+1515,Teclado,714.55,9.0,2024-06-10 13:04:06,Cumple,True
+1932,Mouse,382.15,7.7,2024-06-10 21:11:49,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2284,Laptop,15439.92,27.5,2024-06-10 21:52:53,"Excelente equipo, llego a tiempo y bien empacado",False
+1529,Monitor,6077.08,37.1,2024-06-11 09:21:59,Tarda en imprimir pero sirve para lo que lo necesito,True
+1261,Mouse,384.29,9.9,2024-06-11 21:59:00,Bueno,True
+1528,Mouse,214.72,5.0,2024-06-11 23:55:58,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2210,Monitor,4467.41,33.7,2024-06-12 14:56:41,Nada que reportar,True
+1378,Monitor,5387.1,38.9,2024-06-12 17:00:55,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2551,Laptop,17750.97,62.8,2024-06-12 17:20:15,Tarda en imprimir pero sirve para lo que lo necesito,True
+1415,Laptop,17280.69,60.0,2024-06-12 19:30:33,"Llego golpeado el empaque, el producto si funciona bien",True
+2108,Teclado,805.16,11.5,2024-06-14 03:56:55,Regular,True
+2628,Monitor,4329.41,29.9,2024-06-14 08:19:08,Cumple,True
+1221,Mouse,415.28,12.5,2024-06-14 16:12:06,Regular,True
+2502,Monitor,5792.44,37.8,2024-06-14 20:51:15,Tarda en imprimir pero sirve para lo que lo necesito,True
+1198,Mouse,289.21,1.8,2024-06-14 21:23:48,Nada que reportar,True
+1055,Mouse,333.9,10.1,2024-06-14 21:42:01,"Excelente equipo, llego a tiempo y bien empacado",True
+1351,Impresora,3255.59,25.8,2024-06-14 21:56:03,Nada que reportar,True
+1738,Teclado,907.67,11.8,2024-06-15 07:25:16,Nada que reportar,True
+2405,Laptop,14669.81,44.3,2024-06-15 08:59:54,Regular,True
+2615,Impresora,3228.88,26.3,2024-06-15 12:36:10,Nada que reportar,True
+2255,Impresora,2565.72,21.3,2024-06-15 16:03:45,Cumple,True
+1397,Impresora,3562.35,26.4,2024-06-15 20:40:02,Cumple,True
+2653,Mouse,486.86,8.7,2024-06-15 22:56:54,"Excelente equipo, llego a tiempo y bien empacado",True
+1099,Laptop,16168.51,53.3,2024-06-16 05:16:25,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1238,Monitor,4962.0,28.5,2024-06-16 07:39:12,Cumple,True
+1891,Mouse,418.55,8.8,2024-06-16 16:18:49,Tarda en imprimir pero sirve para lo que lo necesito,True
+1921,Monitor,5003.24,30.9,2024-06-16 19:15:11,Cumple,True
+2140,Mouse,384.76,8.7,2024-06-16 21:00:13,Bueno,True
+2554,Mouse,353.19,6.2,2024-06-17 12:19:30,Nada que reportar,False
+2158,Mouse,341.35,6.8,2024-06-18 10:28:08,Bueno,True
+1826,Laptop,12098.03,36.1,2024-06-18 13:12:58,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2256,Laptop,15635.58,50.9,2024-06-18 13:31:47,Nada que reportar,True
+1148,Monitor,5030.88,32.2,2024-06-18 20:37:03,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1341,Impresora,3552.33,24.9,2024-06-19 01:19:37,Regular,True
+1883,Mouse,348.85,4.1,2024-06-19 05:13:59,Tarda en imprimir pero sirve para lo que lo necesito,True
+2798,Monitor,6290.71,37.5,2024-06-19 09:41:57,Regular,True
+1236,Laptop,17728.43,56.3,2024-06-19 11:45:36,"Llego golpeado el empaque, el producto si funciona bien",True
+2274,Mouse,409.03,7.2,2024-06-19 11:49:58,Nada que reportar,True
+1224,Impresora,3595.98,32.4,2024-06-19 17:16:27,Cumple,True
+2778,Impresora,3455.17,21.6,2024-06-19 19:03:50,Nada que reportar,True
+1168,Mouse,449.49,5.8,2024-06-20 09:10:55,Cumple,True
+2506,Mouse,307.46,2.8,2024-06-20 17:57:40,Cumple,True
+1753,Laptop,13219.3,50.4,2024-06-20 19:24:34,Cumple,True
+2095,Laptop,17316.09,49.7,2024-06-21 07:41:25,"Llego golpeado el empaque, el producto si funciona bien",True
+1328,Laptop,12624.42,38.3,2024-06-21 08:57:35,"Llego golpeado el empaque, el producto si funciona bien",True
+1126,Teclado,900.41,6.3,2024-06-21 16:04:16,Tarda en imprimir pero sirve para lo que lo necesito,True
+1781,Teclado,792.21,7.6,2024-06-21 17:25:43,"Llego golpeado el empaque, el producto si funciona bien",True
+2293,Monitor,4685.14,16.6,2024-06-21 21:03:49,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1549,Laptop,15155.44,59.0,2024-06-21 22:55:02,Regular,True
+2185,Teclado,874.44,11.8,2024-06-21 23:17:26,Cumple,False
+1794,Monitor,4694.47,30.9,2024-06-22 04:39:23,Nada que reportar,True
+1453,Teclado,773.96,6.9,2024-06-22 18:26:20,"Excelente equipo, llego a tiempo y bien empacado",True
+1223,Laptop,34648.41,52.6,2024-06-22 19:24:13,Tarda en imprimir pero sirve para lo que lo necesito,True
+2745,Teclado,894.77,10.3,2024-06-22 20:03:42,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2787,Teclado,694.24,2.6,2024-06-22 20:32:56,Bueno,True
+1648,Teclado,791.6,11.0,2024-06-22 20:46:50,Cumple,True
+2285,Mouse,251.59,2.5,2024-06-22 21:27:56,Regular,True
+2694,Monitor,6143.64,39.2,2024-06-22 22:52:00,Regular,True
+1561,Teclado,644.52,4.2,2024-06-23 06:08:40,Nada que reportar,True
+1636,Mouse,335.28,9.7,2024-06-23 06:14:41,Nada que reportar,True
+1793,Laptop,16343.97,61.2,2024-06-23 11:20:08,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1885,Laptop,14438.99,45.3,2024-06-23 14:05:54,"Llego golpeado el empaque, el producto si funciona bien",True
+1356,Laptop,16687.62,52.3,2024-06-23 20:53:58,"Llego golpeado el empaque, el producto si funciona bien",True
+1836,Laptop,16124.71,66.8,2024-06-23 22:52:40,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1449,Teclado,573.06,7.9,2024-06-23 22:55:02,Regular,True
+2588,Impresora,4276.62,19.9,2024-06-24 03:22:32,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1489,Laptop,15604.95,39.9,2024-06-24 12:21:50,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2271,Laptop,15833.33,40.9,2024-06-24 20:34:39,"Excelente equipo, llego a tiempo y bien empacado",True
+2212,Teclado,806.57,6.0,2024-06-24 22:17:35,Tarda en imprimir pero sirve para lo que lo necesito,False
+1124,Teclado,951.67,10.2,2024-06-24 22:30:47,"Excelente equipo, llego a tiempo y bien empacado",True
+2797,Mouse,343.88,3.7,2024-06-24 22:44:36,Nada que reportar,True
+2562,Teclado,752.39,7.6,2024-06-25 22:44:28,Regular,True
+1237,Laptop,16853.99,53.6,2024-06-26 07:51:24,"Llego golpeado el empaque, el producto si funciona bien",True
+2424,Monitor,4747.2,23.5,2024-06-26 13:42:33,Nada que reportar,True
+2307,Laptop,43048.29,55.2,2024-06-27 11:06:10,Tarda en imprimir pero sirve para lo que lo necesito,True
+1619,Teclado,996.97,8.5,2024-06-27 11:49:54,Nada que reportar,True
+1373,Monitor,4384.57,22.2,2024-06-27 17:37:03,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1111,Monitor,5226.61,37.9,2024-06-27 20:55:43,Cumple,True
+2475,Impresora,3090.54,19.3,2024-06-27 23:02:56,Regular,True
+2473,Laptop,12452.19,42.6,2024-06-28 00:25:15,Tarda en imprimir pero sirve para lo que lo necesito,True
+2535,Impresora,3182.73,21.6,2024-06-28 09:30:08,Regular,True
+1032,Monitor,5199.94,34.4,2024-06-28 12:04:29,"Excelente equipo, llego a tiempo y bien empacado",True
+1358,Laptop,15613.27,37.0,2024-06-28 12:56:29,"Excelente equipo, llego a tiempo y bien empacado",True
+1580,Mouse,356.64,7.5,2024-06-28 14:44:58,"Llego golpeado el empaque, el producto si funciona bien",True
+2501,Teclado,671.38,2.6,2024-06-28 21:11:41,Nada que reportar,True
+2687,Laptop,14104.96,36.9,2024-07-01 10:50:06,"Excelente equipo, llego a tiempo y bien empacado",True
+2586,Monitor,5149.48,23.0,2024-07-01 18:32:14,Cumple,True
+2341,Monitor,4300.51,25.4,2024-07-01 19:55:55,Cumple,True
+2399,Laptop,13368.83,53.0,2024-07-01 20:15:41,Tarda en imprimir pero sirve para lo que lo necesito,False
+1904,Laptop,12168.25,47.3,2024-07-02 01:56:59,Nada que reportar,True
+1641,Laptop,13935.18,42.1,2024-07-02 09:21:42,Regular,True
+1664,Monitor,5007.18,31.5,2024-07-02 10:10:44,"Excelente equipo, llego a tiempo y bien empacado",True
+2010,Monitor,5103.49,34.0,2024-07-02 12:24:24,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1439,Monitor,5321.01,41.5,2024-07-02 14:11:11,Cumple,True
+2431,Laptop,14803.65,48.1,2024-07-02 17:00:34,Bueno,True
+1159,Monitor,4494.8,21.7,2024-07-02 20:55:59,"Llego golpeado el empaque, el producto si funciona bien",True
+1625,Teclado,891.6,4.8,2024-07-02 21:03:46,Bueno,True
+2740,Laptop,16245.75,69.8,2024-07-02 21:17:38,"Llego golpeado el empaque, el producto si funciona bien",True
+2499,Mouse,323.84,10.2,2024-07-02 21:32:37,Nada que reportar,True
+2482,Teclado,863.46,12.7,2024-07-03 21:34:45,"Llego golpeado el empaque, el producto si funciona bien",True
+1612,Monitor,4604.0,48.8,2024-07-04 09:22:23,Bueno,True
+1991,Mouse,303.93,8.9,2024-07-04 13:44:53,Cumple,True
+1422,Teclado,938.92,12.1,2024-07-04 22:06:20,Cumple,True
+2702,Mouse,378.18,7.3,2024-07-04 23:19:40,Tarda en imprimir pero sirve para lo que lo necesito,True
+2128,Mouse,344.57,6.3,2024-07-04 23:43:52,Nada que reportar,True
+2603,Mouse,372.67,8.4,2024-07-05 04:53:00,"Llego golpeado el empaque, el producto si funciona bien",True
+1425,Teclado,828.89,12.7,2024-07-05 05:08:54,"Excelente equipo, llego a tiempo y bien empacado",True
+1256,Monitor,4189.19,32.3,2024-07-05 11:07:47,Nada que reportar,True
+2306,Laptop,15607.47,43.3,2024-07-05 15:03:10,Bueno,True
+1522,Mouse,326.54,12.3,2024-07-05 15:15:09,"Llego golpeado el empaque, el producto si funciona bien",False
+1297,Impresora,3966.54,29.7,2024-07-05 17:09:27,Bueno,True
+2141,Mouse,361.36,3.3,2024-07-05 17:23:13,Nada que reportar,True
+2550,Monitor,4998.15,35.2,2024-07-05 20:35:21,Regular,True
+2602,Teclado,1014.31,9.9,2024-07-05 20:39:27,Bueno,True
+1507,Teclado,709.48,7.7,2024-07-05 20:48:05,Nada que reportar,True
+1066,Laptop,15115.06,63.3,2024-07-05 22:36:13,Regular,True
+2423,Monitor,5119.75,34.0,2024-07-06 05:00:57,Nada que reportar,True
+1205,Impresora,2403.1,15.7,2024-07-06 06:44:09,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1065,Teclado,802.92,7.2,2024-07-06 12:58:08,Cumple,True
+2710,Impresora,6886.76,28.6,2024-07-06 23:46:54,Regular,True
+2598,Mouse,270.07,5.6,2024-07-07 10:40:37,Bueno,True
+1128,Laptop,13787.09,43.9,2024-07-07 15:58:16,Nada que reportar,True
+1127,Monitor,4558.39,22.0,2024-07-07 19:21:29,Regular,False
+1930,Teclado,916.1,8.7,2024-07-07 22:22:13,Regular,True
+2015,Teclado,648.85,12.1,2024-07-08 06:36:58,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1269,Teclado,820.79,11.5,2024-07-08 11:38:28,Tarda en imprimir pero sirve para lo que lo necesito,True
+1548,Monitor,5170.48,37.8,2024-07-08 14:09:52,Tarda en imprimir pero sirve para lo que lo necesito,True
+1666,Teclado,816.03,11.2,2024-07-08 21:21:05,Bueno,True
+2071,Impresora,4724.59,24.3,2024-07-08 21:48:47,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1848,Impresora,3920.99,34.2,2024-07-08 23:48:17,"Llego golpeado el empaque, el producto si funciona bien",True
+2049,Teclado,914.5,8.2,2024-07-09 20:24:06,Cumple,True
+1296,Mouse,1014.91,11.6,2024-07-10 15:09:05,Regular,True
+1477,Monitor,5218.3,47.0,2024-07-10 21:46:26,Tarda en imprimir pero sirve para lo que lo necesito,True
+1623,Impresora,4327.16,29.1,2024-07-11 13:06:20,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1931,Mouse,327.49,4.6,2024-07-11 17:42:22,"Llego golpeado el empaque, el producto si funciona bien",True
+1245,Teclado,1240.55,8.5,2024-07-11 17:49:55,Tarda en imprimir pero sirve para lo que lo necesito,True
+1488,Laptop,13783.28,59.2,2024-07-11 17:53:34,Cumple,True
+2513,Teclado,999.71,8.2,2024-07-11 21:38:24,Cumple,True
+2067,Laptop,15306.59,57.2,2024-07-11 22:43:01,Cumple,True
+1950,Monitor,5014.98,35.4,2024-07-12 07:16:03,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1344,Teclado,987.12,9.0,2024-07-12 12:41:05,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2430,Monitor,5651.88,19.1,2024-07-12 16:14:03,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2017,Impresora,3290.43,31.0,2024-07-12 19:10:06,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1519,Teclado,646.31,11.9,2024-07-12 20:45:29,"Llego golpeado el empaque, el producto si funciona bien",True
+2317,Laptop,14030.24,46.4,2024-07-12 21:38:30,Tarda en imprimir pero sirve para lo que lo necesito,True
+1661,Laptop,15433.78,51.2,2024-07-13 07:41:56,Bueno,True
+1680,Mouse,361.94,9.6,2024-07-13 09:52:11,Cumple,True
+1655,Mouse,298.19,5.8,2024-07-13 11:06:07,"Llego golpeado el empaque, el producto si funciona bien",True
+2037,Monitor,5096.69,33.9,2024-07-13 12:59:38,"Excelente equipo, llego a tiempo y bien empacado",True
+1305,Impresora,3541.51,20.1,2024-07-13 13:40:44,Nada que reportar,True
+2220,Monitor,5143.67,29.9,2024-07-13 22:36:38,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1615,Monitor,6223.58,33.3,2024-07-14 16:45:38,"Caro pero vale la pena, lo recomiendo ampliamente",False
+1371,Mouse,414.7,7.5,2024-07-14 18:00:45,Cumple,True
+1018,Impresora,3862.58,23.3,2024-07-14 21:00:31,"Excelente equipo, llego a tiempo y bien empacado",True
+1500,Mouse,283.99,9.8,2024-07-14 23:21:18,"Llego golpeado el empaque, el producto si funciona bien",True
+1630,Impresora,2924.13,31.3,2024-07-15 12:38:30,"Excelente equipo, llego a tiempo y bien empacado",True
+1332,Monitor,5090.57,22.6,2024-07-15 15:36:26,Nada que reportar,True
+2677,Monitor,5658.41,23.3,2024-07-15 19:00:18,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1209,Impresora,2429.92,23.8,2024-07-15 21:19:05,Bueno,True
+1979,Monitor,5097.32,34.1,2024-07-16 04:37:38,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1240,Laptop,16434.92,38.9,2024-07-16 14:34:44,Regular,True
+1573,Laptop,14712.15,36.3,2024-07-17 11:45:22,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1525,Laptop,16281.24,50.9,2024-07-17 21:09:23,Nada que reportar,True
+1646,Laptop,12232.36,49.3,2024-07-18 08:06:19,Bueno,True
+1676,Laptop,19702.21,60.3,2024-07-18 23:46:02,"Llego golpeado el empaque, el producto si funciona bien",False
+1079,Laptop,13632.42,43.8,2024-07-19 10:57:10,Tarda en imprimir pero sirve para lo que lo necesito,True
+2088,Teclado,867.33,10.2,2024-07-19 17:40:43,Bueno,True
+2680,Monitor,5784.38,30.7,2024-07-19 20:50:19,Cumple,False
+1973,Mouse,405.75,5.3,2024-07-19 20:53:12,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2595,Impresora,3616.78,36.7,2024-07-19 23:11:58,"Excelente equipo, llego a tiempo y bien empacado",True
+1309,Teclado,768.05,11.2,2024-07-19 23:40:23,Bueno,True
+2737,Impresora,2919.61,32.0,2024-07-20 02:40:15,"Excelente equipo, llego a tiempo y bien empacado",True
+2171,Teclado,689.14,4.2,2024-07-20 20:32:47,"Llego golpeado el empaque, el producto si funciona bien",True
+1270,Monitor,5693.42,39.6,2024-07-20 21:03:25,Nada que reportar,True
+1779,Monitor,4169.08,27.6,2024-07-21 04:35:46,"Llego golpeado el empaque, el producto si funciona bien",True
+1772,Mouse,395.99,11.5,2024-07-21 09:08:16,Cumple,True
+2391,Monitor,5326.57,36.0,2024-07-21 22:41:53,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2489,Teclado,680.67,7.0,2024-07-22 17:59:36,Regular,True
+2173,Mouse,380.29,8.6,2024-07-22 18:07:43,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1308,Monitor,4529.05,30.8,2024-07-22 18:35:19,"Llego golpeado el empaque, el producto si funciona bien",True
+1363,Monitor,4871.26,17.0,2024-07-23 01:22:47,Nada que reportar,True
+2660,Teclado,769.4,13.3,2024-07-23 09:53:42,Cumple,True
+2459,Mouse,263.55,3.6,2024-07-23 17:06:57,"Llego golpeado el empaque, el producto si funciona bien",True
+1025,Monitor,5671.48,35.6,2024-07-23 20:22:35,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1863,Impresora,3328.89,26.5,2024-07-23 23:43:40,"Llego golpeado el empaque, el producto si funciona bien",True
+2436,Laptop,18174.74,46.2,2024-07-24 15:06:19,Nada que reportar,True
+1938,Teclado,667.1,9.8,2024-07-24 19:27:36,Cumple,True
+2712,Laptop,14490.52,41.9,2024-07-25 07:35:11,"Caro pero vale la pena, lo recomiendo ampliamente",False
+2082,Laptop,12236.2,31.7,2024-07-25 13:17:59,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2547,Teclado,738.36,8.7,2024-07-25 14:23:43,Tarda en imprimir pero sirve para lo que lo necesito,True
+2736,Mouse,404.55,10.0,2024-07-25 15:55:02,Bueno,False
+2389,Mouse,276.52,8.1,2024-07-25 16:53:10,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2527,Mouse,382.9,9.9,2024-07-25 17:18:53,Tarda en imprimir pero sirve para lo que lo necesito,False
+1689,Impresora,3494.57,36.2,2024-07-25 22:28:21,Nada que reportar,True
+2432,Impresora,3347.89,36.3,2024-07-25 23:35:00,"Excelente equipo, llego a tiempo y bien empacado",True
+2052,Laptop,16773.14,52.5,2024-07-26 05:07:41,Nada que reportar,True
+2366,Mouse,407.86,9.0,2024-07-26 12:35:23,Regular,True
+1964,Laptop,14745.44,37.5,2024-07-26 17:01:37,Nada que reportar,True
+2344,Teclado,777.67,6.8,2024-07-26 20:41:42,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1040,Laptop,10524.6,49.3,2024-07-26 21:00:06,Regular,False
+2668,Impresora,3614.46,32.7,2024-07-26 21:39:06,"Llego golpeado el empaque, el producto si funciona bien",True
+2265,Impresora,3650.32,31.3,2024-07-26 22:04:39,Bueno,False
+1540,Monitor,5281.05,31.5,2024-07-27 07:18:10,Tarda en imprimir pero sirve para lo que lo necesito,True
+2282,Mouse,402.41,3.2,2024-07-27 07:51:05,Cumple,True
+1698,Impresora,3378.16,33.7,2024-07-27 13:31:02,Nada que reportar,True
+2296,Teclado,855.18,9.1,2024-07-27 14:29:00,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1610,Impresora,3041.61,38.6,2024-07-27 17:07:17,Regular,True
+2174,Monitor,3851.11,36.6,2024-07-28 06:43:56,Regular,True
+2324,Laptop,41796.89,59.5,2024-07-28 13:10:39,"Caro pero vale la pena, lo recomiendo ampliamente",False
+1276,Impresora,3269.34,30.2,2024-08-01 13:27:51,Cumple,True
+1650,Monitor,4515.3,19.8,2024-08-01 13:42:46,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1255,Teclado,817.23,10.2,2024-08-01 14:16:07,Nada que reportar,True
+2576,Laptop,12095.13,51.4,2024-08-01 17:08:00,"Llego golpeado el empaque, el producto si funciona bien",True
+2727,Teclado,686.86,9.8,2024-08-01 21:10:53,Cumple,True
+1878,Mouse,291.47,7.0,2024-08-01 21:21:24,"Caro pero vale la pena, lo recomiendo ampliamente",False
+1423,Laptop,16132.17,46.4,2024-08-01 23:11:27,Nada que reportar,False
+2326,Mouse,352.34,10.2,2024-08-02 00:06:40,Tarda en imprimir pero sirve para lo que lo necesito,True
+2674,Monitor,4332.62,34.1,2024-08-02 05:39:48,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1571,Monitor,5114.64,30.4,2024-08-02 15:53:07,Cumple,True
+1499,Teclado,464.37,2.7,2024-08-02 21:24:16,Tarda en imprimir pero sirve para lo que lo necesito,True
+2593,Mouse,352.25,15.4,2024-08-02 22:26:16,Cumple,True
+2723,Mouse,395.32,5.8,2024-08-03 03:25:12,"Llego golpeado el empaque, el producto si funciona bien",True
+1103,Mouse,463.23,6.6,2024-08-03 05:11:28,Tarda en imprimir pero sirve para lo que lo necesito,True
+2539,Monitor,6185.84,37.9,2024-08-03 09:28:39,Bueno,True
+1714,Mouse,278.61,10.0,2024-08-03 10:59:57,Cumple,True
+1787,Laptop,16772.24,47.9,2024-08-03 19:47:42,Regular,True
+2706,Teclado,683.01,12.6,2024-08-03 21:24:10,"Excelente equipo, llego a tiempo y bien empacado",True
+2408,Monitor,5032.78,36.1,2024-08-03 21:28:15,Regular,True
+2196,Teclado,838.12,5.6,2024-08-03 22:10:06,"Caro pero vale la pena, lo recomiendo ampliamente",False
+1202,Laptop,14834.74,60.7,2024-08-04 02:01:43,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1762,Impresora,3667.95,31.1,2024-08-04 04:32:29,Bueno,True
+2339,Mouse,378.74,5.7,2024-08-04 10:16:34,Tarda en imprimir pero sirve para lo que lo necesito,True
+1516,Teclado,1516.52,8.7,2024-08-04 13:01:29,Nada que reportar,False
+1940,Mouse,335.15,7.9,2024-08-04 14:23:59,Bueno,True
+2521,Laptop,15487.91,44.9,2024-08-04 15:53:46,Regular,True
+1152,Monitor,4541.2,32.6,2024-08-04 23:53:31,Regular,True
+2358,Laptop,13687.43,47.6,2024-08-05 07:25:21,Cumple,True
+1861,Impresora,3975.99,13.8,2024-08-05 09:06:15,Cumple,True
+2193,Monitor,4155.44,28.2,2024-08-05 10:45:22,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1665,Monitor,5779.21,29.1,2024-08-05 12:54:37,Tarda en imprimir pero sirve para lo que lo necesito,True
+2609,Mouse,281.46,5.0,2024-08-05 20:03:14,"Excelente equipo, llego a tiempo y bien empacado",True
+1383,Monitor,6055.25,40.0,2024-08-07 08:06:03,"Excelente equipo, llego a tiempo y bien empacado",True
+1162,Mouse,353.24,10.4,2024-08-07 18:56:07,"Llego golpeado el empaque, el producto si funciona bien",True
+2177,Teclado,737.35,10.3,2024-08-07 20:45:36,Bueno,False
+1567,Teclado,940.1,3.1,2024-08-08 12:58:30,Tarda en imprimir pero sirve para lo que lo necesito,True
+2585,Laptop,15100.3,51.1,2024-08-08 13:22:13,"Excelente equipo, llego a tiempo y bien empacado",True
+2563,Mouse,340.77,5.4,2024-08-08 19:15:38,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1972,Laptop,15944.38,56.8,2024-08-09 18:10:30,Bueno,True
+1659,Laptop,12699.48,29.8,2024-08-09 18:47:05,"Caro pero vale la pena, lo recomiendo ampliamente",False
+1800,Impresora,3462.89,25.4,2024-08-09 20:05:56,"Excelente equipo, llego a tiempo y bien empacado",False
+2398,Monitor,4069.7,32.8,2024-08-09 20:28:44,Bueno,True
+2007,Monitor,4789.81,39.4,2024-08-09 21:48:26,"Llego golpeado el empaque, el producto si funciona bien",True
+1056,Teclado,712.8,6.6,2024-08-10 15:17:31,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2659,Teclado,787.98,10.9,2024-08-10 17:18:29,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1307,Impresora,3361.45,30.7,2024-08-10 17:25:28,Tarda en imprimir pero sirve para lo que lo necesito,True
+2793,Impresora,3699.3,32.2,2024-08-10 20:03:49,"Llego golpeado el empaque, el producto si funciona bien",True
+2596,Mouse,394.15,11.4,2024-08-10 20:09:35,Cumple,True
+1060,Laptop,15583.89,62.8,2024-08-10 21:39:17,Tarda en imprimir pero sirve para lo que lo necesito,False
+1758,Monitor,5602.91,24.3,2024-08-10 22:08:00,"Excelente equipo, llego a tiempo y bien empacado",True
+2474,Mouse,492.61,6.5,2024-08-10 23:24:23,Tarda en imprimir pero sirve para lo que lo necesito,True
+2425,Mouse,314.87,7.0,2024-08-11 12:00:16,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1674,Mouse,297.97,5.5,2024-08-11 23:35:40,Cumple,True
+1005,Laptop,13511.94,49.7,2024-08-12 11:11:46,"Excelente equipo, llego a tiempo y bien empacado",True
+2670,Mouse,351.02,9.5,2024-08-12 11:15:52,Nada que reportar,True
+1313,Impresora,3848.53,18.4,2024-08-12 11:55:20,Bueno,True
+1258,Teclado,916.52,5.4,2024-08-12 13:38:13,Nada que reportar,True
+1977,Monitor,6171.08,33.5,2024-08-12 21:28:46,Tarda en imprimir pero sirve para lo que lo necesito,True
+2112,Laptop,17346.7,54.6,2024-08-13 14:23:08,Bueno,True
+1651,Impresora,3948.33,29.9,2024-08-13 18:41:18,Tarda en imprimir pero sirve para lo que lo necesito,True
+2456,Monitor,5939.97,42.0,2024-08-13 20:15:47,"Excelente equipo, llego a tiempo y bien empacado",True
+1368,Laptop,15864.05,52.4,2024-08-13 20:54:23,Regular,True
+2381,Teclado,1009.32,15.0,2024-08-13 22:07:37,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2191,Monitor,3765.19,32.3,2024-08-13 22:22:16,Nada que reportar,True
+2777,Monitor,4806.36,27.7,2024-08-14 02:37:09,Nada que reportar,True
+2409,Teclado,630.63,6.3,2024-08-14 03:26:50,"Excelente equipo, llego a tiempo y bien empacado",False
+2466,Laptop,14959.24,48.9,2024-08-14 13:25:51,Regular,False
+2370,Teclado,834.17,10.9,2024-08-14 22:20:22,"Llego golpeado el empaque, el producto si funciona bien",True
+1608,Laptop,12911.03,40.0,2024-08-14 22:31:25,"Llego golpeado el empaque, el producto si funciona bien",True
+1824,Teclado,790.59,7.0,2024-08-15 12:16:09,"Llego golpeado el empaque, el producto si funciona bien",True
+2619,Monitor,4317.99,38.7,2024-08-15 22:52:55,Cumple,True
+1869,Teclado,634.83,7.9,2024-08-16 04:43:35,"Excelente equipo, llego a tiempo y bien empacado",True
+1214,Mouse,341.68,11.5,2024-08-16 18:50:33,Bueno,True
+1645,Laptop,16126.89,50.7,2024-08-16 20:13:29,Bueno,True
+1235,Mouse,314.54,8.3,2024-08-16 20:13:49,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1951,Mouse,318.49,6.6,2024-08-16 21:59:13,Nada que reportar,True
+2443,Mouse,284.84,8.0,2024-08-16 23:28:38,Cumple,True
+1092,Mouse,312.94,7.1,2024-08-17 00:44:33,"Llego golpeado el empaque, el producto si funciona bien",True
+2100,Laptop,15183.96,54.6,2024-08-17 07:10:43,"Excelente equipo, llego a tiempo y bien empacado",False
+2036,Mouse,365.02,4.9,2024-08-17 11:21:12,"Llego golpeado el empaque, el producto si funciona bien",True
+1486,Monitor,5466.55,36.0,2024-08-17 21:32:32,Regular,False
+1889,Mouse,388.27,5.8,2024-08-17 23:08:27,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2580,Monitor,4601.08,27.3,2024-08-17 23:42:36,Cumple,True
+1859,Monitor,5237.57,34.8,2024-08-18 03:54:22,Regular,True
+1303,Monitor,5141.88,30.6,2024-08-18 12:08:00,"Llego golpeado el empaque, el producto si funciona bien",True
+1165,Teclado,722.46,11.8,2024-08-18 19:44:36,"Llego golpeado el empaque, el producto si funciona bien",True
+2632,Teclado,663.47,6.3,2024-08-19 06:02:56,Bueno,True
+2604,Monitor,4768.04,35.4,2024-08-19 08:31:38,Bueno,True
+2504,Impresora,4713.09,24.5,2024-08-19 12:13:02,"Llego golpeado el empaque, el producto si funciona bien",True
+1983,Mouse,503.74,7.0,2024-08-19 13:01:36,Cumple,True
+2247,Monitor,5890.97,40.4,2024-08-19 14:41:48,Bueno,True
+1016,Mouse,250.0,7.5,2024-08-19 16:11:27,Cumple,True
+1592,Impresora,3952.99,36.2,2024-08-19 16:43:38,Nada que reportar,True
+1156,Teclado,1002.57,11.4,2024-08-19 18:02:46,Nada que reportar,True
+2410,Laptop,14210.16,47.5,2024-08-20 07:10:44,Nada que reportar,True
+2362,Monitor,4495.87,27.0,2024-08-20 09:32:19,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2063,Mouse,427.68,6.9,2024-08-20 10:18:50,"Excelente equipo, llego a tiempo y bien empacado",True
+2481,Mouse,273.3,2.2,2024-08-20 18:09:26,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1547,Mouse,351.19,6.8,2024-08-21 17:28:33,"Llego golpeado el empaque, el producto si funciona bien",True
+1151,Laptop,13506.89,58.7,2024-08-21 18:05:03,Regular,True
+1380,Monitor,4670.65,21.9,2024-08-22 11:07:13,"Excelente equipo, llego a tiempo y bien empacado",True
+1189,Mouse,354.38,2.8,2024-08-22 12:42:06,Cumple,True
+2764,Impresora,2748.06,13.9,2024-08-22 14:57:24,Tarda en imprimir pero sirve para lo que lo necesito,True
+1179,Monitor,4761.96,27.3,2024-08-22 17:59:33,"Llego golpeado el empaque, el producto si funciona bien",True
+1490,Laptop,15824.42,43.3,2024-08-22 20:16:00,Nada que reportar,True
+2667,Mouse,267.87,11.6,2024-08-22 21:33:15,Tarda en imprimir pero sirve para lo que lo necesito,True
+1119,Teclado,757.03,8.5,2024-08-22 21:41:56,Regular,True
+2103,Mouse,388.12,11.1,2024-08-22 22:36:01,"Llego golpeado el empaque, el producto si funciona bien",True
+1578,Mouse,309.79,6.3,2024-08-22 22:54:02,Nada que reportar,True
+2480,Laptop,15992.76,60.2,2024-08-23 01:44:03,Tarda en imprimir pero sirve para lo que lo necesito,True
+1734,Mouse,356.46,6.3,2024-08-23 03:02:39,Cumple,True
+1331,Monitor,4831.12,43.7,2024-08-23 11:56:53,Nada que reportar,True
+1039,Mouse,336.94,5.5,2024-08-23 19:25:59,Regular,False
+2379,Mouse,459.82,15.8,2024-08-23 21:02:29,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1465,Laptop,14904.24,53.5,2024-08-23 21:35:04,Tarda en imprimir pero sirve para lo que lo necesito,True
+1978,Impresora,4036.56,16.3,2024-08-24 01:30:47,Regular,True
+2243,Monitor,3299.95,32.1,2024-08-24 13:55:22,Nada que reportar,True
+2345,Teclado,719.72,9.7,2024-08-25 03:46:09,Cumple,True
+1512,Impresora,3704.06,20.0,2024-08-25 12:33:47,Nada que reportar,True
+1448,Mouse,396.66,3.3,2024-08-25 15:30:46,"Llego golpeado el empaque, el producto si funciona bien",False
+2600,Teclado,624.06,10.2,2024-08-25 16:11:08,Bueno,True
+2753,Impresora,3846.38,31.2,2024-08-25 19:53:41,Nada que reportar,True
+1707,Teclado,881.06,16.1,2024-08-25 22:42:29,Bueno,True
+1795,Laptop,15844.73,40.2,2024-08-26 01:33:47,Cumple,True
+1271,Laptop,16088.94,36.3,2024-08-26 03:17:22,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1417,Impresora,3772.25,25.9,2024-08-26 16:34:46,"Llego golpeado el empaque, el producto si funciona bien",True
+2611,Impresora,3649.25,34.0,2024-08-26 18:47:30,Regular,True
+1901,Impresora,3216.62,22.9,2024-08-26 22:14:01,Tarda en imprimir pero sirve para lo que lo necesito,True
+2353,Teclado,742.72,6.8,2024-08-27 19:45:48,Tarda en imprimir pero sirve para lo que lo necesito,True
+1613,Laptop,12029.7,41.5,2024-08-28 10:32:20,"Excelente equipo, llego a tiempo y bien empacado",True
+2701,Mouse,379.31,9.7,2024-08-28 12:30:12,"Excelente equipo, llego a tiempo y bien empacado",True
+2782,Impresora,3234.09,22.1,2024-08-28 17:19:27,Regular,True
+1085,Impresora,3664.95,23.3,2024-08-28 19:20:58,Nada que reportar,True
+1770,Teclado,920.58,9.3,2024-09-01 15:04:26,Regular,True
+2654,Teclado,790.34,9.7,2024-09-01 20:30:05,Regular,True
+2168,Monitor,3981.21,44.9,2024-09-01 20:54:23,Bueno,False
+2607,Laptop,16392.94,40.4,2024-09-01 22:23:56,Bueno,False
+1450,Teclado,679.91,10.5,2024-09-02 14:59:26,"Excelente equipo, llego a tiempo y bien empacado",True
+2078,Mouse,405.64,3.7,2024-09-02 21:13:53,"Llego golpeado el empaque, el producto si funciona bien",True
+1199,Laptop,17358.13,48.2,2024-09-02 22:01:22,"Excelente equipo, llego a tiempo y bien empacado",False
+1250,Mouse,336.17,11.4,2024-09-02 23:31:09,Cumple,True
+1382,Monitor,4621.82,34.5,2024-09-03 00:51:32,Regular,True
+1011,Monitor,5230.6,37.8,2024-09-03 07:45:15,Tarda en imprimir pero sirve para lo que lo necesito,True
+1835,Teclado,2759.74,9.6,2024-09-03 20:07:37,Cumple,True
+2716,Mouse,383.15,7.2,2024-09-03 23:08:09,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2633,Laptop,15943.74,44.4,2024-09-04 07:18:08,"Llego golpeado el empaque, el producto si funciona bien",True
+1473,Teclado,852.9,10.0,2024-09-04 10:33:08,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2249,Mouse,451.81,4.3,2024-09-04 13:09:22,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1851,Impresora,3783.31,20.2,2024-09-04 15:29:38,Regular,True
+2024,Mouse,285.47,11.0,2024-09-04 20:51:41,"Llego golpeado el empaque, el producto si funciona bien",True
+2553,Laptop,11436.34,54.7,2024-09-04 21:23:40,Cumple,True
+1333,Monitor,5023.12,23.2,2024-09-05 12:34:15,"Excelente equipo, llego a tiempo y bien empacado",False
+2373,Laptop,15192.21,50.8,2024-09-05 16:00:28,Cumple,True
+1600,Teclado,1952.67,9.6,2024-09-05 22:01:25,Cumple,True
+1992,Monitor,4564.05,24.8,2024-09-05 23:34:33,"Llego golpeado el empaque, el producto si funciona bien",True
+1089,Laptop,17834.62,53.7,2024-09-06 04:17:10,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2666,Mouse,273.93,8.1,2024-09-06 10:58:39,"Excelente equipo, llego a tiempo y bien empacado",True
+1414,Mouse,414.47,6.4,2024-09-06 12:51:43,"Excelente equipo, llego a tiempo y bien empacado",True
+1647,Mouse,311.18,11.1,2024-09-06 19:56:36,Cumple,True
+1188,Teclado,680.64,11.5,2024-09-06 20:15:02,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1700,Monitor,6056.34,34.8,2024-09-06 20:15:44,Tarda en imprimir pero sirve para lo que lo necesito,True
+2322,Monitor,4417.34,25.2,2024-09-06 21:56:52,Regular,True
+2578,Teclado,1044.85,5.1,2024-09-06 23:41:12,Tarda en imprimir pero sirve para lo que lo necesito,True
+1247,Laptop,14788.64,56.4,2024-09-07 11:31:37,"Llego golpeado el empaque, el producto si funciona bien",True
+1115,Teclado,749.94,15.3,2024-09-07 13:40:20,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2763,Mouse,382.87,6.1,2024-09-07 14:25:11,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1998,Mouse,377.55,4.2,2024-09-07 15:04:01,Regular,True
+1928,Impresora,3646.58,28.7,2024-09-07 16:08:16,"Llego golpeado el empaque, el producto si funciona bien",True
+1150,Monitor,4346.03,34.1,2024-09-07 16:49:35,Tarda en imprimir pero sirve para lo que lo necesito,True
+2328,Impresora,4822.57,22.3,2024-09-07 19:16:24,Regular,True
+1513,Laptop,16978.76,59.8,2024-09-07 20:14:03,"Llego golpeado el empaque, el producto si funciona bien",False
+2167,Mouse,329.28,5.3,2024-09-07 23:56:45,"Llego golpeado el empaque, el producto si funciona bien",True
+2800,Monitor,4672.81,28.3,2024-09-08 05:12:35,Bueno,True
+1695,Laptop,15328.07,33.3,2024-09-08 20:36:30,Nada que reportar,True
+2061,Teclado,890.73,9.9,2024-09-08 22:36:32,"Llego golpeado el empaque, el producto si funciona bien",False
+2320,Impresora,3139.48,31.9,2024-09-08 22:48:49,Regular,False
+1844,Monitor,4207.71,42.0,2024-09-10 08:13:05,Nada que reportar,True
+1326,Mouse,293.09,7.0,2024-09-10 20:08:58,Bueno,True
+1134,Teclado,948.15,11.2,2024-09-10 20:21:40,"Excelente equipo, llego a tiempo y bien empacado",True
+1030,Laptop,13111.38,50.7,2024-09-10 22:29:04,"Excelente equipo, llego a tiempo y bien empacado",True
+2510,Mouse,256.12,5.6,2024-09-11 15:48:48,Nada que reportar,True
+1816,Monitor,4427.7,27.8,2024-09-11 22:28:07,Regular,True
+2076,Impresora,2941.5,34.0,2024-09-12 13:34:30,Regular,True
+1703,Teclado,967.95,13.6,2024-09-13 01:02:55,Nada que reportar,True
+2612,Impresora,3157.35,26.6,2024-09-13 01:29:32,Tarda en imprimir pero sirve para lo que lo necesito,True
+2420,Laptop,14654.44,31.4,2024-09-13 08:05:43,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1721,Laptop,12152.3,40.7,2024-09-13 20:17:25,Regular,False
+1713,Mouse,291.98,4.4,2024-09-13 22:28:46,"Excelente equipo, llego a tiempo y bien empacado",True
+1064,Laptop,15921.47,53.0,2024-09-14 07:26:13,Cumple,True
+2682,Laptop,15311.96,69.1,2024-09-14 11:16:03,Bueno,True
+1062,Mouse,327.92,10.0,2024-09-14 14:00:30,Nada que reportar,True
+2207,Mouse,358.14,3.6,2024-09-14 20:48:13,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1057,Monitor,5684.54,43.3,2024-09-15 11:41:52,Cumple,True
+2253,Teclado,917.53,10.9,2024-09-15 12:32:37,"Excelente equipo, llego a tiempo y bien empacado",True
+2555,Monitor,5112.89,29.1,2024-09-15 20:44:52,Tarda en imprimir pero sirve para lo que lo necesito,True
+1756,Monitor,4301.32,27.7,2024-09-16 16:14:04,Nada que reportar,True
+2454,Laptop,13269.47,29.0,2024-09-16 20:17:34,Bueno,True
+1478,Impresora,3420.79,21.5,2024-09-16 22:02:17,"Excelente equipo, llego a tiempo y bien empacado",True
+2227,Mouse,350.9,8.5,2024-09-16 22:03:27,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1791,Teclado,1025.94,9.3,2024-09-16 23:22:40,Cumple,True
+1279,Laptop,14860.48,61.1,2024-09-17 13:50:44,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2705,Teclado,763.37,4.0,2024-09-17 15:20:59,Nada que reportar,True
+2669,Teclado,802.79,5.3,2024-09-17 18:58:42,Regular,True
+1100,Teclado,1064.19,11.1,2024-09-17 22:24:02,Nada que reportar,True
+2046,Mouse,262.14,5.6,2024-09-18 03:43:56,"Caro pero vale la pena, lo recomiendo ampliamente",False
+1262,Mouse,376.22,8.0,2024-09-18 09:37:36,Tarda en imprimir pero sirve para lo que lo necesito,True
+1138,Laptop,14176.55,37.9,2024-09-18 15:38:57,Bueno,True
+2233,Impresora,2660.65,32.9,2024-09-18 19:07:38,"Excelente equipo, llego a tiempo y bien empacado",True
+1379,Laptop,15758.96,43.5,2024-09-18 21:32:19,Tarda en imprimir pero sirve para lo que lo necesito,True
+1945,Mouse,410.12,11.0,2024-09-18 21:49:40,"Excelente equipo, llego a tiempo y bien empacado",True
+1969,Impresora,2600.9,21.0,2024-09-19 08:35:21,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2665,Mouse,397.54,7.1,2024-09-19 16:06:04,Regular,True
+1995,Laptop,18076.81,45.5,2024-09-19 16:27:21,Nada que reportar,True
+1496,Mouse,369.6,2.1,2024-09-19 18:33:34,Nada que reportar,True
+1460,Mouse,294.46,7.6,2024-09-19 20:03:50,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2721,Monitor,5679.81,30.3,2024-09-20 04:36:56,Tarda en imprimir pero sirve para lo que lo necesito,True
+1044,Impresora,3589.25,28.4,2024-09-20 08:39:06,Bueno,True
+2440,Mouse,362.93,12.3,2024-09-20 18:01:50,Regular,True
+1400,Teclado,825.01,8.8,2024-09-20 21:28:13,"Excelente equipo, llego a tiempo y bien empacado",True
+1419,Mouse,273.74,7.8,2024-09-21 07:18:57,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1260,Teclado,818.99,12.0,2024-09-21 10:11:49,"Excelente equipo, llego a tiempo y bien empacado",True
+1607,Laptop,17467.67,62.7,2024-09-21 13:59:16,Nada que reportar,True
+1823,Impresora,9454.48,24.1,2024-09-21 20:07:50,"Llego golpeado el empaque, el producto si funciona bien",True
+1534,Mouse,379.95,3.3,2024-09-21 20:45:38,Bueno,True
+1493,Teclado,754.87,9.6,2024-09-21 21:43:49,Regular,True
+1437,Impresora,3621.83,28.7,2024-09-22 07:45:21,"Llego golpeado el empaque, el producto si funciona bien",True
+1747,Teclado,736.97,10.9,2024-09-22 11:01:51,Tarda en imprimir pero sirve para lo que lo necesito,True
+2080,Laptop,14283.42,50.6,2024-09-22 11:42:45,Tarda en imprimir pero sirve para lo que lo necesito,True
+1752,Impresora,3238.41,38.3,2024-09-22 21:46:33,"Excelente equipo, llego a tiempo y bien empacado",True
+1476,Mouse,308.98,4.4,2024-09-22 22:00:49,Bueno,True
+2396,Impresora,3019.51,33.2,2024-09-23 07:37:38,Bueno,True
+2515,Mouse,323.28,12.9,2024-09-23 09:24:55,"Excelente equipo, llego a tiempo y bien empacado",True
+2625,Monitor,11546.75,21.5,2024-09-23 13:46:46,Regular,True
+1220,Laptop,12431.18,31.1,2024-09-23 20:34:17,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2799,Impresora,3602.18,25.3,2024-09-24 11:14:40,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1919,Monitor,5867.67,33.0,2024-09-24 15:10:32,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1076,Teclado,850.33,8.2,2024-09-24 19:13:20,"Excelente equipo, llego a tiempo y bien empacado",True
+1144,Mouse,311.34,8.9,2024-09-24 19:31:46,Cumple,True
+1667,Impresora,4318.81,34.5,2024-09-24 20:37:19,"Llego golpeado el empaque, el producto si funciona bien",False
+2091,Teclado,619.63,3.7,2024-09-24 21:56:38,Bueno,True
+1688,Laptop,10878.01,39.6,2024-09-24 22:08:06,"Caro pero vale la pena, lo recomiendo ampliamente",False
+1841,Impresora,2517.11,29.2,2024-09-25 04:16:22,Bueno,True
+2055,Mouse,336.14,10.9,2024-09-25 10:33:51,Nada que reportar,True
+1633,Laptop,10241.33,45.0,2024-09-25 13:10:15,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2577,Impresora,3793.79,33.8,2024-09-25 13:35:00,Regular,True
+1819,Monitor,5387.93,28.6,2024-09-25 20:06:57,"Llego golpeado el empaque, el producto si funciona bien",True
+1253,Mouse,324.5,6.5,2024-09-25 21:22:33,"Excelente equipo, llego a tiempo y bien empacado",True
+1153,Impresora,3099.77,23.7,2024-09-25 21:26:14,Tarda en imprimir pero sirve para lo que lo necesito,True
+1916,Impresora,3142.96,15.2,2024-09-25 22:32:42,"Llego golpeado el empaque, el producto si funciona bien",True
+1447,Mouse,370.32,8.3,2024-09-26 06:02:09,Tarda en imprimir pero sirve para lo que lo necesito,True
+1381,Mouse,400.27,5.4,2024-09-26 10:08:26,"Excelente equipo, llego a tiempo y bien empacado",True
+2686,Monitor,6370.62,33.3,2024-09-26 18:59:54,Nada que reportar,True
+1022,Laptop,18380.27,55.4,2024-09-27 07:04:07,"Llego golpeado el empaque, el producto si funciona bien",True
+2599,Teclado,930.72,8.0,2024-09-27 10:12:39,Cumple,True
+1252,Mouse,430.45,10.1,2024-09-27 18:59:13,Nada que reportar,True
+1167,Monitor,5758.67,29.9,2024-09-27 20:02:37,Nada que reportar,False
+2663,Mouse,408.93,7.3,2024-09-27 23:44:24,Regular,True
+2760,Mouse,401.48,9.1,2024-09-28 07:15:32,"Excelente equipo, llego a tiempo y bien empacado",True
+1989,Teclado,827.68,9.5,2024-09-28 12:30:11,Tarda en imprimir pero sirve para lo que lo necesito,True
+2019,Impresora,4113.75,27.0,2024-09-28 14:36:55,Tarda en imprimir pero sirve para lo que lo necesito,True
+1746,Teclado,643.77,9.2,2024-09-28 18:41:15,Nada que reportar,True
+2690,Monitor,4897.24,35.2,2024-09-28 18:49:59,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2750,Laptop,17500.34,53.7,2024-10-01 04:29:30,Nada que reportar,True
+2301,Teclado,529.53,7.3,2024-10-01 06:05:49,Tarda en imprimir pero sirve para lo que lo necesito,True
+2020,Teclado,758.46,9.0,2024-10-01 14:38:38,Nada que reportar,True
+1081,Monitor,5226.44,42.4,2024-10-01 20:34:43,Nada que reportar,True
+1420,Laptop,14875.76,49.7,2024-10-01 21:10:38,"Excelente equipo, llego a tiempo y bien empacado",True
+1956,Laptop,13863.11,52.0,2024-10-01 21:10:48,"Excelente equipo, llego a tiempo y bien empacado",True
+1775,Impresora,3703.22,28.1,2024-10-01 21:25:02,"Llego golpeado el empaque, el producto si funciona bien",True
+1051,Impresora,4054.68,38.8,2024-10-01 22:00:35,Bueno,True
+2059,Mouse,329.07,8.0,2024-10-02 02:29:11,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1497,Monitor,5801.45,33.4,2024-10-03 07:52:51,Tarda en imprimir pero sirve para lo que lo necesito,True
+2305,Mouse,430.56,7.7,2024-10-03 14:55:54,"Excelente equipo, llego a tiempo y bien empacado",True
+2289,Monitor,4933.92,27.7,2024-10-03 16:48:08,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1249,Mouse,320.39,11.3,2024-10-03 20:09:33,"Llego golpeado el empaque, el producto si funciona bien",True
+2571,Impresora,4196.61,32.7,2024-10-03 21:40:39,Bueno,True
+1845,Impresora,3538.81,24.5,2024-10-03 22:04:19,"Llego golpeado el empaque, el producto si funciona bien",True
+2115,Monitor,5704.72,29.0,2024-10-03 23:33:57,Tarda en imprimir pero sirve para lo que lo necesito,True
+2422,Teclado,907.66,8.2,2024-10-03 23:36:59,Bueno,True
+1535,Laptop,17380.98,39.5,2024-10-04 07:17:07,Regular,True
+1643,Monitor,4381.68,33.7,2024-10-04 10:34:21,Cumple,True
+1988,Teclado,715.8,5.5,2024-10-04 12:32:56,"Excelente equipo, llego a tiempo y bien empacado",True
+2097,Monitor,4953.93,40.2,2024-10-04 21:12:21,Nada que reportar,True
+2316,Laptop,15121.67,61.7,2024-10-05 07:24:25,"Excelente equipo, llego a tiempo y bien empacado",False
+2446,Teclado,857.47,14.5,2024-10-05 10:33:22,"Excelente equipo, llego a tiempo y bien empacado",True
+2113,Laptop,15590.16,59.2,2024-10-05 13:25:39,"Llego golpeado el empaque, el producto si funciona bien",True
+1662,Impresora,3892.14,34.9,2024-10-05 13:32:44,Cumple,False
+1136,Mouse,331.84,4.7,2024-10-05 17:44:46,Tarda en imprimir pero sirve para lo que lo necesito,True
+1745,Teclado,698.86,5.4,2024-10-05 21:24:59,"Excelente equipo, llego a tiempo y bien empacado",True
+2684,Monitor,4945.47,39.1,2024-10-05 22:05:39,"Llego golpeado el empaque, el producto si funciona bien",True
+1980,Laptop,15684.44,61.7,2024-10-06 12:33:55,Cumple,True
+1947,Monitor,4448.54,28.7,2024-10-06 17:18:26,"Llego golpeado el empaque, el producto si funciona bien",True
+1558,Mouse,356.59,5.1,2024-10-06 21:34:45,Tarda en imprimir pero sirve para lo que lo necesito,True
+1059,Laptop,13784.25,31.5,2024-10-06 21:49:27,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1935,Monitor,6163.49,28.8,2024-10-06 22:38:27,Regular,True
+2315,Mouse,278.09,7.4,2024-10-07 16:23:16,Regular,False
+2224,Laptop,13524.0,44.4,2024-10-07 16:51:43,"Excelente equipo, llego a tiempo y bien empacado",True
+1087,Teclado,856.05,11.1,2024-10-07 19:41:49,Regular,True
+1566,Mouse,363.76,6.7,2024-10-07 21:23:05,"Llego golpeado el empaque, el producto si funciona bien",True
+2590,Mouse,375.85,7.9,2024-10-08 09:47:13,Tarda en imprimir pero sirve para lo que lo necesito,True
+2444,Teclado,722.21,5.5,2024-10-08 15:31:24,"Llego golpeado el empaque, el producto si funciona bien",True
+1620,Laptop,16907.23,56.2,2024-10-08 18:18:33,"Llego golpeado el empaque, el producto si funciona bien",True
+2479,Monitor,5221.12,36.1,2024-10-08 21:10:22,"Excelente equipo, llego a tiempo y bien empacado",True
+1898,Laptop,12089.28,54.0,2024-10-08 22:21:54,"Caro pero vale la pena, lo recomiendo ampliamente",False
+1346,Mouse,406.41,7.3,2024-10-09 13:00:15,"Excelente equipo, llego a tiempo y bien empacado",True
+1133,Laptop,16402.77,47.3,2024-10-09 14:44:06,Cumple,True
+1211,Impresora,3407.38,30.4,2024-10-09 14:54:18,Regular,True
+2254,Mouse,277.83,2.8,2024-10-09 17:45:57,Cumple,True
+2211,Laptop,15097.8,43.6,2024-10-10 08:56:35,Nada que reportar,True
+1186,Teclado,760.58,6.6,2024-10-10 15:01:14,Nada que reportar,True
+2573,Teclado,683.85,5.9,2024-10-11 18:34:47,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1375,Monitor,6400.28,31.3,2024-10-11 20:18:06,"Excelente equipo, llego a tiempo y bien empacado",True
+1510,Monitor,4945.58,25.2,2024-10-11 22:38:16,Nada que reportar,True
+1306,Teclado,761.62,8.8,2024-10-12 02:14:31,Regular,True
+1631,Mouse,348.9,5.8,2024-10-12 10:15:45,"Excelente equipo, llego a tiempo y bien empacado",True
+1208,Teclado,783.26,16.3,2024-10-12 11:53:51,Nada que reportar,False
+1374,Teclado,940.54,6.9,2024-10-12 13:33:19,"Llego golpeado el empaque, el producto si funciona bien",True
+2218,Laptop,15580.59,54.0,2024-10-12 17:28:41,Cumple,True
+1526,Mouse,371.15,6.6,2024-10-12 17:41:17,Nada que reportar,False
+2530,Monitor,3585.12,20.2,2024-10-12 17:53:37,Regular,True
+1530,Teclado,792.85,12.6,2024-10-12 18:05:09,Bueno,True
+2380,Mouse,365.06,11.8,2024-10-12 19:01:33,Regular,True
+1822,Laptop,16745.91,28.8,2024-10-12 19:29:48,Nada que reportar,True
+1184,Laptop,14580.01,55.7,2024-10-13 11:12:13,Tarda en imprimir pero sirve para lo que lo necesito,True
+2646,Laptop,15326.41,45.0,2024-10-13 12:38:41,"Excelente equipo, llego a tiempo y bien empacado",True
+1568,Laptop,17774.06,50.0,2024-10-13 12:41:21,"Llego golpeado el empaque, el producto si funciona bien",True
+2054,Mouse,486.44,7.8,2024-10-13 15:33:45,Tarda en imprimir pero sirve para lo que lo necesito,True
+1593,Laptop,16904.2,70.0,2024-10-13 17:37:04,Bueno,True
+1145,Teclado,880.85,8.2,2024-10-13 20:51:00,Nada que reportar,True
+1336,Teclado,758.43,8.1,2024-10-13 21:17:38,Cumple,True
+2029,Laptop,17042.76,57.2,2024-10-13 22:10:39,Tarda en imprimir pero sirve para lo que lo necesito,True
+2766,Impresora,3600.8,28.1,2024-10-14 09:52:00,Regular,True
+1071,Mouse,311.94,6.8,2024-10-14 13:13:12,Bueno,True
+1348,Laptop,15698.2,65.8,2024-10-14 21:44:00,Cumple,True
+1287,Monitor,5580.65,28.8,2024-10-15 13:56:14,"Excelente equipo, llego a tiempo y bien empacado",True
+1624,Monitor,6349.62,33.8,2024-10-15 14:54:16,Bueno,True
+2303,Mouse,260.3,8.7,2024-10-15 19:31:47,"Llego golpeado el empaque, el producto si funciona bien",False
+1621,Laptop,17405.5,43.4,2024-10-15 20:13:38,Cumple,True
+2096,Impresora,4250.93,36.0,2024-10-15 20:23:19,Regular,True
+2182,Monitor,5529.21,37.8,2024-10-16 18:20:41,Cumple,True
+1413,Monitor,5047.29,37.6,2024-10-16 19:35:50,Regular,True
+1896,Monitor,4802.51,31.9,2024-10-16 22:39:39,Tarda en imprimir pero sirve para lo que lo necesito,True
+1257,Laptop,12636.73,42.7,2024-10-17 09:50:31,Tarda en imprimir pero sirve para lo que lo necesito,True
+2131,Monitor,5538.63,35.6,2024-10-17 14:07:05,Nada que reportar,True
+1389,Mouse,518.59,12.5,2024-10-17 17:36:23,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2106,Impresora,2813.58,31.4,2024-10-17 17:48:01,Bueno,True
+2395,Monitor,4457.72,25.4,2024-10-18 04:57:02,Regular,True
+2111,Mouse,221.85,2.0,2024-10-18 10:39:45,Bueno,True
+1837,Mouse,270.69,9.5,2024-10-18 19:03:44,Cumple,True
+2004,Teclado,2035.1,10.3,2024-10-18 20:47:05,"Excelente equipo, llego a tiempo y bien empacado",True
+2031,Monitor,4607.29,36.6,2024-10-18 21:54:52,Regular,True
+1121,Laptop,14480.05,46.1,2024-10-18 22:42:20,"Caro pero vale la pena, lo recomiendo ampliamente",False
+1852,Laptop,16681.43,39.9,2024-10-18 22:50:23,Bueno,True
+2056,Laptop,12619.34,37.1,2024-10-19 10:40:47,"Excelente equipo, llego a tiempo y bien empacado",True
+2264,Teclado,953.12,8.6,2024-10-19 13:52:48,"Llego golpeado el empaque, el producto si funciona bien",True
+1459,Monitor,5664.97,37.2,2024-10-19 14:57:39,Cumple,False
+1082,Mouse,403.06,6.8,2024-10-19 17:45:25,Tarda en imprimir pero sirve para lo que lo necesito,True
+2184,Mouse,373.82,15.4,2024-10-19 17:50:21,"Llego golpeado el empaque, el producto si funciona bien",True
+1941,Laptop,15661.16,44.7,2024-10-19 20:54:18,"Llego golpeado el empaque, el producto si funciona bien",True
+2403,Monitor,6718.16,35.3,2024-10-20 06:29:00,"Llego golpeado el empaque, el producto si funciona bien",True
+1704,Monitor,4564.38,37.2,2024-10-20 17:30:37,Nada que reportar,True
+2234,Teclado,894.43,12.8,2024-10-20 17:40:24,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2278,Monitor,4260.7,26.2,2024-10-20 18:12:08,Tarda en imprimir pero sirve para lo que lo necesito,True
+1484,Teclado,729.13,11.5,2024-10-20 18:36:13,Bueno,True
+2529,Teclado,545.98,5.4,2024-10-20 18:43:08,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1029,Mouse,424.64,7.7,2024-10-20 19:55:28,Bueno,False
+1010,Teclado,813.6,5.2,2024-10-21 09:00:25,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2406,Laptop,16612.38,39.8,2024-10-21 10:46:29,"Llego golpeado el empaque, el producto si funciona bien",True
+2601,Laptop,15405.47,53.1,2024-10-21 11:34:03,Cumple,True
+1997,Mouse,260.08,4.9,2024-10-21 12:43:06,Tarda en imprimir pero sirve para lo que lo necesito,True
+1929,Monitor,5634.73,33.4,2024-10-21 17:40:51,Cumple,True
+1088,Laptop,14197.64,47.8,2024-10-21 18:57:01,Nada que reportar,True
+1050,Mouse,389.38,7.2,2024-10-22 05:35:41,"Excelente equipo, llego a tiempo y bien empacado",False
+1125,Monitor,6716.37,25.5,2024-10-22 10:16:57,Tarda en imprimir pero sirve para lo que lo necesito,True
+2698,Laptop,11104.31,50.4,2024-10-22 11:41:07,Regular,True
+1993,Teclado,620.77,5.5,2024-10-22 13:46:53,Regular,True
+2371,Monitor,5403.68,34.5,2024-10-22 17:06:30,Regular,True
+1803,Monitor,5073.02,26.4,2024-10-22 17:47:30,Bueno,True
+1812,Teclado,727.31,4.3,2024-10-22 18:51:37,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1392,Laptop,15350.76,76.1,2024-10-23 01:29:02,Tarda en imprimir pero sirve para lo que lo necesito,True
+1176,Teclado,550.43,8.4,2024-10-23 12:57:39,"Excelente equipo, llego a tiempo y bien empacado",True
+1196,Mouse,353.68,6.0,2024-10-23 14:40:16,"Llego golpeado el empaque, el producto si funciona bien",False
+1942,Impresora,2410.38,24.9,2024-10-23 15:35:47,Nada que reportar,True
+1020,Impresora,3967.04,17.8,2024-10-23 20:48:27,"Llego golpeado el empaque, el producto si funciona bien",True
+1434,Impresora,2490.12,42.6,2024-10-24 02:47:27,Tarda en imprimir pero sirve para lo que lo necesito,True
+2662,Teclado,673.1,6.5,2024-10-24 06:23:18,Regular,True
+1462,Mouse,472.85,9.0,2024-10-24 14:24:22,Cumple,True
+1769,Teclado,866.06,9.7,2024-10-24 14:39:42,Bueno,True
+1986,Monitor,4228.38,28.7,2024-10-24 16:34:25,Regular,True
+2120,Teclado,719.51,3.7,2024-10-24 18:52:03,Tarda en imprimir pero sirve para lo que lo necesito,True
+1582,Teclado,685.62,11.1,2024-10-24 19:12:37,Tarda en imprimir pero sirve para lo que lo necesito,True
+1963,Teclado,829.98,3.1,2024-10-24 22:45:11,"Llego golpeado el empaque, el producto si funciona bien",True
+2375,Impresora,3325.57,21.9,2024-10-25 06:30:05,"Llego golpeado el empaque, el producto si funciona bien",True
+2624,Teclado,880.89,6.4,2024-10-25 11:58:18,"Caro pero vale la pena, lo recomiendo ampliamente",False
+1052,Teclado,877.34,10.2,2024-10-25 13:49:17,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2270,Monitor,5881.99,28.1,2024-10-25 17:57:22,Cumple,True
+2617,Mouse,272.76,8.4,2024-10-25 21:57:16,Bueno,True
+1694,Mouse,356.13,5.0,2024-10-26 15:01:00,Cumple,True
+1213,Impresora,2799.57,21.4,2024-10-26 17:37:56,Nada que reportar,True
+1027,Monitor,4982.51,34.3,2024-10-26 18:36:55,Bueno,True
+2478,Mouse,257.56,4.3,2024-10-26 20:53:38,Regular,True
+1291,Teclado,1999.33,11.5,2024-10-26 22:21:12,Tarda en imprimir pero sirve para lo que lo necesito,True
+2205,Monitor,4784.29,34.5,2024-10-27 14:18:11,"Llego golpeado el empaque, el producto si funciona bien",False
+1001,Laptop,13300.6,49.9,2024-10-27 19:57:30,"Excelente equipo, llego a tiempo y bien empacado",False
+2045,Impresora,3930.43,30.3,2024-10-27 20:31:49,Cumple,False
+1946,Laptop,17030.37,49.7,2024-10-28 15:38:13,"Excelente equipo, llego a tiempo y bien empacado",True
+1193,Teclado,623.02,7.5,2024-10-28 16:00:13,Tarda en imprimir pero sirve para lo que lo necesito,True
+2201,Mouse,319.93,3.8,2024-10-28 20:13:44,Tarda en imprimir pero sirve para lo que lo necesito,True
+1229,Monitor,6331.7,38.0,2024-10-28 20:15:10,Nada que reportar,True
+2579,Monitor,4420.38,34.7,2024-10-28 21:08:16,Cumple,True
+1340,Teclado,880.92,6.5,2024-11-01 04:44:50,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1614,Laptop,14986.79,36.3,2024-11-01 07:47:33,Cumple,True
+2772,Impresora,3500.76,24.0,2024-11-01 09:21:01,Cumple,True
+2413,Monitor,16096.34,35.7,2024-11-01 10:20:52,"Llego golpeado el empaque, el producto si funciona bien",True
+2236,Mouse,311.0,11.5,2024-11-01 10:58:03,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2613,Monitor,5594.16,26.1,2024-11-01 12:34:20,Cumple,True
+2497,Teclado,913.92,12.9,2024-11-01 13:39:24,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2780,Mouse,344.3,11.0,2024-11-01 15:17:31,Cumple,True
+2622,Laptop,14070.27,50.4,2024-11-01 16:16:34,Cumple,True
+2086,Monitor,4442.37,45.2,2024-11-01 17:46:32,"Llego golpeado el empaque, el producto si funciona bien",True
+1799,Impresora,4362.74,29.0,2024-11-01 18:54:00,"Llego golpeado el empaque, el producto si funciona bien",True
+1706,Impresora,4188.9,28.8,2024-11-01 19:17:26,Tarda en imprimir pero sirve para lo que lo necesito,True
+2394,Teclado,999.12,5.7,2024-11-01 21:20:12,Tarda en imprimir pero sirve para lo que lo necesito,True
+1937,Laptop,15045.4,42.4,2024-11-02 07:40:29,Cumple,True
+2089,Teclado,812.15,7.4,2024-11-02 10:55:55,Cumple,True
+1570,Monitor,5430.98,41.5,2024-11-02 11:52:46,"Llego golpeado el empaque, el producto si funciona bien",True
+2649,Laptop,14517.94,49.3,2024-11-02 12:54:36,"Llego golpeado el empaque, el producto si funciona bien",True
+2623,Mouse,302.22,5.1,2024-11-02 17:27:46,"Llego golpeado el empaque, el producto si funciona bien",True
+1215,Laptop,15422.05,50.2,2024-11-02 20:04:56,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2338,Laptop,15080.56,41.0,2024-11-02 22:53:17,Nada que reportar,True
+2360,Monitor,5553.8,26.4,2024-11-02 23:05:23,Tarda en imprimir pero sirve para lo que lo necesito,True
+1289,Laptop,11589.69,49.0,2024-11-03 08:11:01,Regular,True
+1475,Teclado,1052.94,5.1,2024-11-03 09:49:56,Nada que reportar,True
+2222,Teclado,886.63,13.3,2024-11-03 10:44:26,Cumple,True
+1204,Impresora,3065.73,29.4,2024-11-03 11:01:01,Bueno,True
+1560,Laptop,11680.16,39.9,2024-11-03 13:32:18,Regular,True
+2534,Mouse,329.16,4.6,2024-11-03 13:48:05,"Excelente equipo, llego a tiempo y bien empacado",False
+2494,Teclado,586.32,5.6,2024-11-03 13:55:02,Bueno,True
+2292,Monitor,4675.66,29.3,2024-11-03 16:57:16,Tarda en imprimir pero sirve para lo que lo necesito,True
+1234,Teclado,793.22,9.4,2024-11-03 21:38:46,Regular,True
+2377,Impresora,3672.92,30.1,2024-11-03 23:04:50,"Llego golpeado el empaque, el producto si funciona bien",True
+2299,Mouse,419.06,7.6,2024-11-04 00:33:01,Bueno,True
+2286,Laptop,15456.91,32.6,2024-11-04 03:29:58,"Caro pero vale la pena, lo recomiendo ampliamente",False
+2711,Mouse,432.96,7.1,2024-11-04 09:56:54,Cumple,True
+2536,Teclado,940.56,9.2,2024-11-04 12:30:16,Cumple,True
+1222,Impresora,3808.21,27.7,2024-11-04 12:34:57,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2118,Teclado,772.22,15.4,2024-11-04 17:27:01,"Caro pero vale la pena, lo recomiendo ampliamente",False
+2216,Laptop,16260.19,44.4,2024-11-04 20:02:43,Regular,True
+1776,Mouse,398.77,11.8,2024-11-04 20:07:25,Regular,True
+2414,Impresora,2600.43,22.1,2024-11-04 21:12:59,Nada que reportar,True
+2582,Laptop,15604.93,44.6,2024-11-04 21:20:01,Nada que reportar,True
+1585,Laptop,15316.03,45.5,2024-11-04 21:32:10,"Excelente equipo, llego a tiempo y bien empacado",True
+1006,Mouse,264.07,3.0,2024-11-04 21:45:48,Cumple,True
+1072,Laptop,17795.33,40.0,2024-11-05 02:23:17,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2402,Mouse,383.79,8.4,2024-11-05 08:14:14,Nada que reportar,True
+2758,Laptop,17628.93,42.7,2024-11-05 13:47:43,"Excelente equipo, llego a tiempo y bien empacado",True
+1897,Laptop,15102.49,50.2,2024-11-05 21:39:30,Cumple,False
+2313,Mouse,346.83,9.7,2024-11-05 21:42:53,Bueno,True
+1068,Teclado,843.53,7.4,2024-11-05 21:47:32,Bueno,True
+2747,Impresora,3949.81,34.4,2024-11-05 21:59:50,"Llego golpeado el empaque, el producto si funciona bien",True
+2516,Laptop,14509.37,52.4,2024-11-05 22:24:35,"Excelente equipo, llego a tiempo y bien empacado",True
+1827,Monitor,5064.32,40.0,2024-11-05 22:32:24,"Excelente equipo, llego a tiempo y bien empacado",True
+1982,Monitor,5259.87,31.0,2024-11-06 08:04:16,Tarda en imprimir pero sirve para lo que lo necesito,True
+1675,Mouse,377.31,6.1,2024-11-06 08:20:05,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1572,Impresora,3462.97,31.4,2024-11-06 08:42:36,"Caro pero vale la pena, lo recomiendo ampliamente",False
+1628,Teclado,862.64,9.1,2024-11-06 09:46:10,"Excelente equipo, llego a tiempo y bien empacado",True
+2170,Laptop,14201.57,38.1,2024-11-06 11:25:37,"Excelente equipo, llego a tiempo y bien empacado",True
+1692,Mouse,430.59,7.3,2024-11-06 12:12:55,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2471,Mouse,375.74,6.4,2024-11-06 12:24:01,Nada que reportar,True
+2450,Monitor,3818.28,40.4,2024-11-06 12:45:48,Nada que reportar,True
+1058,Monitor,4702.72,25.7,2024-11-06 12:57:41,"Llego golpeado el empaque, el producto si funciona bien",True
+1323,Monitor,5699.53,43.4,2024-11-06 18:03:03,Tarda en imprimir pero sirve para lo que lo necesito,True
+1809,Impresora,3588.01,38.7,2024-11-06 20:17:16,Bueno,True
+1912,Impresora,3063.44,21.9,2024-11-06 21:32:46,"Llego golpeado el empaque, el producto si funciona bien",True
+1728,Mouse,399.42,7.4,2024-11-06 22:55:39,Cumple,True
+1404,Monitor,6260.69,37.1,2024-11-06 23:22:47,Bueno,False
+1139,Mouse,310.91,1.4,2024-11-07 08:43:27,Regular,True
+2707,Teclado,952.95,12.9,2024-11-07 10:18:51,Regular,True
+1118,Laptop,15894.58,44.0,2024-11-07 10:38:45,Nada que reportar,True
+2085,Laptop,12967.23,47.4,2024-11-07 12:35:28,"Llego golpeado el empaque, el producto si funciona bien",True
+1917,Teclado,805.36,10.7,2024-11-07 23:13:32,Regular,True
+1736,Teclado,715.45,12.0,2024-11-07 23:25:30,Tarda en imprimir pero sirve para lo que lo necesito,True
+1635,Teclado,968.18,12.6,2024-11-08 07:50:22,Bueno,True
+2122,Mouse,426.92,6.8,2024-11-08 12:26:53,Bueno,True
+1847,Teclado,978.47,10.6,2024-11-08 12:38:46,Tarda en imprimir pero sirve para lo que lo necesito,True
+2490,Teclado,761.99,5.4,2024-11-08 15:15:34,Tarda en imprimir pero sirve para lo que lo necesito,True
+1090,Impresora,8626.54,26.9,2024-11-08 16:01:46,"Excelente equipo, llego a tiempo y bien empacado",True
+2696,Monitor,4063.14,14.2,2024-11-08 20:11:05,Tarda en imprimir pero sirve para lo que lo necesito,False
+1469,Laptop,15640.46,54.2,2024-11-08 20:22:50,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1432,Impresora,4089.03,34.9,2024-11-08 21:13:57,Tarda en imprimir pero sirve para lo que lo necesito,True
+2656,Mouse,338.61,0.5,2024-11-08 23:04:16,Regular,True
+2200,Teclado,875.23,5.0,2024-11-08 23:05:04,"Llego golpeado el empaque, el producto si funciona bien",True
+1742,Laptop,15221.53,33.9,2024-11-09 12:48:08,"Excelente equipo, llego a tiempo y bien empacado",True
+2235,Teclado,928.29,10.0,2024-11-09 19:11:17,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2457,Mouse,361.57,9.2,2024-11-09 19:49:44,"Excelente equipo, llego a tiempo y bien empacado",True
+2250,Mouse,351.85,5.2,2024-11-09 20:03:26,"Excelente equipo, llego a tiempo y bien empacado",True
+1187,Teclado,648.59,7.8,2024-11-09 20:28:33,Regular,True
+2416,Impresora,3329.51,26.1,2024-11-09 20:32:07,Tarda en imprimir pero sirve para lo que lo necesito,True
+1715,Monitor,4530.49,36.6,2024-11-09 20:38:46,Regular,True
+1839,Monitor,5579.48,36.2,2024-11-09 21:13:57,Cumple,True
+2232,Mouse,346.07,7.7,2024-11-09 21:25:37,Bueno,True
+1766,Mouse,321.08,7.4,2024-11-09 21:51:48,Tarda en imprimir pero sirve para lo que lo necesito,False
+2692,Monitor,5956.35,32.5,2024-11-09 22:09:37,Tarda en imprimir pero sirve para lo que lo necesito,True
+1233,Impresora,3481.73,29.7,2024-11-09 23:22:38,"Llego golpeado el empaque, el producto si funciona bien",True
+1590,Laptop,15156.42,69.0,2024-11-09 23:48:47,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2213,Laptop,15894.78,34.5,2024-11-10 01:22:32,Regular,True
+2426,Monitor,5025.91,32.2,2024-11-10 07:33:31,Bueno,True
+2533,Teclado,606.8,11.6,2024-11-10 07:37:38,"Llego golpeado el empaque, el producto si funciona bien",True
+1589,Impresora,3482.56,22.8,2024-11-10 10:21:18,"Llego golpeado el empaque, el producto si funciona bien",True
+2186,Laptop,15279.75,58.4,2024-11-10 10:27:12,Cumple,True
+1033,Laptop,15365.74,54.7,2024-11-10 13:28:56,Tarda en imprimir pero sirve para lo que lo necesito,True
+2451,Laptop,16662.38,36.9,2024-11-10 17:13:34,"Llego golpeado el empaque, el producto si funciona bien",True
+2757,Laptop,13593.64,45.4,2024-11-10 18:53:06,"Excelente equipo, llego a tiempo y bien empacado",True
+2229,Impresora,2148.75,34.7,2024-11-10 20:00:35,"Llego golpeado el empaque, el producto si funciona bien",True
+1359,Monitor,4424.43,37.8,2024-11-10 20:07:39,Bueno,True
+1273,Teclado,584.48,7.4,2024-11-10 21:01:26,"Excelente equipo, llego a tiempo y bien empacado",True
+1682,Teclado,907.83,8.3,2024-11-10 21:06:28,Cumple,True
+1559,Monitor,4078.36,40.3,2024-11-10 23:54:30,"Llego golpeado el empaque, el producto si funciona bien",True
+2267,Monitor,4889.64,26.8,2024-11-11 02:34:49,Cumple,True
+1479,Laptop,12858.23,45.3,2024-11-11 14:08:46,Cumple,True
+1611,Teclado,1002.48,9.2,2024-11-11 15:51:45,Cumple,False
+2053,Monitor,5154.32,29.5,2024-11-11 16:46:59,Cumple,True
+2605,Laptop,18110.51,38.1,2024-11-11 22:01:02,Tarda en imprimir pero sirve para lo que lo necesito,True
+1034,Mouse,392.49,3.5,2024-11-12 07:29:54,Tarda en imprimir pero sirve para lo que lo necesito,True
+1285,Laptop,14945.04,47.4,2024-11-12 09:38:49,"Llego golpeado el empaque, el producto si funciona bien",True
+1579,Mouse,358.56,7.4,2024-11-12 10:50:18,Regular,True
+1880,Laptop,14709.37,42.1,2024-11-12 12:51:39,"Excelente equipo, llego a tiempo y bien empacado",True
+1679,Monitor,5413.55,32.9,2024-11-12 14:48:11,Cumple,False
+1622,Laptop,17277.14,38.9,2024-11-12 17:11:49,Regular,True
+1708,Mouse,266.63,10.4,2024-11-12 18:12:35,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2214,Teclado,842.41,5.3,2024-11-12 20:19:01,"Excelente equipo, llego a tiempo y bien empacado",True
+2770,Laptop,14931.6,52.1,2024-11-12 21:50:27,"Excelente equipo, llego a tiempo y bien empacado",True
+2157,Teclado,893.05,7.6,2024-11-12 23:25:21,Bueno,True
+2198,Monitor,4868.86,33.8,2024-11-13 13:06:53,"Excelente equipo, llego a tiempo y bien empacado",True
+1458,Mouse,352.84,6.2,2024-11-13 13:41:29,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2294,Impresora,2994.48,25.0,2024-11-13 14:26:26,Bueno,True
+2064,Mouse,363.47,4.8,2024-11-13 14:30:49,"Excelente equipo, llego a tiempo y bien empacado",False
+1300,Monitor,4620.07,34.2,2024-11-13 16:58:07,"Excelente equipo, llego a tiempo y bien empacado",True
+1955,Mouse,453.4,6.6,2024-11-13 20:17:08,Regular,True
+1735,Teclado,754.42,4.0,2024-11-13 20:47:07,Tarda en imprimir pero sirve para lo que lo necesito,True
+2392,Mouse,467.35,8.1,2024-11-13 23:11:37,Tarda en imprimir pero sirve para lo que lo necesito,False
+1784,Teclado,853.46,12.4,2024-11-14 09:13:47,Nada que reportar,True
+1925,Laptop,13613.44,50.3,2024-11-14 12:30:44,Nada que reportar,True
+1687,Laptop,12323.45,54.7,2024-11-14 15:37:41,Regular,True
+1587,Laptop,17039.5,45.8,2024-11-14 17:20:00,Bueno,True
+2246,Teclado,726.65,13.2,2024-11-14 19:06:36,Cumple,True
+1952,Mouse,401.67,8.0,2024-11-14 20:58:38,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1960,Teclado,868.7,9.7,2024-11-14 22:07:08,Regular,True
+1061,Laptop,13741.85,32.2,2024-11-14 22:54:47,Cumple,True
+2567,Impresora,3645.84,28.6,2024-11-15 01:04:45,Regular,True
+2699,Laptop,15709.5,40.8,2024-11-15 07:36:57,Bueno,True
+1882,Mouse,304.74,9.8,2024-11-15 11:41:35,Cumple,True
+1813,Monitor,4393.41,31.6,2024-11-15 15:08:00,"Llego golpeado el empaque, el producto si funciona bien",True
+1780,Teclado,848.88,10.1,2024-11-15 16:41:05,Nada que reportar,True
+2543,Teclado,883.58,11.3,2024-11-15 21:13:04,"Llego golpeado el empaque, el producto si funciona bien",True
+1933,Laptop,9926.15,46.4,2024-11-15 22:32:20,Tarda en imprimir pero sirve para lo que lo necesito,True
+2610,Laptop,50829.13,65.5,2024-11-15 22:47:02,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2768,Impresora,4389.23,25.7,2024-11-16 12:35:18,"Llego golpeado el empaque, el producto si funciona bien",True
+1797,Laptop,15846.8,43.8,2024-11-16 15:21:00,Tarda en imprimir pero sirve para lo que lo necesito,True
+1131,Mouse,358.28,11.1,2024-11-16 15:54:46,Regular,True
+2448,Impresora,2822.66,32.2,2024-11-16 16:23:29,"Llego golpeado el empaque, el producto si funciona bien",True
+1879,Mouse,265.34,5.3,2024-11-16 17:03:53,Regular,True
+1248,Impresora,2192.07,28.5,2024-11-16 17:07:04,"Excelente equipo, llego a tiempo y bien empacado",True
+1639,Mouse,376.98,7.3,2024-11-16 20:29:52,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2387,Monitor,7078.31,32.1,2024-11-17 09:14:21,Bueno,True
+2427,Mouse,357.06,5.5,2024-11-17 11:05:40,Nada que reportar,True
+2109,Mouse,324.67,7.7,2024-11-17 14:18:21,"Excelente equipo, llego a tiempo y bien empacado",True
+2572,Teclado,978.22,4.9,2024-11-17 15:26:51,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1702,Teclado,854.07,12.9,2024-11-17 16:42:45,Tarda en imprimir pero sirve para lo que lo necesito,True
+2309,Laptop,15175.02,49.0,2024-11-17 21:26:05,"Llego golpeado el empaque, el producto si funciona bien",True
+2030,Mouse,457.67,11.5,2024-11-17 22:51:42,Regular,True
+2104,Teclado,805.79,10.1,2024-11-17 23:44:08,"Llego golpeado el empaque, el producto si funciona bien",True
+1454,Monitor,4838.7,35.1,2024-11-18 06:46:37,Bueno,True
+1944,Mouse,313.31,4.8,2024-11-18 10:05:09,"Llego golpeado el empaque, el producto si funciona bien",True
+2589,Mouse,400.77,8.0,2024-11-18 15:01:28,"Excelente equipo, llego a tiempo y bien empacado",True
+1334,Laptop,34264.69,55.4,2024-11-18 15:53:26,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2263,Teclado,958.57,10.0,2024-11-18 17:39:46,Nada que reportar,True
+1773,Monitor,5558.42,41.8,2024-11-18 17:43:29,"Llego golpeado el empaque, el producto si funciona bien",True
+2608,Impresora,1757.71,26.7,2024-11-18 21:56:10,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2703,Mouse,431.85,2.4,2024-11-18 22:37:45,Nada que reportar,True
+2691,Teclado,766.76,18.9,2024-11-18 22:41:36,"Excelente equipo, llego a tiempo y bien empacado",True
+2114,Mouse,315.55,5.0,2024-11-19 01:39:47,Tarda en imprimir pero sirve para lo que lo necesito,True
+2248,Mouse,269.35,5.4,2024-11-19 05:51:12,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1783,Teclado,729.49,5.1,2024-11-19 07:40:20,Tarda en imprimir pero sirve para lo que lo necesito,True
+1948,Teclado,1020.63,8.5,2024-11-19 07:42:49,Regular,True
+2300,Laptop,13253.76,45.1,2024-11-19 08:05:51,Cumple,True
+1036,Laptop,16603.51,57.7,2024-11-19 11:17:37,"Excelente equipo, llego a tiempo y bien empacado",True
+1697,Laptop,16968.71,61.9,2024-11-19 11:41:36,"Excelente equipo, llego a tiempo y bien empacado",True
+2522,Mouse,398.1,6.2,2024-11-19 12:10:32,Regular,True
+1197,Impresora,3616.13,27.8,2024-11-19 12:18:25,Bueno,True
+2154,Mouse,219.88,5.1,2024-11-19 12:32:53,Cumple,False
+1021,Mouse,330.15,10.0,2024-11-19 21:34:19,Tarda en imprimir pero sirve para lo que lo necesito,True
+2569,Teclado,957.88,8.2,2024-11-19 21:48:13,Nada que reportar,True
+1870,Impresora,3485.84,33.7,2024-11-19 22:29:24,Regular,True
+2718,Laptop,11715.12,50.5,2024-11-19 22:55:23,"Excelente equipo, llego a tiempo y bien empacado",True
+1894,Mouse,250.85,5.9,2024-11-20 03:08:29,"Excelente equipo, llego a tiempo y bien empacado",True
+2219,Mouse,322.0,9.0,2024-11-20 13:26:49,Cumple,True
+2386,Laptop,14583.62,60.0,2024-11-20 14:24:25,Cumple,True
+2514,Teclado,847.55,5.6,2024-11-20 16:17:32,Regular,True
+2552,Teclado,688.15,13.8,2024-11-20 17:22:31,Nada que reportar,True
+1298,Impresora,4376.07,35.6,2024-11-20 17:29:24,Regular,True
+1709,Teclado,844.36,6.0,2024-11-20 18:27:41,Tarda en imprimir pero sirve para lo que lo necesito,True
+1717,Mouse,256.59,2.9,2024-11-20 18:58:57,Tarda en imprimir pero sirve para lo que lo necesito,True
+2204,Monitor,5676.94,24.3,2024-11-20 19:30:15,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1696,Monitor,4681.38,22.9,2024-11-20 20:41:43,"Llego golpeado el empaque, el producto si funciona bien",True
+1154,Monitor,3708.03,34.5,2024-11-20 21:46:44,Cumple,True
+2155,Teclado,642.58,4.9,2024-11-21 01:38:58,"Excelente equipo, llego a tiempo y bien empacado",True
+1339,Monitor,3374.78,14.1,2024-11-21 07:38:02,Tarda en imprimir pero sirve para lo que lo necesito,False
+1452,Impresora,2737.22,27.4,2024-11-21 07:38:32,"Llego golpeado el empaque, el producto si funciona bien",True
+2784,Mouse,194.83,7.0,2024-11-21 12:37:48,Bueno,True
+1254,Impresora,4646.13,30.1,2024-11-21 12:43:49,Tarda en imprimir pero sirve para lo que lo necesito,True
+1225,Laptop,15540.06,54.6,2024-11-21 18:23:01,Nada que reportar,True
+1494,Mouse,384.65,7.0,2024-11-21 20:49:42,Regular,True
+2021,Monitor,4740.81,29.0,2024-11-21 21:58:22,Tarda en imprimir pero sirve para lo que lo necesito,True
+2022,Impresora,3576.57,31.0,2024-11-21 22:02:27,Regular,True
+2558,Laptop,15410.43,35.8,2024-11-21 22:44:14,"Llego golpeado el empaque, el producto si funciona bien",True
+1866,Teclado,703.43,10.3,2024-11-21 22:52:25,Regular,False
+1206,Mouse,287.73,8.1,2024-11-21 23:58:50,"Excelente equipo, llego a tiempo y bien empacado",True
+2748,Laptop,15621.16,44.1,2024-11-22 00:25:08,Bueno,True
+1504,Monitor,5617.66,42.5,2024-11-22 11:30:17,Bueno,True
+1173,Laptop,12168.09,49.4,2024-11-22 11:38:13,Tarda en imprimir pero sirve para lo que lo necesito,True
+2708,Mouse,330.78,4.3,2024-11-22 12:17:18,Cumple,True
+2266,Laptop,13061.62,49.6,2024-11-22 13:43:43,"Llego golpeado el empaque, el producto si funciona bien",True
+2643,Laptop,17071.66,57.6,2024-11-22 19:52:11,Nada que reportar,True
+2066,Monitor,4291.37,26.7,2024-11-23 12:47:55,"Excelente equipo, llego a tiempo y bien empacado",True
+1391,Laptop,17404.16,62.4,2024-11-23 16:20:55,Bueno,True
+2000,Impresora,3368.93,31.4,2024-11-23 19:35:37,Cumple,True
+1669,Laptop,17144.41,48.4,2024-11-23 20:03:08,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1710,Impresora,3917.09,29.3,2024-11-23 21:18:02,Nada que reportar,True
+1318,Laptop,12527.61,20.5,2024-11-23 23:05:18,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1314,Mouse,340.5,7.1,2024-11-24 08:18:26,Cumple,True
+1712,Mouse,361.31,3.7,2024-11-24 09:51:29,Bueno,True
+1724,Teclado,742.77,8.6,2024-11-24 13:40:11,"Llego golpeado el empaque, el producto si funciona bien",True
+2349,Mouse,461.49,7.5,2024-11-24 15:03:02,Cumple,True
+2102,Mouse,283.46,7.8,2024-11-24 17:58:05,"Llego golpeado el empaque, el producto si funciona bien",True
+2153,Monitor,5112.19,41.0,2024-11-24 18:58:36,"Excelente equipo, llego a tiempo y bien empacado",True
+1810,Teclado,993.26,12.2,2024-11-24 20:08:23,Tarda en imprimir pero sirve para lo que lo necesito,True
+1192,Laptop,15452.96,40.6,2024-11-24 21:12:29,Nada que reportar,False
+1407,Teclado,675.09,7.8,2024-11-24 22:03:50,Cumple,False
+1129,Monitor,3906.11,42.3,2024-11-24 23:18:55,Bueno,True
+2545,Teclado,721.14,7.3,2024-11-25 12:33:53,Nada que reportar,False
+1311,Laptop,13910.81,49.8,2024-11-25 13:57:53,Regular,True
+1372,Laptop,16376.47,48.8,2024-11-25 14:10:04,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1820,Laptop,14070.39,49.1,2024-11-25 16:47:42,Regular,True
+1551,Mouse,363.09,2.3,2024-11-25 17:27:27,Cumple,True
+1683,Teclado,1010.33,10.0,2024-11-25 17:45:41,Cumple,True
+1317,Laptop,15001.76,44.8,2024-11-25 17:54:03,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1325,Teclado,829.97,0.9,2024-11-25 21:00:47,Regular,True
+1902,Laptop,15470.77,50.3,2024-11-25 21:48:05,"Excelente equipo, llego a tiempo y bien empacado",True
+2783,Impresora,4362.36,28.0,2024-11-25 22:55:54,Cumple,True
+2790,Mouse,371.22,7.3,2024-11-25 23:09:45,Cumple,True
+1212,Laptop,19094.62,44.9,2024-11-26 09:28:38,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2308,Teclado,743.68,7.1,2024-11-26 15:08:02,Nada que reportar,True
+1219,Mouse,442.18,6.8,2024-11-26 15:32:16,Bueno,True
+2223,Teclado,719.15,11.2,2024-11-26 16:23:41,"Excelente equipo, llego a tiempo y bien empacado",True
+2047,Monitor,5686.22,29.4,2024-11-26 17:06:15,"Excelente equipo, llego a tiempo y bien empacado",True
+1239,Impresora,2745.19,28.1,2024-11-26 18:58:19,Cumple,True
+2743,Mouse,449.97,15.4,2024-11-26 20:05:33,Tarda en imprimir pero sirve para lo que lo necesito,True
+1246,Laptop,14077.69,41.3,2024-11-26 21:23:05,"Llego golpeado el empaque, el producto si funciona bien",True
+2073,Laptop,16231.01,56.2,2024-11-26 23:12:05,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1954,Impresora,3399.78,26.0,2024-11-26 23:41:25,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1771,Laptop,14565.77,39.7,2024-11-27 03:14:54,Tarda en imprimir pero sirve para lo que lo necesito,True
+2640,Impresora,3105.85,30.2,2024-11-27 05:15:20,"Excelente equipo, llego a tiempo y bien empacado",True
+2003,Laptop,14631.19,52.7,2024-11-27 07:58:38,Cumple,False
+1811,Teclado,603.43,4.1,2024-11-27 08:05:34,"Excelente equipo, llego a tiempo y bien empacado",True
+2491,Laptop,31782.76,43.3,2024-11-27 09:16:11,Bueno,True
+2094,Teclado,705.87,4.0,2024-11-27 11:17:44,Tarda en imprimir pero sirve para lo que lo necesito,True
+2137,Mouse,339.0,11.8,2024-11-27 11:49:32,Regular,True
+1480,Monitor,5618.03,40.1,2024-11-27 12:01:58,Bueno,True
+2503,Laptop,16374.47,45.3,2024-11-27 13:05:02,"Llego golpeado el empaque, el producto si funciona bien",True
+1178,Mouse,396.72,9.7,2024-11-27 15:19:18,Bueno,True
+2318,Teclado,755.72,10.8,2024-11-27 15:22:05,Regular,True
+1854,Impresora,3422.58,25.1,2024-11-27 16:36:51,Nada que reportar,True
+2298,Laptop,17315.91,46.3,2024-11-27 19:05:22,"Llego golpeado el empaque, el producto si funciona bien",True
+2365,Monitor,5287.27,27.6,2024-11-27 19:07:56,Tarda en imprimir pero sirve para lo que lo necesito,True
+2642,Teclado,901.2,5.8,2024-11-27 20:19:53,"Excelente equipo, llego a tiempo y bien empacado",True
+1421,Teclado,800.52,9.1,2024-11-27 21:02:26,Regular,True
+2795,Laptop,14951.11,42.1,2024-11-27 21:03:10,Nada que reportar,True
+1083,Mouse,384.09,1.6,2024-11-27 22:54:58,Bueno,True
+1705,Mouse,402.1,7.0,2024-11-28 03:53:22,Regular,True
+2280,Teclado,941.22,9.3,2024-11-28 05:02:13,"Llego golpeado el empaque, el producto si funciona bien",True
+2238,Monitor,5341.18,29.2,2024-11-28 07:56:15,Nada que reportar,True
+2393,Laptop,17087.0,56.3,2024-11-28 08:28:48,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1424,Mouse,316.67,7.2,2024-11-28 12:31:42,"Excelente equipo, llego a tiempo y bien empacado",True
+2297,Laptop,13584.55,53.1,2024-11-28 12:37:01,Tarda en imprimir pero sirve para lo que lo necesito,True
+1918,Laptop,15591.79,51.5,2024-11-28 13:12:02,Nada que reportar,True
+2368,Mouse,198.06,5.8,2024-11-28 19:56:04,Bueno,True
+1377,Laptop,13770.48,44.9,2024-11-28 20:52:40,Tarda en imprimir pero sirve para lo que lo necesito,False
+1117,Impresora,3737.33,26.7,2024-11-28 21:04:09,Cumple,True
+1858,Monitor,6243.64,26.3,2024-11-28 21:23:55,Nada que reportar,False
+1509,Mouse,395.65,8.3,2024-11-28 22:22:17,Cumple,True
+1926,Monitor,5141.99,40.4,2024-11-28 23:53:04,Cumple,True
+1740,Laptop,16014.11,59.0,2024-12-01 05:11:12,Nada que reportar,True
+1098,Mouse,418.74,2.6,2024-12-01 07:41:57,Cumple,True
+1122,Laptop,12004.65,40.8,2024-12-01 09:29:38,Bueno,True
+2439,Mouse,371.46,9.7,2024-12-01 12:53:59,Cumple,True
+1369,Mouse,417.86,3.8,2024-12-01 13:54:38,"Excelente equipo, llego a tiempo y bien empacado",True
+2139,Teclado,864.42,7.7,2024-12-01 14:21:51,"Llego golpeado el empaque, el producto si funciona bien",True
+2511,Laptop,14037.61,44.1,2024-12-01 15:41:03,Tarda en imprimir pero sirve para lo que lo necesito,True
+2116,Impresora,4016.6,38.6,2024-12-01 17:08:45,"Llego golpeado el empaque, el producto si funciona bien",True
+1398,Laptop,17069.54,57.7,2024-12-01 18:06:08,Regular,True
+1201,Monitor,3849.01,36.2,2024-12-01 18:45:41,Cumple,True
+2492,Impresora,4554.6,34.0,2024-12-01 20:45:53,"Excelente equipo, llego a tiempo y bien empacado",True
+1830,Teclado,584.91,11.4,2024-12-01 21:02:02,Nada que reportar,True
+2202,Laptop,10183.83,50.3,2024-12-01 21:09:55,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1366,Laptop,13138.1,52.9,2024-12-01 21:24:58,Bueno,True
+1174,Mouse,431.64,9.1,2024-12-01 22:21:30,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1508,Mouse,342.13,1.8,2024-12-01 22:22:49,Nada que reportar,True
+1038,Laptop,18650.03,55.0,2024-12-01 22:30:32,Bueno,True
+2620,Mouse,1063.26,6.1,2024-12-02 01:14:08,Cumple,True
+1310,Laptop,12510.74,58.3,2024-12-02 01:44:21,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1542,Impresora,3497.55,28.9,2024-12-02 17:02:25,"Llego golpeado el empaque, el producto si funciona bien",False
+2028,Laptop,16186.57,48.0,2024-12-02 21:19:48,Tarda en imprimir pero sirve para lo que lo necesito,True
+1498,Impresora,2970.45,26.2,2024-12-03 06:19:18,Regular,True
+1120,Monitor,4610.27,22.5,2024-12-03 09:16:02,"Excelente equipo, llego a tiempo y bien empacado",True
+1149,Mouse,265.38,5.0,2024-12-03 13:29:02,Bueno,True
+2244,Mouse,291.59,9.6,2024-12-03 13:33:10,"Llego golpeado el empaque, el producto si funciona bien",True
+1684,Laptop,17624.44,38.7,2024-12-03 13:35:41,Regular,True
+1037,Teclado,776.5,11.6,2024-12-03 17:05:57,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1049,Laptop,15569.99,32.3,2024-12-03 18:02:34,"Excelente equipo, llego a tiempo y bien empacado",True
+2630,Monitor,4821.27,24.8,2024-12-03 18:42:27,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1104,Mouse,346.6,0.5,2024-12-03 19:16:58,Bueno,True
+1996,Laptop,13564.97,68.4,2024-12-03 21:37:09,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2258,Monitor,3879.24,36.1,2024-12-03 22:32:50,Tarda en imprimir pero sirve para lo que lo necesito,True
+1828,Mouse,333.86,4.0,2024-12-04 00:34:09,Nada que reportar,True
+1796,Teclado,722.93,8.5,2024-12-04 10:13:40,Regular,True
+1606,Laptop,14797.98,42.9,2024-12-04 10:45:22,"Excelente equipo, llego a tiempo y bien empacado",True
+2075,Laptop,12514.02,48.7,2024-12-04 10:50:10,Cumple,True
+1817,Teclado,727.61,5.6,2024-12-04 10:50:10,Regular,True
+2606,Laptop,16554.07,41.4,2024-12-04 11:04:15,"Llego golpeado el empaque, el producto si funciona bien",True
+2164,Mouse,375.64,8.4,2024-12-04 13:11:22,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2464,Mouse,265.13,7.8,2024-12-04 13:33:53,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1767,Laptop,17084.98,40.0,2024-12-04 14:00:29,Nada que reportar,True
+1360,Teclado,791.66,7.6,2024-12-04 14:43:37,Bueno,True
+2098,Mouse,418.1,8.3,2024-12-04 16:01:09,Cumple,True
+2616,Laptop,13817.83,49.5,2024-12-04 16:23:27,"Llego golpeado el empaque, el producto si funciona bien",True
+1435,Monitor,5022.67,33.8,2024-12-04 17:51:21,Nada que reportar,True
+2388,Laptop,12453.18,60.4,2024-12-04 19:11:37,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2217,Teclado,843.32,11.9,2024-12-04 19:30:21,"Excelente equipo, llego a tiempo y bien empacado",True
+2421,Laptop,15535.89,72.3,2024-12-04 20:12:49,Tarda en imprimir pero sirve para lo que lo necesito,True
+1821,Teclado,820.24,9.5,2024-12-04 20:30:10,Bueno,True
+1438,Impresora,3770.91,23.8,2024-12-04 21:29:15,Bueno,True
+1163,Impresora,2973.47,18.7,2024-12-04 21:44:20,Tarda en imprimir pero sirve para lo que lo necesito,True
+1888,Mouse,274.53,0.7,2024-12-05 00:16:23,Nada que reportar,True
+2788,Impresora,3893.65,32.6,2024-12-05 02:59:28,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1722,Monitor,4992.98,34.2,2024-12-05 09:15:05,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1376,Monitor,5108.9,31.5,2024-12-05 11:03:06,"Caro pero vale la pena, lo recomiendo ampliamente",False
+1097,Mouse,437.0,8.1,2024-12-05 13:05:21,Bueno,False
+2792,Laptop,15548.04,52.7,2024-12-05 14:44:24,"Llego golpeado el empaque, el producto si funciona bien",True
+2121,Mouse,307.1,2.9,2024-12-05 14:53:01,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2050,Monitor,5565.25,30.9,2024-12-05 20:26:17,Nada que reportar,True
+1910,Teclado,766.62,8.5,2024-12-06 04:36:47,Cumple,True
+2731,Mouse,305.34,3.9,2024-12-06 07:17:43,Regular,True
+1330,Laptop,14957.52,40.7,2024-12-06 07:57:52,"Excelente equipo, llego a tiempo y bien empacado",True
+1658,Teclado,689.03,10.4,2024-12-06 08:15:04,Nada que reportar,True
+2570,Impresora,3299.0,12.1,2024-12-06 11:51:46,Nada que reportar,True
+1562,Mouse,389.6,9.8,2024-12-06 11:59:51,"Llego golpeado el empaque, el producto si funciona bien",True
+2033,Monitor,4964.07,20.2,2024-12-06 13:18:32,Regular,True
+1984,Monitor,5910.23,35.2,2024-12-06 14:29:40,Nada que reportar,True
+1603,Laptop,14617.58,59.1,2024-12-06 17:16:00,Tarda en imprimir pero sirve para lo que lo necesito,True
+2079,Laptop,18197.98,36.7,2024-12-06 19:27:39,Regular,True
+1080,Monitor,4726.5,47.8,2024-12-06 22:19:05,Tarda en imprimir pero sirve para lo que lo necesito,True
+1768,Mouse,286.43,7.4,2024-12-06 22:32:59,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2509,Teclado,786.76,9.2,2024-12-07 03:04:40,Regular,True
+2785,Teclado,838.59,10.5,2024-12-07 08:34:21,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1557,Laptop,18824.58,42.4,2024-12-07 13:27:20,Regular,True
+1263,Impresora,3871.23,27.4,2024-12-07 15:40:33,Nada que reportar,True
+2018,Monitor,5271.31,42.2,2024-12-07 20:31:38,Tarda en imprimir pero sirve para lo que lo necesito,True
+1564,Mouse,351.06,7.1,2024-12-07 21:03:56,"Excelente equipo, llego a tiempo y bien empacado",True
+2468,Laptop,14640.36,50.2,2024-12-07 22:44:03,"Excelente equipo, llego a tiempo y bien empacado",True
+2523,Impresora,4298.74,32.3,2024-12-07 22:56:22,Nada que reportar,True
+2288,Impresora,2315.73,24.4,2024-12-08 01:55:33,"Llego golpeado el empaque, el producto si funciona bien",False
+1867,Mouse,415.6,5.7,2024-12-08 08:47:10,Tarda en imprimir pero sirve para lo que lo necesito,True
+1887,Monitor,4996.49,31.1,2024-12-08 14:40:40,Regular,True
+1242,Laptop,14363.14,57.8,2024-12-08 15:38:43,Regular,True
+1749,Laptop,18687.03,53.5,2024-12-08 16:38:09,Tarda en imprimir pero sirve para lo que lo necesito,True
+2675,Mouse,221.39,0.8,2024-12-08 19:56:28,Bueno,False
+2016,Impresora,3354.59,37.3,2024-12-08 19:57:01,Tarda en imprimir pero sirve para lo que lo necesito,True
+2498,Mouse,333.73,10.4,2024-12-08 20:18:28,Nada que reportar,True
+1634,Teclado,1009.21,11.3,2024-12-08 21:00:29,"Llego golpeado el empaque, el producto si funciona bien",True
+1881,Monitor,5495.8,37.0,2024-12-08 21:04:10,Tarda en imprimir pero sirve para lo que lo necesito,True
+1765,Teclado,837.44,11.6,2024-12-08 21:14:12,"Excelente equipo, llego a tiempo y bien empacado",True
+2714,Mouse,383.27,1.5,2024-12-08 22:28:31,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1446,Laptop,16869.05,47.0,2024-12-09 06:08:56,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1716,Impresora,4426.7,32.2,2024-12-09 07:22:29,Bueno,True
+1755,Laptop,18445.73,38.9,2024-12-09 14:19:28,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1554,Mouse,340.65,3.1,2024-12-09 14:54:26,Nada que reportar,True
+1003,Teclado,766.0,10.1,2024-12-09 17:00:08,Cumple,True
+2145,Monitor,6981.69,42.0,2024-12-09 20:40:33,"Llego golpeado el empaque, el producto si funciona bien",True
+1660,Impresora,4474.43,24.6,2024-12-09 21:38:13,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1265,Mouse,374.8,7.8,2024-12-09 21:44:23,"Llego golpeado el empaque, el producto si funciona bien",True
+2544,Teclado,757.15,11.5,2024-12-09 22:45:33,Nada que reportar,True
+1106,Laptop,14912.95,49.5,2024-12-10 02:44:18,"Llego golpeado el empaque, el producto si funciona bien",True
+1406,Impresora,3540.15,17.1,2024-12-10 04:42:43,Bueno,True
+2374,Mouse,302.42,6.3,2024-12-10 07:08:48,Bueno,True
+2419,Mouse,296.84,3.3,2024-12-10 11:43:00,Cumple,True
+2040,Mouse,282.36,10.5,2024-12-10 13:12:16,Cumple,True
+1533,Teclado,710.12,13.6,2024-12-10 15:57:43,Cumple,True
+2159,Mouse,287.51,9.2,2024-12-10 18:05:51,Cumple,True
+1974,Monitor,5526.79,50.2,2024-12-10 18:28:59,Nada que reportar,True
+2661,Laptop,14204.4,45.3,2024-12-10 18:31:07,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1994,Mouse,447.89,12.6,2024-12-10 20:31:05,Cumple,True
+1226,Teclado,837.21,6.8,2024-12-10 22:36:53,Bueno,True
+1264,Laptop,14290.02,50.9,2024-12-10 22:57:41,"Excelente equipo, llego a tiempo y bien empacado",True
+2774,Impresora,2928.78,33.0,2024-12-10 23:56:20,Nada que reportar,True
+2277,Impresora,3020.63,21.9,2024-12-11 05:06:46,Nada que reportar,True
+1814,Laptop,17066.32,58.0,2024-12-11 08:28:14,Cumple,True
+1013,Teclado,756.35,7.0,2024-12-11 09:29:07,"Excelente equipo, llego a tiempo y bien empacado",True
+1009,Mouse,298.76,6.7,2024-12-11 09:36:27,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1760,Monitor,7612.09,33.2,2024-12-11 12:19:19,Cumple,True
+1046,Teclado,1145.27,10.0,2024-12-11 15:35:56,Bueno,True
+2035,Monitor,5654.55,39.4,2024-12-11 16:30:39,Nada que reportar,True
+2124,Laptop,16948.87,63.9,2024-12-11 19:02:00,Bueno,True
+1116,Laptop,17091.3,61.4,2024-12-11 20:22:49,Nada que reportar,True
+2526,Mouse,310.62,5.4,2024-12-11 21:40:54,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2505,Mouse,345.86,6.9,2024-12-11 22:01:25,"Excelente equipo, llego a tiempo y bien empacado",True
+2626,Monitor,4554.39,29.0,2024-12-11 22:22:40,"Excelente equipo, llego a tiempo y bien empacado",True
+1934,Impresora,3393.28,24.5,2024-12-12 02:47:46,"Excelente equipo, llego a tiempo y bien empacado",True
+2225,Mouse,287.65,7.5,2024-12-12 07:14:41,Cumple,True
+2134,Impresora,4021.77,21.2,2024-12-12 09:37:28,Bueno,True
+1581,Teclado,916.92,9.6,2024-12-12 14:41:21,Nada que reportar,True
+2483,Teclado,659.61,10.2,2024-12-12 16:19:51,Cumple,True
+2351,Impresora,4080.97,21.5,2024-12-12 18:55:51,Cumple,False
+2259,Laptop,14613.56,49.3,2024-12-12 18:57:21,Bueno,True
+1834,Laptop,20114.62,47.8,2024-12-12 20:03:35,Cumple,True
+1335,Teclado,656.44,10.6,2024-12-12 20:05:38,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2279,Impresora,4356.54,33.9,2024-12-12 20:12:31,"Excelente equipo, llego a tiempo y bien empacado",True
+2272,Monitor,3871.4,31.2,2024-12-12 22:43:23,"Excelente equipo, llego a tiempo y bien empacado",True
+2364,Impresora,4100.84,32.5,2024-12-13 00:31:21,Cumple,True
+1577,Teclado,843.95,7.3,2024-12-13 01:51:31,"Caro pero vale la pena, lo recomiendo ampliamente",False
+1790,Laptop,13998.49,53.0,2024-12-13 02:31:32,Nada que reportar,True
+1294,Mouse,222.35,8.4,2024-12-13 08:47:47,Nada que reportar,True
+2331,Monitor,5025.61,22.1,2024-12-13 10:12:04,"Excelente equipo, llego a tiempo y bien empacado",True
+1108,Laptop,15084.72,34.4,2024-12-13 11:01:55,"Caro pero vale la pena, lo recomiendo ampliamente",False
+2013,Mouse,348.88,1.6,2024-12-13 13:25:12,Tarda en imprimir pero sirve para lo que lo necesito,True
+1857,Impresora,2729.68,36.5,2024-12-13 14:36:24,"Excelente equipo, llego a tiempo y bien empacado",True
+1485,Monitor,2702.9,25.8,2024-12-13 15:02:46,Nada que reportar,True
+2242,Teclado,734.91,10.0,2024-12-13 15:47:42,"Excelente equipo, llego a tiempo y bien empacado",True
+1850,Teclado,758.72,7.4,2024-12-13 19:34:00,"Excelente equipo, llego a tiempo y bien empacado",True
+1970,Mouse,273.2,8.3,2024-12-13 19:55:04,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2376,Monitor,5646.8,33.0,2024-12-13 20:05:43,"Llego golpeado el empaque, el producto si funciona bien",True
+1953,Monitor,5076.04,38.7,2024-12-13 21:04:19,"Llego golpeado el empaque, el producto si funciona bien",True
+1227,Impresora,2447.91,17.5,2024-12-13 21:08:31,"Llego golpeado el empaque, el producto si funciona bien",True
+1436,Mouse,340.46,2.2,2024-12-13 21:31:24,Tarda en imprimir pero sirve para lo que lo necesito,True
+2178,Impresora,2911.74,28.2,2024-12-14 08:50:36,Nada que reportar,True
+2245,Mouse,358.67,5.2,2024-12-14 09:29:25,"Excelente equipo, llego a tiempo y bien empacado",True
+1949,Impresora,3454.33,18.2,2024-12-14 09:36:37,"Llego golpeado el empaque, el producto si funciona bien",True
+1387,Monitor,4977.89,34.1,2024-12-14 12:16:45,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1181,Monitor,12870.18,29.6,2024-12-14 12:48:02,Bueno,False
+1396,Mouse,409.66,8.7,2024-12-14 13:31:02,Bueno,True
+1367,Monitor,5994.38,40.3,2024-12-14 13:58:07,Regular,True
+2415,Impresora,3631.8,37.0,2024-12-14 14:12:45,"Excelente equipo, llego a tiempo y bien empacado",True
+1501,Monitor,2985.97,38.0,2024-12-14 19:31:12,Tarda en imprimir pero sirve para lo que lo necesito,True
+1299,Monitor,5367.22,40.8,2024-12-14 19:31:19,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1028,Mouse,326.65,8.6,2024-12-14 19:43:02,"Excelente equipo, llego a tiempo y bien empacado",True
+1073,Laptop,16824.96,37.8,2024-12-14 20:41:31,Bueno,True
+2676,Monitor,5476.76,34.1,2024-12-14 21:08:48,Tarda en imprimir pero sirve para lo que lo necesito,True
+1685,Mouse,397.25,8.8,2024-12-14 21:42:35,Cumple,True
+1445,Mouse,305.72,3.2,2024-12-14 23:24:46,"Excelente equipo, llego a tiempo y bien empacado",True
+2333,Mouse,305.56,12.3,2024-12-15 11:41:21,Nada que reportar,True
+2070,Laptop,16157.49,47.6,2024-12-15 11:57:03,"Llego golpeado el empaque, el producto si funciona bien",True
+1280,Impresora,4165.0,20.3,2024-12-15 14:51:56,Regular,True
+2042,Monitor,15676.99,21.3,2024-12-15 15:42:16,Regular,True
+2147,Mouse,413.67,3.0,2024-12-15 17:20:18,Bueno,True
+1550,Monitor,5746.61,33.5,2024-12-15 18:06:55,"Caro pero vale la pena, lo recomiendo ampliamente",False
+2433,Mouse,381.13,12.4,2024-12-15 19:30:35,Tarda en imprimir pero sirve para lo que lo necesito,True
+2458,Impresora,3120.65,25.6,2024-12-15 20:03:42,Bueno,True
+1505,Mouse,361.31,9.3,2024-12-15 22:32:01,Regular,True
+2528,Monitor,2859.18,22.4,2024-12-15 22:38:03,"Llego golpeado el empaque, el producto si funciona bien",True
+1638,Teclado,908.84,7.9,2024-12-15 22:41:02,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1190,Impresora,3568.11,32.4,2024-12-15 23:12:03,"Llego golpeado el empaque, el producto si funciona bien",True
+1105,Mouse,362.77,5.8,2024-12-16 04:25:25,Bueno,False
+1427,Laptop,14421.85,67.2,2024-12-16 06:55:02,Regular,True
+2194,Monitor,3944.77,32.5,2024-12-16 09:12:33,Nada que reportar,True
+1871,Laptop,14376.57,38.1,2024-12-16 10:24:09,Regular,True
+2644,Teclado,850.28,15.0,2024-12-16 10:39:45,"Excelente equipo, llego a tiempo y bien empacado",True
+2678,Mouse,353.46,7.3,2024-12-16 11:58:40,"Llego golpeado el empaque, el producto si funciona bien",True
+2208,Monitor,4226.51,32.0,2024-12-16 12:05:19,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2130,Laptop,14470.72,40.4,2024-12-16 12:59:24,"Excelente equipo, llego a tiempo y bien empacado",True
+1943,Impresora,4200.73,31.1,2024-12-16 13:24:42,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1315,Impresora,1810.76,20.1,2024-12-16 14:17:06,Tarda en imprimir pero sirve para lo que lo necesito,True
+2434,Laptop,13051.48,54.8,2024-12-16 14:52:20,Cumple,True
+2652,Laptop,14358.88,48.2,2024-12-16 15:04:46,Tarda en imprimir pero sirve para lo que lo necesito,True
+1401,Teclado,833.06,10.7,2024-12-16 17:05:12,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1412,Mouse,431.14,7.7,2024-12-16 19:38:02,Regular,True
+1729,Laptop,15137.86,57.9,2024-12-16 21:57:36,"Excelente equipo, llego a tiempo y bien empacado",True
+1923,Monitor,5222.21,45.0,2024-12-16 22:56:30,Regular,True
+2762,Impresora,4053.07,27.0,2024-12-16 23:47:44,Nada que reportar,True
+2773,Teclado,1057.21,11.7,2024-12-17 02:08:13,Regular,True
+1503,Laptop,19702.84,56.6,2024-12-17 10:55:48,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2336,Teclado,464.77,11.3,2024-12-17 13:40:08,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2287,Teclado,843.98,4.3,2024-12-17 16:09:06,Bueno,True
+1719,Mouse,252.19,3.0,2024-12-17 16:48:23,"Llego golpeado el empaque, el producto si funciona bien",True
+2105,Impresora,4341.35,32.4,2024-12-17 17:41:06,"Llego golpeado el empaque, el producto si funciona bien",True
+1390,Teclado,879.32,12.1,2024-12-17 20:05:19,Nada que reportar,True
+1004,Laptop,16474.26,47.2,2024-12-17 20:12:42,Tarda en imprimir pero sirve para lo que lo necesito,True
+2136,Mouse,302.43,9.1,2024-12-17 20:59:36,Bueno,True
+1290,Monitor,3698.65,29.1,2024-12-17 22:42:19,"Excelente equipo, llego a tiempo y bien empacado",True
+2239,Mouse,326.96,10.2,2024-12-18 05:25:51,Tarda en imprimir pero sirve para lo que lo necesito,True
+1649,Mouse,299.63,6.8,2024-12-18 13:07:57,Nada que reportar,True
+1288,Laptop,17441.0,46.4,2024-12-18 13:16:13,Cumple,True
+1277,Impresora,4456.15,34.9,2024-12-18 14:20:34,Regular,True
+2356,Teclado,800.58,8.4,2024-12-18 15:11:51,Bueno,True
+2486,Teclado,899.7,7.0,2024-12-18 15:51:25,"Llego golpeado el empaque, el producto si funciona bien",True
+2756,Mouse,327.85,4.6,2024-12-18 17:28:34,Nada que reportar,True
+2323,Laptop,12074.73,41.9,2024-12-18 19:00:26,Cumple,False
+1967,Impresora,3006.99,25.2,2024-12-18 22:40:29,Regular,True
+2681,Monitor,4292.46,32.9,2024-12-19 05:22:22,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2001,Mouse,433.45,11.6,2024-12-19 07:16:14,Cumple,True
+2697,Impresora,2815.68,27.4,2024-12-19 11:46:01,Regular,True
+1388,Teclado,870.79,8.6,2024-12-19 16:54:36,Nada que reportar,True
+1343,Mouse,393.83,8.1,2024-12-19 17:08:51,Nada que reportar,True
+2742,Laptop,15884.51,50.6,2024-12-19 17:57:14,Nada que reportar,True
+1642,Teclado,759.92,9.3,2024-12-19 19:22:57,"Llego golpeado el empaque, el producto si funciona bien",True
+1169,Laptop,9821.51,41.8,2024-12-19 21:30:36,Tarda en imprimir pero sirve para lo que lo necesito,True
+2382,Monitor,4432.29,35.9,2024-12-19 21:37:38,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1015,Laptop,16968.49,48.9,2024-12-19 21:49:15,"Llego golpeado el empaque, el producto si funciona bien",True
+1865,Mouse,329.29,5.8,2024-12-19 22:12:49,Tarda en imprimir pero sirve para lo que lo necesito,True
+1267,Mouse,394.58,12.9,2024-12-20 03:24:36,Cumple,True
+2520,Monitor,3657.86,30.7,2024-12-20 06:55:41,Bueno,True
+2418,Teclado,622.58,12.8,2024-12-20 07:24:26,"Excelente equipo, llego a tiempo y bien empacado",True
+1357,Teclado,746.34,7.3,2024-12-20 16:49:23,Tarda en imprimir pero sirve para lo que lo necesito,True
+2467,Teclado,887.59,10.3,2024-12-20 19:00:08,Nada que reportar,True
+2361,Impresora,3150.56,30.5,2024-12-20 20:26:02,Cumple,True
+1180,Teclado,849.26,10.3,2024-12-20 23:27:25,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1727,Monitor,5713.93,38.9,2024-12-21 03:17:45,Nada que reportar,True
+1107,Monitor,4785.15,38.4,2024-12-21 03:49:56,Cumple,True
+2127,Mouse,320.3,10.3,2024-12-21 05:18:25,Regular,True
+1444,Teclado,813.6,8.5,2024-12-21 07:09:45,Regular,True
+2565,Impresora,2789.22,32.1,2024-12-21 07:13:55,Cumple,True
+1146,Mouse,374.41,9.3,2024-12-21 15:00:21,Regular,True
+2729,Teclado,746.55,13.1,2024-12-21 15:48:27,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2363,Mouse,376.93,10.9,2024-12-21 16:26:15,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1461,Mouse,253.57,8.5,2024-12-21 20:17:31,Nada que reportar,True
+1609,Monitor,4954.77,33.6,2024-12-21 20:41:23,Tarda en imprimir pero sirve para lo que lo necesito,True
+1829,Laptop,16941.14,51.3,2024-12-21 20:45:14,Regular,True
+2048,Monitor,5096.74,26.1,2024-12-21 21:48:54,Bueno,True
+2537,Laptop,15260.74,51.0,2024-12-21 23:06:52,Cumple,True
+2564,Monitor,4498.04,44.7,2024-12-21 23:28:19,Nada que reportar,True
+1244,Teclado,662.32,14.2,2024-12-21 23:31:24,Regular,True
+1411,Monitor,4921.78,30.6,2024-12-22 07:25:34,Nada que reportar,True
+2237,Impresora,2815.98,24.1,2024-12-22 08:28:01,Tarda en imprimir pero sirve para lo que lo necesito,True
+2058,Teclado,722.7,12.9,2024-12-22 12:28:32,Nada que reportar,True
+1352,Teclado,960.54,7.1,2024-12-22 13:37:59,"Excelente equipo, llego a tiempo y bien empacado",True
+2354,Mouse,372.3,6.8,2024-12-22 18:47:54,"Llego golpeado el empaque, el producto si funciona bien",True
+1807,Monitor,5884.12,36.0,2024-12-22 19:55:57,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1431,Teclado,899.92,3.5,2024-12-22 22:38:45,Tarda en imprimir pero sirve para lo que lo necesito,True
+1251,Monitor,5026.17,24.7,2024-12-23 03:44:42,Bueno,True
+2655,Impresora,4082.01,30.3,2024-12-23 06:15:10,Cumple,True
+1618,Mouse,330.47,6.3,2024-12-23 07:41:58,Tarda en imprimir pero sirve para lo que lo necesito,True
+2397,Teclado,772.36,8.9,2024-12-23 08:01:04,Bueno,True
+2189,Monitor,4730.55,39.0,2024-12-23 10:36:32,Regular,True
+1905,Laptop,17161.71,64.3,2024-12-23 13:14:04,Tarda en imprimir pero sirve para lo que lo necesito,True
+1491,Mouse,307.13,4.0,2024-12-23 13:33:42,Tarda en imprimir pero sirve para lo que lo necesito,True
+2769,Mouse,334.44,9.3,2024-12-23 14:41:52,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1915,Mouse,439.53,5.7,2024-12-23 14:52:16,Nada que reportar,True
+1347,Mouse,238.04,7.3,2024-12-23 19:03:17,Bueno,True
+1892,Mouse,383.36,14.1,2024-12-23 21:13:46,"Excelente equipo, llego a tiempo y bien empacado",True
+1555,Monitor,5118.33,50.3,2024-12-23 22:04:57,Nada que reportar,True
+2319,Monitor,4898.5,31.9,2024-12-23 23:43:58,"Llego golpeado el empaque, el producto si funciona bien",True
+2051,Monitor,4454.47,42.4,2024-12-23 23:45:47,Cumple,True
+1750,Monitor,5768.94,39.3,2024-12-24 07:41:37,"Excelente equipo, llego a tiempo y bien empacado",True
+1191,Teclado,776.31,8.4,2024-12-24 11:26:13,"Excelente equipo, llego a tiempo y bien empacado",True
+2350,Impresora,3821.01,17.3,2024-12-24 13:21:14,Regular,True
+1492,Teclado,801.39,9.8,2024-12-24 16:17:34,Nada que reportar,True
+1598,Laptop,14862.78,43.9,2024-12-24 17:22:59,Tarda en imprimir pero sirve para lo que lo necesito,True
+1838,Mouse,418.52,6.4,2024-12-24 18:23:31,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1911,Teclado,839.88,7.8,2024-12-24 19:51:00,Nada que reportar,True
+1966,Teclado,804.45,7.3,2024-12-24 21:42:12,"Llego golpeado el empaque, el producto si funciona bien",True
+2025,Teclado,1505.71,9.8,2024-12-24 21:56:55,"Caro pero vale la pena, lo recomiendo ampliamente",True
+2438,Laptop,15831.18,30.9,2024-12-24 23:49:07,Cumple,True
+1939,Impresora,4108.01,29.1,2024-12-25 07:38:05,Cumple,True
+2135,Teclado,751.84,5.8,2024-12-25 10:42:53,"Llego golpeado el empaque, el producto si funciona bien",True
+2011,Impresora,3197.63,31.6,2024-12-25 12:58:06,"Llego golpeado el empaque, el producto si funciona bien",True
+1468,Laptop,14820.88,47.8,2024-12-25 14:00:10,"Excelente equipo, llego a tiempo y bien empacado",True
+2180,Mouse,426.02,11.0,2024-12-25 17:09:50,"Excelente equipo, llego a tiempo y bien empacado",True
+1403,Monitor,10655.54,43.4,2024-12-25 17:23:30,"Llego golpeado el empaque, el producto si funciona bien",True
+1569,Mouse,281.05,3.8,2024-12-25 19:54:43,Tarda en imprimir pero sirve para lo que lo necesito,True
+2383,Impresora,3055.05,28.5,2024-12-25 21:04:25,"Excelente equipo, llego a tiempo y bien empacado",True
+1457,Impresora,3241.72,31.3,2024-12-25 21:10:25,Tarda en imprimir pero sirve para lo que lo necesito,True
+2629,Monitor,5928.17,32.3,2024-12-25 23:32:37,"Excelente equipo, llego a tiempo y bien empacado",True
+2650,Mouse,387.59,9.8,2024-12-26 06:35:32,"Excelente equipo, llego a tiempo y bien empacado",True
+1170,Monitor,4411.2,28.8,2024-12-26 09:34:37,Tarda en imprimir pero sirve para lo que lo necesito,True
+2496,Teclado,963.91,6.2,2024-12-26 10:54:38,Regular,True
+2724,Mouse,419.09,7.5,2024-12-26 11:30:06,Bueno,True
+2417,Laptop,15900.15,56.5,2024-12-26 12:56:52,Regular,True
+1268,Teclado,1913.81,11.3,2024-12-26 13:28:39,Nada que reportar,True
+1506,Mouse,279.06,4.1,2024-12-26 14:19:15,Nada que reportar,True
+1008,Laptop,12667.07,41.2,2024-12-26 17:21:56,Nada que reportar,True
+2044,Mouse,410.02,11.5,2024-12-26 20:06:39,Cumple,True
+1329,Teclado,579.9,7.5,2024-12-26 20:17:38,Cumple,True
+1281,Laptop,11453.34,37.3,2024-12-26 21:33:10,"Llego golpeado el empaque, el producto si funciona bien",True
+1806,Teclado,776.1,5.6,2024-12-26 22:19:51,Nada que reportar,True
+1017,Teclado,699.46,10.9,2024-12-26 22:38:56,Cumple,True
+1409,Mouse,412.51,9.0,2024-12-26 22:43:34,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1804,Teclado,876.72,12.7,2024-12-26 23:47:08,"Llego golpeado el empaque, el producto si funciona bien",True
+2039,Laptop,14414.05,58.5,2024-12-27 00:25:47,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1663,Impresora,3651.88,30.7,2024-12-27 07:19:30,Tarda en imprimir pero sirve para lo que lo necesito,True
+1327,Monitor,4834.27,37.9,2024-12-27 10:17:22,"Llego golpeado el empaque, el producto si funciona bien",True
+2651,Monitor,5078.58,30.3,2024-12-27 12:12:30,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1922,Teclado,758.26,10.4,2024-12-27 14:18:23,Cumple,True
+2540,Teclado,645.54,7.8,2024-12-27 17:48:31,Tarda en imprimir pero sirve para lo que lo necesito,True
+1164,Teclado,895.55,8.3,2024-12-27 19:46:08,Cumple,True
+2187,Teclado,819.61,11.4,2024-12-27 20:22:06,Regular,False
+2151,Laptop,28228.2,48.3,2024-12-27 20:33:37,Nada que reportar,True
+1466,Monitor,4574.08,40.0,2024-12-27 21:01:36,"Caro pero vale la pena, lo recomiendo ampliamente",True
+1637,Mouse,452.55,5.1,2024-12-27 22:17:13,Bueno,True
+2276,Monitor,4236.7,48.7,2024-12-27 22:20:44,Cumple,True
+1077,Impresora,4782.68,37.6,2024-12-27 22:21:30,Nada que reportar,True
+2390,Mouse,384.18,6.9,2024-12-27 23:03:41,Bueno,True
+2283,Impresora,3426.31,28.1,2024-12-28 05:34:02,"Excelente equipo, llego a tiempo y bien empacado",False
+2465,Monitor,5224.13,31.0,2024-12-28 05:36:41,"Excelente equipo, llego a tiempo y bien empacado",True
+2517,Impresora,3760.09,23.5,2024-12-28 08:26:52,"Excelente equipo, llego a tiempo y bien empacado",True
+1907,Teclado,844.45,10.3,2024-12-28 10:33:58,"Excelente equipo, llego a tiempo y bien empacado",True
+1884,Teclado,1863.49,5.7,2024-12-28 12:08:08,"Excelente equipo, llego a tiempo y bien empacado",True
+2209,Impresora,4351.88,37.4,2024-12-28 12:12:22,Nada que reportar,True
+2614,Impresora,3196.65,26.2,2024-12-28 14:24:34,Cumple,True
+2330,Laptop,13216.17,30.7,2024-12-28 14:53:50,Tarda en imprimir pero sirve para lo que lo necesito,True
+2311,Teclado,753.19,2.5,2024-12-28 18:16:02,Tarda en imprimir pero sirve para lo que lo necesito,True
+2302,Impresora,3958.73,27.1,2024-12-28 19:49:15,Regular,True
+2794,Monitor,5407.93,29.2,2024-12-28 21:10:39,Regular,True
