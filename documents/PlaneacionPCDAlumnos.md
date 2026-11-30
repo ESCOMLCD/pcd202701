@@ -12,24 +12,69 @@
 
 ## 1. Calendario del curso
 
-| Semana | Tema | Sesiones | Entregas y exámenes |
-|---|---|---|---|
-| 1 | Terminal + VS Code + Entornos virtuales | 25, 26, 28-ago | Formación de parejas (vie 28) |
-| 2 | Git + GitHub (intensivo) | 1, 2, 4-sep | Parejas formadas (vie 4) · Elección de tema de prácticas (vie 4) |
-| 3 | Python I: fundamentos y estructuras de datos | 8, 9, 11-sep | |
-| 4 | Python II: funciones y manejo de archivos | 15, ~~16 (feriado)~~, 18-sep | |
-| 5 | Python III: clases, programación funcional y JSON | 22, 23, 25-sep | **Se asigna P1** (mié 23) |
-| 6 | NumPy I: fundamentos | 29, 30-sep, 2-oct | |
-| 7 | NumPy II: estadística y filtrado | 6, 7, 9-oct | **Entrega P1** (mar 6) · **Examen 1** (vie 9) |
-| 8 | Regex ligera | 13, 14, 16-oct | **Se asigna P2** (mié 14) |
-| 9 | Pandas I: exploración y filtrado | 20, 21, 23-oct | |
-| 10 | Pandas II: limpieza y transformación | 27, 28, 30-oct | **Entrega P2** (lun 26) · **Se asigna P3** (mar 27) |
-| 11 | EDA y estadística descriptiva | 3, 4, 6-nov | **Entrega P3** (vie 6) · **Se asigna P4** (vie 6) |
-| 12 | Matplotlib | 10, 11, 13-nov | Formación de equipos de proyecto (mar 10) · Elección de dataset del proyecto (vie 13) |
-| 13 | Seaborn | 17, 18, 20-nov | **Entrega P4** (mar 17) · **Se asigna P5** (mar 17) |
-| 14 | Comunicar hallazgos + taller de proyecto | 24, 25, 27-nov | **Examen 2** (vie 27) |
-| 15 | Presentaciones | 1, 2, 4-dic | **Entrega P5** (mar 1) · **Se asigna P6** (mar 1) |
-| 16 | Presentaciones | 8, 9, 11-dic | **Entrega P6** (vie 11) |
+### Fechas que importan
+
+En orden. **Esta tabla manda** sobre cualquier otra fecha del documento.
+
+| Fecha | Qué pasa |
+|---|---|
+| vie 28-ago | Se presentan los temas de prácticas |
+| vie 4-sep | Parejas formadas · tema de prácticas elegido |
+| mié 23-sep | Se asigna la **P1** |
+| mar 6-oct | **Entrega P1** |
+| vie 9-oct | **Examen 1** |
+| mié 14-oct | Se asigna la **P2** |
+| lun 26-oct | **Entrega P2** |
+| mar 27-oct | Se asigna la **P3** |
+| lun 2-nov | Se publica el enunciado de la P3 |
+| vie 13-nov | **Entrega P3** |
+| vie 27-nov | **Examen 2** |
+| dom 29-nov | Se publican los enunciados de **P4, P5 y P6** y el material de los temas 10 a 12 |
+| mar 1-dic | **Formación de equipos de proyecto** · elección de dataset · taller |
+| mié 2-dic | Primera sesión de presentaciones |
+| vie 4-dic | Presentaciones |
+| mar 8-dic | **Entrega P4** · presentaciones |
+| mié 9-dic | Presentaciones |
+| vie 11-dic | Presentaciones · **cierre del curso** |
+| lun 15-dic | **Entrega P5 y P6** (opcionales) |
+
+### Temario y dónde está el material
+
+| # | Tema | Material |
+|---|---|---|
+| 1 | Terminal, VS Code y entornos virtuales | `presentations/week01/` |
+| 2 | Git y GitHub | `presentations/week02/` |
+| 3 | Python I: fundamentos y estructuras de datos | `presentations/week03/` |
+| 4 | Python II: funciones y manejo de archivos | `presentations/week04/` |
+| 5 | Python III: clases, programación funcional y JSON | `presentations/week05/` |
+| 6 | NumPy I: fundamentos | `presentations/week06/` |
+| 7 | NumPy II: estadística y filtrado | `presentations/week07/` |
+| 8 | Regex ligera | `presentations/week08/` |
+| 9 | Pandas I: exploración y filtrado | `presentations/week09/` |
+| 10 | Pandas II: limpieza y transformación | `presentations/week10/` |
+| 11 | EDA y estadística descriptiva | `presentations/week11/` |
+| 12 | Matplotlib | `presentations/week12/` |
+
+**Los temas 1 a 9 se vieron en clase.** Con ellos se cubren las prácticas 1 a 4 y
+los dos exámenes.
+
+**Los temas 10, 11 y 12 son material de estudio por cuenta propia**, publicado el
+29 de noviembre. No se dan en clase porque las seis sesiones que quedan
+(del 1 al 11 de diciembre) están dedicadas al proyecto y a las presentaciones.
+Los tres notebooks están escritos para leerse solos: traen los ejemplos
+ejecutados con sus resultados a la vista, ejercicios resueltos a medias y una
+chuleta al final. El tema 10 es lo que falta para la **P4**; el 10 completo es la
+**P5**; el 11 y el 12 son la **P6**.
+
+**Los temas de Seaborn y de comunicación de hallazgos no se cubren este
+semestre.** Estaban planeados para las semanas 13 y 14, que se ocuparon con los
+temas anteriores.
+
+> **Por qué se recorrió el temario.** El curso avanzó más despacio de lo previsto
+> a partir de octubre, y las fechas de las prácticas se fueron ajustando al
+> material que ya estaba publicado, no al revés. Los dos exámenes sí se
+> aplicaron en las fechas originales, con los temas que se habían alcanzado a
+> ver: el Examen 2 cubrió hasta Pandas I.
 
 ---
 
@@ -49,7 +94,21 @@
 |---|---|
 | **Evaluación 1** | Práctica 1 + Práctica 2 + Examen 1 |
 | **Evaluación 2** | Práctica 3 + Práctica 4 + Examen 2 |
-| **Evaluación 3** | Práctica 5 + Práctica 6 + Presentación |
+| **Evaluación 3** | Presentación del proyecto + Práctica 5 y Práctica 6 (**opcionales**) |
+
+### La Evaluación 3, en detalle
+
+Las prácticas 5 y 6 son **opcionales** y **solo suman, nunca restan**:
+
+| Qué entregaste | Cómo se calcula tu Evaluación 3 |
+|---|---|
+| Ninguna de las dos | **100% la presentación** |
+| Una de las dos | la práctica 25% + presentación 75% |
+| Las dos | P5 25% + P6 25% + presentación 50% |
+
+Y en los tres casos se compara el resultado contra **tu presentación sola**, y se
+te queda **el más alto**. Entregar una práctica opcional nunca te puede bajar la
+calificación.
 
 ### Calificación final
 
@@ -68,8 +127,10 @@ La presentación del proyecto es **obligatoria** y sustituye al tercer examen pa
 ## 3. Políticas del curso
 
 ### Entregas tardías
-- **-1 punto por cada día natural de retraso** sobre la calificación de la práctica.
+- **−1 punto por cada día natural de retraso** sobre la calificación de la práctica (en escala 0-10). En los enunciados, que califican sobre 100, es el mismo descuento escrito como **−10 puntos por día**.
 - Máximo 5 días de retraso. Después de 5 días la práctica vale **0**.
+- Se califica el estado del repositorio **al cierre de la entrega**. Si corrigen algo después, cuenta como entrega tardía y aplica la penalización.
+- **Excepción: las prácticas 5 y 6 no admiten entregas tardías**, porque su fecha (15-dic) es ya el cierre del curso.
 
 ### Asistencia
 - No hay requisito formal de asistencia.
@@ -169,12 +230,25 @@ pcd-{tema}-{seed}/
 
 | Práctica | Asignada | Entrega | Temas cubiertos |
 |---|---|---|---|
-| **P1** | mié 23-sep (semana 5) | mar 6-oct (semana 7) | Terminal + Entornos virtuales + Git + Python I-II |
-| **P2** | mié 14-oct (semana 8) | lun 26-oct (semana 10) | Python III (funciones, lambda, map, filter) + JSON |
-| **P3** | mar 27-oct (semana 10) | vie 6-nov (semana 11) | NumPy I y II |
-| **P4** | vie 6-nov (semana 11) | mar 17-nov (semana 13) | Pandas I y II + Regex |
-| **P5** | mar 17-nov (semana 13) | mar 1-dic (semana 15) | Limpieza de datos (pandas + regex) |
-| **P6** | mar 1-dic (semana 15) | vie 11-dic (semana 16) | EDA + estadística descriptiva + Matplotlib |
+| **P1** | mié 23-sep | mar 6-oct | Terminal + Entornos virtuales + Git + Python I-II |
+| **P2** | mié 14-oct | lun 26-oct | Python III (funciones, lambda, map, filter) + JSON |
+| **P3** | mar 27-oct | **vie 13-nov** | NumPy I y II |
+| **P4** | vie 6-nov | **mar 8-dic** | Pandas + Regex |
+| **P5** *(opcional)* | dom 29-nov | **lun 15-dic** | Limpieza de datos (pandas + regex) |
+| **P6** *(opcional)* | dom 29-nov | **lun 15-dic** | EDA + estadística descriptiva + Matplotlib |
+
+> **Las prácticas 5 y 6 son opcionales y solo suman.** Si no las entregas, tu
+> Evaluación 3 es tu presentación de proyecto; si las entregas, cuentan
+> únicamente si te suben el promedio de esa evaluación. Ver §2.
+>
+> **Las cuatro primeras son obligatorias.** La P4 es la última obligatoria y con
+> ella cierra la Evaluación 2.
+
+> **Sobre las fechas que se recorrieron.** La P3 se entregó el 13-nov y no el
+> 6-nov porque su enunciado y el material de la semana 7 se publicaron el 2-nov.
+> La P4 se anunció el 6-nov, pero su enunciado se publicó hasta el 29-nov junto
+> con el material de pandas, así que su entrega quedó el 8-dic. Las fechas de
+> esta tabla son las que mandan.
 
 ### Pipeline de las prácticas
 
@@ -210,7 +284,7 @@ Organizar y procesar el dataset usando funciones reutilizables y programación f
 
 ### Práctica 3 — Estadística descriptiva con NumPy
 
-**Asignada:** mar 27-oct · **Entrega:** vie 6-nov
+**Asignada:** mar 27-oct · **Enunciado publicado:** lun 2-nov · **Entrega:** vie 13-nov
 
 **Temas:** NumPy (arrays, vectorización, máscaras booleanas, benchmarking)
 
@@ -220,17 +294,17 @@ Repetir el análisis de P2 con NumPy, agregar detección de outliers y medir vel
 
 ### Práctica 4 — Exploración y validación con pandas + regex
 
-**Asignada:** vie 6-nov · **Entrega:** mar 17-nov
+**Asignada:** vie 6-nov · **Enunciado publicado:** dom 29-nov · **Entrega:** mar 8-dic
 
-**Temas:** Pandas I y II (lectura, filtrado, groupby, limpieza), Regex (validación con `.str`)
+**Temas:** Pandas (lectura, filtrado, `groupby`), Regex (validación con `.str`)
 
 Exploración seria del dataset con pandas: agrupación, validación de emails y teléfonos con regex, diagnóstico de calidad de datos. Especificación completa en el documento de la práctica.
 
 ---
 
-### Práctica 5 — Limpieza integral del dataset
+### Práctica 5 — Limpieza integral del dataset *(opcional)*
 
-**Asignada:** mar 17-nov · **Entrega:** mar 1-dic
+**Enunciado publicado:** dom 29-nov · **Entrega:** lun 15-dic
 
 **Temas:** Pandas (limpieza, transformación), Regex (corrección de formatos)
 
@@ -238,9 +312,9 @@ Limpiar el dataset de forma integral: corregir formatos, estandarizar categóric
 
 ---
 
-### Práctica 6 — Análisis exploratorio y visualización con Matplotlib
+### Práctica 6 — Análisis exploratorio y visualización con Matplotlib *(opcional)*
 
-**Asignada:** mar 1-dic · **Entrega:** vie 11-dic
+**Enunciado publicado:** dom 29-nov · **Entrega:** lun 15-dic
 
 **Temas:** EDA, estadística descriptiva, Matplotlib
 
@@ -252,8 +326,11 @@ Análisis exploratorio completo del dataset limpio: estadísticas, outliers con 
 
 | Examen | Fecha | Temas | Formato |
 |---|---|---|---|
-| **Examen 1** | vie 9-oct (semana 7) | Terminal, Entornos virtuales, Git/GitHub, Python I, II y III | Mitad teoría corta, mitad lectura/depuración de código |
-| **Examen 2** | vie 27-nov (semana 14) | NumPy I y II, Regex, Pandas I y II | Dataset nuevo (no visto), preguntas de negocio a responder con código |
+| **Examen 1** | vie 9-oct | Terminal y entornos virtuales, Git/GitHub, Python I y II | Impreso, a mano · 1 h 30 min · dos versiones (A/B) |
+| **Examen 2** | vie 27-nov | NumPy I y II, Regex, Pandas I | Impreso, a mano · 2 h · 115 puntos, calificación = puntos ÷ 10 con tope de 11.0 |
+
+Los dos exámenes **ya se aplicaron** en esas fechas, que son las que se habían
+planeado desde el inicio del curso.
 
 Los exámenes son **presenciales** y sin herramientas externas (ver políticas).
 
@@ -267,13 +344,13 @@ El proyecto es un trabajo con **datos reales** elegidos por ustedes. A diferenci
 
 - Equipos de **3 integrantes** (12 equipos en total).
 - Pueden mantener las mismas parejas de las prácticas e incorporar un tercer integrante, o formar equipos completamente nuevos.
-- **Formación de equipos: martes 10 de noviembre (semana 12).** Ese día los equipos deben estar definidos.
+- **Formación de equipos: martes 1 de diciembre.** Ese día los equipos deben quedar definidos, al inicio de la sesión.
 
 ### Dataset
 
 - Eligen **libremente** el dataset real que quieran analizar — puede ser de Kaggle, de otro repositorio público, o cualquier fuente abierta.
 - El dataset debe ser público, accesible y tener al menos 1,000 registros con variables numéricas y categóricas.
-- **Fecha límite de elección: viernes 13 de noviembre (semana 12).** Cada equipo debe comunicar al profesor qué dataset usará.
+- **Fecha límite de elección: martes 1 de diciembre.** Cada equipo debe comunicar al profesor qué dataset usará, el mismo día en que se forman los equipos.
 - **Cada tema se asigna a exactamente 2 equipos.** Habrá 6 temas y 12 equipos. Los dos equipos que comparten tema no colaboran entre sí — cada uno realiza su propio análisis, genera sus propias gráficas y prepara su propia presentación.
 
 #### Ejemplos de datasets en Kaggle
@@ -299,10 +376,16 @@ La siguiente lista es solo para dar ideas — pueden elegir cualquiera de estos 
 
 | Hito | Cuándo |
 |---|---|
-| Formación de equipos | mar 10-nov (semana 12) |
-| Elección de dataset | vie 13-nov (semana 12) |
-| Taller + revisión con el profesor | semana 14 |
-| Presentaciones | semanas 15-16 |
+| Formación de equipos | **mar 1-dic** |
+| Elección de dataset | **mar 1-dic** |
+| Taller y revisión con el profesor | **mar 1-dic**, en la misma sesión |
+| Presentaciones | **mié 2-dic a vie 11-dic** (5 sesiones) |
+
+> **Estos hitos se recorrieron.** Estaban planeados para el 10 y el 13 de
+> noviembre, pero el curso iba con el temario atrasado y se movieron al arranque
+> de la última etapa. Esto deja la sesión del **martes 1 de diciembre** completa
+> para formar equipos, elegir dataset y resolver dudas, y las **cinco sesiones
+> restantes** para presentar.
 
 ### Qué debe incluir el proyecto
 
@@ -316,6 +399,10 @@ El reporte final debe incluir hallazgos respaldados por cifra + gráfica (incluy
 2. **Presentación del equipo B (20 min).** Mismo formato.
 3. **Preguntas y discusión (20 min).** Los equipos del público formulan sus preguntas, críticas u observaciones. Los equipos que presentaron responden.
 4. **Deliberación y cierre (20 min).** El profesor y los alumnos completan sus evaluaciones; retroalimentación general.
+
+> **Este reparto es el de una sesión con dos equipos.** En las sesiones donde
+> toquen tres, los tiempos se recortan proporcionalmente y se anuncian el 1-dic
+> junto con el orden.
 
 #### Temas compartidos
 
@@ -341,16 +428,22 @@ El equipo ganador de cada tema recibe **+1 punto extra en la calificación final
 
 #### Calendario de presentaciones
 
-| Sesión | Fecha | Tema | Equipos |
-|---|---|---|---|
-| 1 | mar 1-dic | Tema 1 | Equipo A vs Equipo B |
-| 2 | mié 2-dic | Tema 2 | Equipo C vs Equipo D |
-| 3 | vie 4-dic | Tema 3 | Equipo E vs Equipo F |
-| 4 | mar 8-dic | Tema 4 | Equipo G vs Equipo H |
-| 5 | mié 9-dic | Tema 5 | Equipo I vs Equipo J |
-| 6 | vie 11-dic | Tema 6 | Equipo K vs Equipo L |
+| Sesión | Fecha | Qué pasa |
+|---|---|---|
+| — | mar 1-dic | Formación de equipos, elección de dataset y taller · **no hay presentaciones** |
+| 1 | mié 2-dic | Presentaciones |
+| 2 | vie 4-dic | Presentaciones |
+| 3 | mar 8-dic | Presentaciones · **entrega P4** |
+| 4 | mié 9-dic | Presentaciones |
+| 5 | vie 11-dic | Presentaciones y cierre del curso |
 
-La asignación de qué tema se presenta en qué fecha se define después de la elección de datasets (13 de noviembre).
+**Qué equipo presenta en qué fecha se define el martes 1 de diciembre**, cuando
+queden formados los equipos y elegidos los datasets.
+
+> **Con cinco sesiones en lugar de seis**, en algunas van a presentar tres
+> equipos en vez de dos. El reparto exacto se anuncia el 1-dic junto con el
+> orden, y los tiempos de cada presentación se ajustan a cuántos equipos toquen
+> ese día.
 
 ### Rúbrica de la presentación (escala 0-10)
 
@@ -370,78 +463,100 @@ Se evalúa a **todos los integrantes**: si solo uno puede responder las pregunta
 
 ---
 
-## 7. Temas por semana (índice detallado)
+## 7. Temario detallado
 
-### Semana 1 — Terminal + VS Code + Entornos virtuales
-- **Sesión 1 (mar 25):** Navegación en terminal — `cd`, `ls`, `pwd`, `mkdir`, `cp`, `mv`, `rm`; rutas absolutas vs relativas.
-- **Sesión 2 (mié 26):** VS Code — interfaz, terminal integrada, extensiones esenciales (Python, GitLens); crear y ejecutar un primer script `.py`. Entornos virtuales — crear y activar `venv`; `pip install`.
-- **Sesión 3 (vie 28):** `pip freeze > requirements.txt` y `pip install -r requirements.txt`; ejercicio integrador. Formación de parejas.
+El contenido de cada tema, sesión por sesión. **La numeración es la del
+material** (`presentations/week01/` … `week12/`), no la de la semana del
+calendario: el curso se recorrió y los dos dejaron de coincidir a partir de
+octubre. Las fechas que mandan son las de §1.
 
-### Semana 2 — Git + GitHub (intensivo)
-- **Sesión 1 (mar 1):** Flujo local — `init`, `add`, `commit`, `status`, `log`, `diff`; staging area; `.gitignore`.
-- **Sesión 2 (mié 2):** GitHub + ramas — `remote`, `push`, `pull`, `clone`; `branch`, `checkout`/`switch`, `merge`; resolución de conflictos.
-- **Sesión 3 (vie 4):** Trabajo colaborativo en parejas — fork/clone, push/pull entre repos. Elección de dataset del proyecto.
+### Tema 1 — Terminal + VS Code + Entornos virtuales
+- **Sesión 1:** Navegación en terminal — `cd`, `ls`, `pwd`, `mkdir`, `cp`, `mv`, `rm`; rutas absolutas vs relativas.
+- **Sesión 2:** VS Code — interfaz, terminal integrada, extensiones esenciales (Python, GitLens); crear y ejecutar un primer script `.py`. Entornos virtuales — crear y activar `venv`; `pip install`.
+- **Sesión 3:** `pip freeze > requirements.txt` y `pip install -r requirements.txt`; ejercicio integrador. Formación de parejas.
 
-### Semana 3 — Python I: fundamentos y estructuras de datos
-- **Sesión 1 (mar 8):** Tipos básicos, variables, operadores, conversiones de tipo, `input()` / `print()`, f-strings.
-- **Sesión 2 (mié 9):** Control de flujo — `if`/`elif`/`else`; `for` y `while`; `break`/`continue`; `range()`.
-- **Sesión 3 (vie 11):** Estructuras de datos — listas, tuplas, sets, diccionarios.
+### Tema 2 — Git + GitHub (intensivo)
+- **Sesión 1:** Flujo local — `init`, `add`, `commit`, `status`, `log`, `diff`; staging area; `.gitignore`.
+- **Sesión 2:** GitHub + ramas — `remote`, `push`, `pull`, `clone`; `branch`, `checkout`/`switch`, `merge`; resolución de conflictos.
+- **Sesión 3:** Trabajo colaborativo en parejas — fork/clone, push/pull entre repos. Elección de dataset del proyecto.
 
-### Semana 4 — Python II: funciones y manejo de archivos
-- **Sesión 1 (mar 15):** Funciones — `def`, parámetros, `return`, scope.
-- ~~**Sesión 2 (mié 16, feriado)**~~ — se repone.
-- **Sesión 3 (vie 18):** Lectura/escritura de archivos (`open`, `with`); parseo de CSV sin librerías.
+### Tema 3 — Python I: fundamentos y estructuras de datos
+- **Sesión 1:** Tipos básicos, variables, operadores, conversiones de tipo, `input()` / `print()`, f-strings.
+- **Sesión 2:** Control de flujo — `if`/`elif`/`else`; `for` y `while`; `break`/`continue`; `range()`.
+- **Sesión 3:** Estructuras de datos — listas, tuplas, sets, diccionarios.
 
-### Semana 5 — Python III: clases, programación funcional y JSON
-- **Sesión 1 (mar 22):** Clases y objetos — `class`, `__init__`, atributos, métodos, `self`.
-- **Sesión 2 (mié 23):** Programación funcional — `lambda`, `map()`, `filter()`, `reduce()`.
-- **Sesión 3 (vie 25):** JSON — módulo `json`; `json.dump` y `json.load`; `indent=2`, `ensure_ascii=False`; tipos Python↔JSON (ojo: los `set` no se pueden guardar en JSON, hay que convertirlos a lista). Ejercicio integrador de Python.
+### Tema 4 — Python II: funciones y manejo de archivos
+- **Sesión 1:** Funciones — `def`, parámetros, `return`, scope.
+- ~~**Sesión 2** (miércoles 16 de septiembre, feriado)~~ — se repuso en otra fecha.
+- **Sesión 3:** Lectura/escritura de archivos (`open`, `with`); parseo de CSV sin librerías.
 
-### Semana 6 — NumPy I: fundamentos
-- **Sesión 1 (mar 29):** Arrays — creación, `shape`, `ndim`, `dtype`, indexación y slicing.
-- **Sesión 2 (mié 30):** Operaciones vectorizadas, broadcasting, funciones universales.
-- **Sesión 3 (vie 2):** Ejercicio integrador de NumPy I.
+### Tema 5 — Python III: clases, programación funcional y JSON
+- **Sesión 1:** Clases y objetos — `class`, `__init__`, atributos, métodos, `self`.
+- **Sesión 2:** Programación funcional — `lambda`, `map()`, `filter()`, `reduce()`.
+- **Sesión 3:** JSON — módulo `json`; `json.dump` y `json.load`; `indent=2`, `ensure_ascii=False`; tipos Python↔JSON (ojo: los `set` no se pueden guardar en JSON, hay que convertirlos a lista). Ejercicio integrador de Python.
 
-### Semana 7 — NumPy II: estadística y filtrado
-- **Sesión 1 (mar 6):** Estadística descriptiva vectorizada — `mean`, `std`, `min`, `max`, `median`, `percentile`.
-- **Sesión 2 (mié 7):** Máscaras booleanas, `np.where`, benchmarking NumPy vs bucle puro.
-- **Sesión 3 (vie 9):** **Examen 1.**
+### Tema 6 — NumPy I: fundamentos
+- **Sesión 1:** Arrays — creación, `shape`, `ndim`, `dtype`, indexación y slicing.
+- **Sesión 2:** Operaciones vectorizadas, broadcasting, funciones universales.
+- **Sesión 3:** Ejercicio integrador de NumPy I.
 
-### Semana 8 — Regex ligera
-- **Sesión 1 (mar 13):** Sintaxis básica — metacaracteres, anclas, clases de caracteres.
-- **Sesión 2 (mié 14):** Grupos de captura, `re.search`, `re.findall`, `re.sub`.
-- **Sesión 3 (vie 16):** Ejercicios aplicados — validar correos, extraer teléfonos, normalizar fechas.
+### Tema 7 — NumPy II: estadística y filtrado
+- **Sesión 1:** Estadística descriptiva vectorizada — `mean`, `std`, `min`, `max`, `median`, `percentile`.
+- **Sesión 2:** Máscaras booleanas, `np.where`, benchmarking NumPy vs bucle puro.
+- **Sesión 3:** **Examen 1** (vie 9-oct).
 
-### Semana 9 — Pandas I: exploración y filtrado
-- **Sesión 1 (mar 20):** `DataFrame` y `Series`, `read_csv`, `head`, `tail`, `info`, `describe`.
-- **Sesión 2 (mié 21):** Selección y filtrado — `loc`, `iloc`, filtros booleanos, `.query()`, `sort_values`.
-- **Sesión 3 (vie 23):** Agrupación — `groupby` + funciones de agregación.
+### Tema 8 — Regex ligera
+- **Sesión 1:** Sintaxis básica — metacaracteres, anclas, clases de caracteres.
+- **Sesión 2:** Grupos de captura, `re.search`, `re.findall`, `re.sub`.
+- **Sesión 3:** Ejercicios aplicados — validar correos, extraer teléfonos, normalizar fechas.
 
-### Semana 10 — Pandas II: limpieza y transformación
-- **Sesión 1 (mar 27):** Valores faltantes, conversiones de tipo, duplicados.
-- **Sesión 2 (mié 28):** `apply`, `map`, `replace`; `.str` accessor con regex.
-- **Sesión 3 (vie 30):** `merge` y `concat`.
+### Tema 9 — Pandas I: exploración y filtrado
+- **Sesión 1:** `DataFrame` y `Series`, `read_csv`, `head`, `tail`, `info`, `describe`.
+- **Sesión 2:** Selección y filtrado — `loc`, `iloc`, filtros booleanos, `.query()`, `sort_values`.
+- **Sesión 3:** Agrupación — `groupby` + funciones de agregación.
 
-### Semana 11 — EDA y estadística descriptiva
-- **Sesión 1 (mar 3):** Proceso de EDA — distribuciones, outliers (IQR, z-score), correlaciones.
-- **Sesión 2 (mié 4):** Práctica de EDA guiada — histogramas con pandas, formular hipótesis.
-- **Sesión 3 (vie 6):** Ejercicio integrador de EDA.
+### Tema 10 — Pandas II: limpieza y transformación
 
-### Semana 12 — Matplotlib
-- **Sesión 1 (mar 10):** Anatomía de una figura — `figure`, `axes`, `subplots`; gráficas básicas.
-- **Sesión 2 (mié 11):** Personalización — títulos, etiquetas, colores, leyenda, `savefig`.
-- **Sesión 3 (vie 13):** Taller — elegir el tipo de gráfica correcto; crear visualizaciones.
+> **Material de estudio por cuenta propia.** El notebook cubre esto y bastante
+> más de lo que lista este índice: también fechas en español, el orden de las
+> operaciones de limpieza y la bitácora. Es lo que necesitas para la P4 y toda
+> la P5.
+- **Sesión 1:** Valores faltantes, conversiones de tipo, duplicados.
+- **Sesión 2:** `apply`, `map`, `replace`; `.str` accessor con regex.
+- **Sesión 3:** `merge` y `concat`.
 
-### Semana 13 — Seaborn
-- **Sesión 1 (mar 17):** Gráficas estadísticas — `histplot`, `boxplot`, `violinplot`, `scatterplot`; paletas y estilos.
-- **Sesión 2 (mié 18):** Relaciones — `heatmap`, `pairplot`, `catplot`, `FacetGrid`.
-- **Sesión 3 (vie 20):** Taller de Seaborn — replicar y mejorar gráficas con Seaborn.
+### Tema 11 — EDA y estadística descriptiva
 
-### Semana 14 — Comunicar hallazgos + taller de proyecto
-- **Sesión 1 (mar 24):** Estructura de un reporte de datos — hallazgo + evidencia + limitaciones.
-- **Sesión 2 (mié 25):** Revisión del proyecto por equipo — retroalimentación del profesor.
-- **Sesión 3 (vie 27):** **Examen 2.**
+> **Material de estudio por cuenta propia.** Es la mitad estadística de la P6.
+- **Sesión 1:** Proceso de EDA — distribuciones, outliers (IQR, z-score), correlaciones.
+- **Sesión 2:** Práctica de EDA guiada — histogramas con pandas, formular hipótesis.
+- **Sesión 3:** Ejercicio integrador de EDA.
 
-### Semanas 15-16 — Presentaciones
-- **Semana 15** (1, 2, 4-dic): Primera ronda de presentaciones.
-- **Semana 16** (8, 9, 11-dic): Segunda ronda de presentaciones y cierre del curso.
+### Tema 12 — Matplotlib
+
+> **Material de estudio por cuenta propia.** Son las cuatro figuras de la P6.
+- **Sesión 1:** Anatomía de una figura — `figure`, `axes`, `subplots`; gráficas básicas.
+- **Sesión 2:** Personalización — títulos, etiquetas, colores, leyenda, `savefig`.
+- **Sesión 3:** Taller — elegir el tipo de gráfica correcto; crear visualizaciones.
+
+### Tema 13 — Seaborn *(no se cubre este semestre)*
+
+> **No hay material ni sesiones para este tema.** Se deja el índice como
+> referencia de lo que sigue si quieren continuar por su cuenta: Seaborn se
+> monta sobre Matplotlib, así que con el tema 12 ya tienen lo que hay debajo.
+- **Sesión 1:** Gráficas estadísticas — `histplot`, `boxplot`, `violinplot`, `scatterplot`; paletas y estilos.
+- **Sesión 2:** Relaciones — `heatmap`, `pairplot`, `catplot`, `FacetGrid`.
+- **Sesión 3:** Taller de Seaborn — replicar y mejorar gráficas con Seaborn.
+
+### Tema 14 — Comunicar hallazgos + taller de proyecto *(no se cubre como semana aparte)*
+
+> El taller de proyecto se concentró en la sesión del **1 de diciembre**. Cómo
+> se escribe un hallazgo —número, comparación y límite— está en la sesión 3 del
+> tema 11.
+- **Sesión 1:** Estructura de un reporte de datos — hallazgo + evidencia + limitaciones.
+- **Sesión 2:** Revisión del proyecto por equipo — retroalimentación del profesor.
+- **Sesión 3:** **Examen 2** (vie 27-nov).
+
+### Cierre del curso — Proyecto y presentaciones
+- **mar 1-dic:** formación de equipos, elección de dataset y taller.
+- **mié 2, vie 4, mar 8, mié 9 y vie 11-dic:** presentaciones. Ver §6.

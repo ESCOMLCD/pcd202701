@@ -38,10 +38,12 @@ El curso está diseñado para estudiantes con bases de programación pero con po
 
 ## Evaluación
 
-El curso se evalúa mediante 3 evaluaciones parciales con igual peso (33.3% cada una). Cada evaluación parcial se compone de:
+El curso se evalúa mediante 3 evaluaciones parciales con igual peso (33.3% cada una). Las dos primeras se componen de:
 
 - 2 prácticas (25% cada una)
-- 1 examen o presentación (50%)
+- 1 examen (50%)
+
+La **Evaluación 3** se compone de la presentación del proyecto, que es obligatoria, más las **prácticas 5 y 6, que son opcionales y solo suman**: si no se entregan, la evaluación es 100% la presentación. El detalle está en la planeación.
 
 Las prácticas se realizan en parejas sobre un dataset sintético único por equipo. El proyecto final se presenta en equipos de 3 integrantes usando datos reales elegidos por los alumnos.
 
@@ -187,12 +189,12 @@ content/
 ├── documents/
 │   └── PlaneacionPCDAlumnos.md   # Planeación completa del curso
 ├── labs/
-│   ├── P1_setup_reconocimiento.md
-│   ├── P2_procesamiento_python.md
-│   ├── P3_estadistica_numpy.md
-│   ├── P4_exploracion_pandas_regex.md
-│   ├── P5_limpieza_datos.md
-│   └── P6_eda_matplotlib.md
+│   ├── P1/P1_setup_reconocimiento.md
+│   ├── P2/P2_procesamiento_python.md
+│   ├── P3/P3_estadistica_numpy.md
+│   ├── P4/P4_exploracion_pandas_regex.md
+│   ├── P5/P5_limpieza_datos.md        # opcional
+│   └── P6/P6_eda_matplotlib.md        # opcional
 ├── presentations/
 │   ├── week01/           # Terminal, VS Code, entornos virtuales
 │   ├── week02/           # Git y GitHub
@@ -205,9 +207,7 @@ content/
 │   ├── week09/           # Pandas I: exploración y filtrado
 │   ├── week10/           # Pandas II: limpieza y transformación
 │   ├── week11/           # EDA y estadística descriptiva
-│   ├── week12/           # Matplotlib
-│   ├── week13/           # Seaborn
-│   └── week14/           # Comunicar hallazgos y taller de proyecto
+│   └── week12/           # Matplotlib
 └── tools/
     └── nb_clean.py   # Filtro de Git: limpia la metadata de los notebooks
 ```
